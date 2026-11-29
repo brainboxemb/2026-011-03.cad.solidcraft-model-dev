@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="710" height="550" viewBox="0 0 710 550" role="img">
+<title>Sketch 41</title><desc>Displayed in sketch-local u/v axes. Equal scale; dashed lines are construction geometry.</desc>
+<rect width="710" height="550" fill="#ffffff"/>
+<g font-family="sans-serif" font-size="15" fill="#25364a">
+<text x="24" y="27">Sketch 41 — u/v plane view</text>
+<g fill="none" stroke="#154568" stroke-width="2.4" stroke-linejoin="round">
+<line x1="150.000" y1="470.000" x2="560.000" y2="470.000"><title>a</title></line>
+<line x1="560.000" y1="470.000" x2="560.000" y2="60.000"><title>b</title></line>
+<line x1="560.000" y1="60.000" x2="150.000" y2="470.000"><title>c</title></line>
+</g>
+<circle cx="150.000" cy="470.000" r="3" fill="#007c83"/>
+<text x="157.000" y="463.000" font-size="13" font-weight="bold" fill="#25364a">P1</text>
+<circle cx="560.000" cy="470.000" r="3" fill="#007c83"/>
+<text x="567.000" y="463.000" font-size="13" font-weight="bold" fill="#25364a">P2</text>
+<circle cx="560.000" cy="60.000" r="3" fill="#007c83"/>
+<text x="567.000" y="53.000" font-size="13" font-weight="bold" fill="#25364a">P3</text>
+<path d="M28 513 h35 M28 513 v-35" stroke="#25364a" fill="none" stroke-width="1.5"/>
+<text x="68" y="518">+u</text><text x="18" y="473">+v</text>
+<text x="150" y="522" font-size="13">Visible extent: 2.6 × 2.6 mm (captured geometry)</text>
+</g></svg>

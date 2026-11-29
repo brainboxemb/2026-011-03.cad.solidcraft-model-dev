@@ -1,0 +1,3645 @@
+[
+  {
+    "definition": {
+      "component": 9,
+      "plane": {
+        "name": "XZ",
+        "type": "origin"
+      }
+    },
+    "error": null,
+    "id": 11,
+    "inputs": [],
+    "name": "d1_Hub75PanelBasic__Profile",
+    "omitted": [
+      {
+        "field": "sketch",
+        "what": "the sketch geometry (sketch.inspect; edit it with the sketch commands)"
+      }
+    ],
+    "rolled_back": false,
+    "suppressed": false,
+    "type": "sketch",
+    "type_name": "Sketch",
+    "warning": null
+  },
+  {
+    "definition": {
+      "body_names": [
+        "Hub75PanelBasic"
+      ],
+      "component": 9,
+      "extent": {
+        "convention": "total_distance",
+        "direction": "symmetric",
+        "distance": "14.5"
+      },
+      "operation": "new_body",
+      "profiles": {
+        "type": "all"
+      },
+      "sketch": 11
+    },
+    "error": null,
+    "id": 12,
+    "inputs": [
+      {
+        "expression": "14.5",
+        "label": "Distance",
+        "param": "d1",
+        "unit": "mm"
+      }
+    ],
+    "name": "Extrude1",
+    "omitted": [],
+    "rolled_back": false,
+    "suppressed": false,
+    "type": "extrude",
+    "type_name": "ExtrudeFeature",
+    "warning": null
+  },
+  {
+    "definition": {
+      "body_names": [
+        "Board"
+      ],
+      "component": 17,
+      "corner": [
+        "-(frame_wood_thickness / 2)",
+        0.0,
+        0.0
+      ],
+      "height": "opening_height",
+      "length": "frame_wood_thickness",
+      "operation": "new_body",
+      "width": "cabinet_depth"
+    },
+    "error": null,
+    "id": 19,
+    "inputs": [
+      {
+        "expression": "frame_wood_thickness",
+        "label": "Length",
+        "param": "d2",
+        "unit": "mm"
+      },
+      {
+        "expression": "cabinet_depth",
+        "label": "Width",
+        "param": "d3",
+        "unit": "mm"
+      },
+      {
+        "expression": "opening_height",
+        "label": "Height",
+        "param": "d4",
+        "unit": "mm"
+      }
+    ],
+    "name": "Box1",
+    "omitted": [],
+    "rolled_back": false,
+    "suppressed": false,
+    "type": "box",
+    "type_name": "BoxFeature",
+    "warning": null
+  },
+  {
+    "definition": {
+      "body_names": [
+        "Board_2"
+      ],
+      "component": 21,
+      "corner": [
+        "-((opening_width + (frame_wood_thickness * 2)) / 2)",
+        0.0,
+        0.0
+      ],
+      "height": "frame_wood_thickness",
+      "length": "opening_width + (frame_wood_thickness * 2)",
+      "operation": "new_body",
+      "width": "cabinet_depth"
+    },
+    "error": null,
+    "id": 23,
+    "inputs": [
+      {
+        "expression": "opening_width + (frame_wood_thickness * 2)",
+        "label": "Length",
+        "param": "d5",
+        "unit": "mm"
+      },
+      {
+        "expression": "cabinet_depth",
+        "label": "Width",
+        "param": "d6",
+        "unit": "mm"
+      },
+      {
+        "expression": "frame_wood_thickness",
+        "label": "Height",
+        "param": "d7",
+        "unit": "mm"
+      }
+    ],
+    "name": "Box2",
+    "omitted": [],
+    "rolled_back": false,
+    "suppressed": false,
+    "type": "box",
+    "type_name": "BoxFeature",
+    "warning": null
+  },
+  {
+    "definition": {
+      "body": "Board_2",
+      "component": 21,
+      "edges": [
+        [
+          -434.0,
+          50.0,
+          0.0
+        ],
+        [
+          434.0,
+          50.0,
+          0.0
+        ]
+      ],
+      "radius": "corner_radius",
+      "turn": "auto"
+    },
+    "error": null,
+    "id": 24,
+    "inputs": [
+      {
+        "expression": "corner_radius",
+        "label": "Radius",
+        "param": "d8",
+        "unit": "mm"
+      }
+    ],
+    "name": "Fillet1",
+    "omitted": [],
+    "rolled_back": false,
+    "suppressed": false,
+    "type": "fillet",
+    "type_name": "FilletFeature",
+    "warning": null
+  },
+  {
+    "definition": {
+      "body_names": [
+        "Board_3"
+      ],
+      "component": 25,
+      "corner": [
+        "-((opening_width + (frame_wood_thickness * 2)) / 2)",
+        0.0,
+        0.0
+      ],
+      "height": "frame_wood_thickness",
+      "length": "opening_width + (frame_wood_thickness * 2)",
+      "operation": "new_body",
+      "width": "((cabinet_depth + (panel_wood_thickness)) + (roof_rear_overhang)) - (-(roof_front_overhang))"
+    },
+    "error": null,
+    "id": 27,
+    "inputs": [
+      {
+        "expression": "opening_width + (frame_wood_thickness * 2)",
+        "label": "Length",
+        "param": "d9",
+        "unit": "mm"
+      },
+      {
+        "expression": "((cabinet_depth + (panel_wood_thickness)) + (roof_rear_overhang)) - (-(roof_front_overhang))",
+        "label": "Width",
+        "param": "d10",
+        "unit": "mm"
+      },
+      {
+        "expression": "frame_wood_thickness",
+        "label": "Height",
+        "param": "d11",
+        "unit": "mm"
+      }
+    ],
+    "name": "Box3",
+    "omitted": [],
+    "rolled_back": false,
+    "suppressed": false,
+    "type": "box",
+    "type_name": "BoxFeature",
+    "warning": null
+  },
+  {
+    "definition": {
+      "body": "Board_3",
+      "component": 25,
+      "edges": [
+        [
+          -434.0,
+          60.0,
+          12.0
+        ],
+        [
+          434.0,
+          60.0,
+          12.0
+        ]
+      ],
+      "radius": "corner_radius",
+      "turn": "auto"
+    },
+    "error": null,
+    "id": 28,
+    "inputs": [
+      {
+        "expression": "corner_radius",
+        "label": "Radius",
+        "param": "d12",
+        "unit": "mm"
+      }
+    ],
+    "name": "Fillet2",
+    "omitted": [],
+    "rolled_back": false,
+    "suppressed": false,
+    "type": "fillet",
+    "type_name": "FilletFeature",
+    "warning": null
+  },
+  {
+    "definition": {
+      "body_names": [
+        "Board_4"
+      ],
+      "component": 29,
+      "corner": [
+        "-((opening_width + (frame_wood_thickness * 2)) / 2)",
+        0.0,
+        0.0
+      ],
+      "height": "frame_wood_thickness + (opening_height)",
+      "length": "opening_width + (frame_wood_thickness * 2)",
+      "operation": "new_body",
+      "width": "panel_wood_thickness"
+    },
+    "error": null,
+    "id": 31,
+    "inputs": [
+      {
+        "expression": "opening_width + (frame_wood_thickness * 2)",
+        "label": "Length",
+        "param": "d13",
+        "unit": "mm"
+      },
+      {
+        "expression": "panel_wood_thickness",
+        "label": "Width",
+        "param": "d14",
+        "unit": "mm"
+      },
+      {
+        "expression": "frame_wood_thickness + (opening_height)",
+        "label": "Height",
+        "param": "d15",
+        "unit": "mm"
+      }
+    ],
+    "name": "Box4",
+    "omitted": [],
+    "rolled_back": false,
+    "suppressed": false,
+    "type": "box",
+    "type_name": "BoxFeature",
+    "warning": null
+  },
+  {
+    "definition": {
+      "component": 32,
+      "plane": {
+        "name": "XZ",
+        "type": "origin"
+      }
+    },
+    "error": null,
+    "id": 34,
+    "inputs": [],
+    "name": "d6_CornerBracket__Profile",
+    "omitted": [
+      {
+        "field": "sketch",
+        "what": "the sketch geometry (sketch.inspect; edit it with the sketch commands)"
+      }
+    ],
+    "rolled_back": false,
+    "suppressed": false,
+    "type": "sketch",
+    "type_name": "Sketch",
+    "warning": null
+  },
+  {
+    "definition": {
+      "body_names": [
+        "CornerBracket"
+      ],
+      "component": 32,
+      "extent": {
+        "convention": "total_distance",
+        "direction": "symmetric",
+        "distance": "bracket_width"
+      },
+      "operation": "new_body",
+      "profiles": {
+        "type": "all"
+      },
+      "sketch": 34
+    },
+    "error": null,
+    "id": 35,
+    "inputs": [
+      {
+        "expression": "bracket_width",
+        "label": "Distance",
+        "param": "d16",
+        "unit": "mm"
+      }
+    ],
+    "name": "Extrude2",
+    "omitted": [],
+    "rolled_back": false,
+    "suppressed": false,
+    "type": "extrude",
+    "type_name": "ExtrudeFeature",
+    "warning": null
+  },
+  {
+    "definition": {
+      "body": "CornerBracket",
+      "component": 32,
+      "edges": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "radius": "corner_radius",
+      "turn": "auto"
+    },
+    "error": null,
+    "id": 36,
+    "inputs": [
+      {
+        "expression": "corner_radius",
+        "label": "Radius",
+        "param": "d17",
+        "unit": "mm"
+      }
+    ],
+    "name": "Fillet3",
+    "omitted": [],
+    "rolled_back": false,
+    "suppressed": false,
+    "type": "fillet",
+    "type_name": "FilletFeature",
+    "warning": null
+  },
+  {
+    "definition": {
+      "body": "CornerBracket",
+      "component": 32,
+      "distance": "2",
+      "edges": [
+        [
+          60.0,
+          -12.0,
+          4.8
+        ],
+        [
+          58.5,
+          -12.0,
+          10.5
+        ],
+        [
+          25.5,
+          -12.0,
+          12.0
+        ],
+        [
+          -9.0,
+          -12.0,
+          9.0
+        ],
+        [
+          -12.0,
+          -12.0,
+          -25.5
+        ],
+        [
+          -10.5,
+          -12.0,
+          -58.5
+        ],
+        [
+          -4.8,
+          -12.0,
+          -60.0
+        ],
+        [
+          60.0,
+          12.0,
+          4.8
+        ],
+        [
+          58.5,
+          12.0,
+          10.5
+        ],
+        [
+          25.5,
+          12.0,
+          12.0
+        ],
+        [
+          -9.0,
+          12.0,
+          9.0
+        ],
+        [
+          -12.0,
+          12.0,
+          -25.5
+        ],
+        [
+          -10.5,
+          12.0,
+          -58.5
+        ],
+        [
+          -4.8,
+          12.0,
+          -60.0
+        ]
+      ]
+    },
+    "error": null,
+    "id": 37,
+    "inputs": [
+      {
+        "expression": "2",
+        "label": "Distance",
+        "param": "d18",
+        "unit": "mm"
+      }
+    ],
+    "name": "Chamfer1",
+    "omitted": [],
+    "rolled_back": false,
+    "suppressed": false,
+    "type": "chamfer",
+    "type_name": "ChamferFeature",
+    "warning": null
+  },
+  {
+    "definition": {
+      "body": "CornerBracket",
+      "component": 32,
+      "distance": "0.6",
+      "edges": [
+        [
+          29.7,
+          -12.0,
+          0.0
+        ],
+        [
+          29.7,
+          12.0,
+          0.0
+        ]
+      ]
+    },
+    "error": null,
+    "id": 38,
+    "inputs": [
+      {
+        "expression": "0.6",
+        "label": "Distance",
+        "param": "d19",
+        "unit": "mm"
+      }
+    ],
+    "name": "Chamfer2",
+    "omitted": [],
+    "rolled_back": false,
+    "suppressed": false,
+    "type": "chamfer",
+    "type_name": "ChamferFeature",
+    "warning": null
+  },
+  {
+    "definition": {
+      "component": 32,
+      "plane": {
+        "plane": {
+          "origin": [
+            57.292893218813454,
+            12.707106781186548,
+            0.0
+          ],
+          "x_dir": [
+            0.7071067811865476,
+            0.7071067811865475,
+            0.0
+          ],
+          "y_dir": [
+            -0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "type": "custom"
+      }
+    },
+    "error": null,
+    "id": 39,
+    "inputs": [],
+    "name": "d6_CornerBracket__Horizontal tip relief +Y",
+    "omitted": [
+      {
+        "field": "sketch",
+        "what": "the sketch geometry (sketch.inspect; edit it with the sketch commands)"
+      }
+    ],
+    "rolled_back": false,
+    "suppressed": false,
+    "type": "sketch",
+    "type_name": "Sketch",
+    "warning": null
+  },
+  {
+    "definition": {
+      "component": 32,
+      "extent": {
+        "convention": "total_distance",
+        "direction": "positive",
+        "distance": "4.82842712474619"
+      },
+      "operation": "cut",
+      "profiles": {
+        "type": "all"
+      },
+      "sketch": 39,
+      "targets": [
+        "CornerBracket"
+      ]
+    },
+    "error": null,
+    "id": 40,
+    "inputs": [
+      {
+        "expression": "4.82842712474619",
+        "label": "Distance",
+        "param": "d20",
+        "unit": "mm"
+      }
+    ],
+    "name": "Extrude3",
+    "omitted": [],
+    "rolled_back": false,
+    "suppressed": false,
+    "type": "extrude",
+    "type_name": "ExtrudeFeature",
+    "warning": null
+  },
+  {
+    "definition": {
+      "component": 32,
+      "plane": {
+        "plane": {
+          "origin": [
+            57.292893218813454,
+            -12.707106781186548,
+            0.0
+          ],
+          "x_dir": [
+            0.7071067811865476,
+            -0.7071067811865475,
+            0.0
+          ],
+          "y_dir": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "type": "custom"
+      }
+    },
+    "error": null,
+    "id": 41,
+    "inputs": [],
+    "name": "d6_CornerBracket__Horizontal tip relief -Y",
+    "omitted": [
+      {
+        "field": "sketch",
+        "what": "the sketch geometry (sketch.inspect; edit it with the sketch commands)"
+      }
+    ],
+    "rolled_back": false,
+    "suppressed": false,
+    "type": "sketch",
+    "type_name": "Sketch",
+    "warning": null
+  },
+  {
+    "definition": {
+      "component": 32,
+      "extent": {
+        "convention": "total_distance",
+        "direction": "negative",
+        "distance": "4.82842712474619"
+      },
+      "operation": "cut",
+      "profiles": {
+        "type": "all"
+      },
+      "sketch": 41,
+      "targets": [
+        "CornerBracket"
+      ]
+    },
+    "error": null,
+    "id": 42,
+    "inputs": [
+      {
+        "expression": "4.82842712474619",
+        "label": "Distance",
+        "param": "d21",
+        "unit": "mm"
+      }
+    ],
+    "name": "Extrude4",
+    "omitted": [],
+    "rolled_back": false,
+    "suppressed": false,
+    "type": "extrude",
+    "type_name": "ExtrudeFeature",
+    "warning": null
+  },
+  {
+    "definition": {
+      "component": 32,
+      "plane": {
+        "plane": {
+          "origin": [
+            0.0,
+            9.292893218813452,
+            -60.707106781186546
+          ],
+          "x_dir": [
+            0.0,
+            0.7071067811865476,
+            -0.7071067811865475
+          ],
+          "y_dir": [
+            -1.0,
+            0.0,
+            0.0
+          ]
+        },
+        "type": "custom"
+      }
+    },
+    "error": null,
+    "id": 43,
+    "inputs": [],
+    "name": "d6_CornerBracket__Vertical tip relief +Y",
+    "omitted": [
+      {
+        "field": "sketch",
+        "what": "the sketch geometry (sketch.inspect; edit it with the sketch commands)"
+      }
+    ],
+    "rolled_back": false,
+    "suppressed": false,
+    "type": "sketch",
+    "type_name": "Sketch",
+    "warning": null
+  },
+  {
+    "definition": {
+      "component": 32,
+      "extent": {
+        "convention": "total_distance",
+        "direction": "positive",
+        "distance": "4.82842712474619"
+      },
+      "operation": "cut",
+      "profiles": {
+        "type": "all"
+      },
+      "sketch": 43,
+      "targets": [
+        "CornerBracket"
+      ]
+    },
+    "error": null,
+    "id": 44,
+    "inputs": [
+      {
+        "expression": "4.82842712474619",
+        "label": "Distance",
+        "param": "d22",
+        "unit": "mm"
+      }
+    ],
+    "name": "Extrude5",
+    "omitted": [],
+    "rolled_back": false,
+    "suppressed": false,
+    "type": "extrude",
+    "type_name": "ExtrudeFeature",
+    "warning": null
+  },
+  {
+    "definition": {
+      "component": 32,
+      "plane": {
+        "plane": {
+          "origin": [
+            0.0,
+            -9.292893218813452,
+            -60.707106781186546
+          ],
+          "x_dir": [
+            0.0,
+            -0.7071067811865476,
+            -0.7071067811865475
+          ],
+          "y_dir": [
+            -1.0,
+            0.0,
+            -0.0
+          ]
+        },
+        "type": "custom"
+      }
+    },
+    "error": null,
+    "id": 45,
+    "inputs": [],
+    "name": "d6_CornerBracket__Vertical tip relief -Y",
+    "omitted": [
+      {
+        "field": "sketch",
+        "what": "the sketch geometry (sketch.inspect; edit it with the sketch commands)"
+      }
+    ],
+    "rolled_back": false,
+    "suppressed": false,
+    "type": "sketch",
+    "type_name": "Sketch",
+    "warning": null
+  },
+  {
+    "definition": {
+      "component": 32,
+      "extent": {
+        "convention": "total_distance",
+        "direction": "negative",
+        "distance": "4.82842712474619"
+      },
+      "operation": "cut",
+      "profiles": {
+        "type": "all"
+      },
+      "sketch": 45,
+      "targets": [
+        "CornerBracket"
+      ]
+    },
+    "error": null,
+    "id": 46,
+    "inputs": [
+      {
+        "expression": "4.82842712474619",
+        "label": "Distance",
+        "param": "d23",
+        "unit": "mm"
+      }
+    ],
+    "name": "Extrude6",
+    "omitted": [],
+    "rolled_back": false,
+    "suppressed": false,
+    "type": "extrude",
+    "type_name": "ExtrudeFeature",
+    "warning": null
+  },
+  {
+    "definition": {
+      "component": 32,
+      "depth": "1",
+      "diameter": "10.4",
+      "direction": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "hole": {
+        "type": "simple"
+      },
+      "participants": [
+        "CornerBracket"
+      ],
+      "position": [
+        24.0,
+        0.0,
+        12.0
+      ]
+    },
+    "error": null,
+    "id": 47,
+    "inputs": [
+      {
+        "expression": "10.4",
+        "label": "Diameter",
+        "param": "d24",
+        "unit": "mm"
+      },
+      {
+        "expression": "1",
+        "label": "Depth",
+        "param": "d25",
+        "unit": "mm"
+      }
+    ],
+    "name": "Hole1",
+    "omitted": [],
+    "rolled_back": false,
+    "suppressed": false,
+    "type": "hole",
+    "type_name": "HoleFeature",
+    "warning": null
+  },
+  {
+    "definition": {
+      "component": 32,
+      "depth": "11",
+      "diameter": "5.4",
+      "direction": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "hole": {
+        "cs_angle": "90",
+        "cs_diameter": "10.4",
+        "type": "countersink"
+      },
+      "participants": [
+        "CornerBracket"
+      ],
+      "position": [
+        24.0,
+        0.0,
+        11.0
+      ]
+    },
+    "error": null,
+    "id": 48,
+    "inputs": [
+      {
+        "expression": "5.4",
+        "label": "Diameter",
+        "param": "d26",
+        "unit": "mm"
+      },
+      {
+        "expression": "11",
+        "label": "Depth",
+        "param": "d27",
+        "unit": "mm"
+      },
+      {
+        "expression": "10.4",
+        "label": "Countersink diameter",
+        "param": "d28",
+        "unit": "mm"
+      },
+      {
+        "expression": "90",
+        "label": "Countersink angle",
+        "param": "d29",
+        "unit": "deg"
+      }
+    ],
+    "name": "Hole2",
+    "omitted": [],
+    "rolled_back": false,
+    "suppressed": false,
+    "type": "hole",
+    "type_name": "HoleFeature",
+    "warning": null
+  },
+  {
+    "definition": {
+      "component": 32,
+      "depth": "0.2",
+      "diameter": "10.8",
+      "direction": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "hole": {
+        "type": "simple"
+      },
+      "participants": [
+        "CornerBracket"
+      ],
+      "position": [
+        24.0,
+        0.0,
+        12.0
+      ]
+    },
+    "error": null,
+    "id": 49,
+    "inputs": [
+      {
+        "expression": "10.8",
+        "label": "Diameter",
+        "param": "d30",
+        "unit": "mm"
+      },
+      {
+        "expression": "0.2",
+        "label": "Depth",
+        "param": "d31",
+        "unit": "mm"
+      }
+    ],
+    "name": "Hole3",
+    "omitted": [],
+    "rolled_back": false,
+    "suppressed": false,
+    "type": "hole",
+    "type_name": "HoleFeature",
+    "warning": null
+  },
+  {
+    "definition": {
+      "component": 32,
+      "depth": "0.2",
+      "diameter": "5.800000000000001",
+      "direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "hole": {
+        "type": "simple"
+      },
+      "participants": [
+        "CornerBracket"
+      ],
+      "position": [
+        24.0,
+        0.0,
+        0.0
+      ]
+    },
+    "error": null,
+    "id": 50,
+    "inputs": [
+      {
+        "expression": "5.800000000000001",
+        "label": "Diameter",
+        "param": "d32",
+        "unit": "mm"
+      },
+      {
+        "expression": "0.2",
+        "label": "Depth",
+        "param": "d33",
+        "unit": "mm"
+      }
+    ],
+    "name": "Hole4",
+    "omitted": [],
+    "rolled_back": false,
+    "suppressed": false,
+    "type": "hole",
+    "type_name": "HoleFeature",
+    "warning": null
+  },
+  {
+    "definition": {
+      "component": 32,
+      "depth": "1",
+      "diameter": "10.4",
+      "direction": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "hole": {
+        "type": "simple"
+      },
+      "participants": [
+        "CornerBracket"
+      ],
+      "position": [
+        42.0,
+        0.0,
+        12.0
+      ]
+    },
+    "error": null,
+    "id": 51,
+    "inputs": [
+      {
+        "expression": "10.4",
+        "label": "Diameter",
+        "param": "d34",
+        "unit": "mm"
+      },
+      {
+        "expression": "1",
+        "label": "Depth",
+        "param": "d35",
+        "unit": "mm"
+      }
+    ],
+    "name": "Hole5",
+    "omitted": [],
+    "rolled_back": false,
+    "suppressed": false,
+    "type": "hole",
+    "type_name": "HoleFeature",
+    "warning": null
+  },
+  {
+    "definition": {
+      "component": 32,
+      "depth": "11",
+      "diameter": "5.4",
+      "direction": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "hole": {
+        "cs_angle": "90",
+        "cs_diameter": "10.4",
+        "type": "countersink"
+      },
+      "participants": [
+        "CornerBracket"
+      ],
+      "position": [
+        42.0,
+        0.0,
+        11.0
+      ]
+    },
+    "error": null,
+    "id": 52,
+    "inputs": [
+      {
+        "expression": "5.4",
+        "label": "Diameter",
+        "param": "d36",
+        "unit": "mm"
+      },
+      {
+        "expression": "11",
+        "label": "Depth",
+        "param": "d37",
+        "unit": "mm"
+      },
+      {
+        "expression": "10.4",
+        "label": "Countersink diameter",
+        "param": "d38",
+        "unit": "mm"
+      },
+      {
+        "expression": "90",
+        "label": "Countersink angle",
+        "param": "d39",
+        "unit": "deg"
+      }
+    ],
+    "name": "Hole6",
+    "omitted": [],
+    "rolled_back": false,
+    "suppressed": false,
+    "type": "hole",
+    "type_name": "HoleFeature",
+    "warning": null
+  },
+  {
+    "definition": {
+      "component": 32,
+      "depth": "0.2",
+      "diameter": "10.8",
+      "direction": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "hole": {
+        "type": "simple"
+      },
+      "participants": [
+        "CornerBracket"
+      ],
+      "position": [
+        42.0,
+        0.0,
+        12.0
+      ]
+    },
+    "error": null,
+    "id": 53,
+    "inputs": [
+      {
+        "expression": "10.8",
+        "label": "Diameter",
+        "param": "d40",
+        "unit": "mm"
+      },
+      {
+        "expression": "0.2",
+        "label": "Depth",
+        "param": "d41",
+        "unit": "mm"
+      }
+    ],
+    "name": "Hole7",
+    "omitted": [],
+    "rolled_back": false,
+    "suppressed": false,
+    "type": "hole",
+    "type_name": "HoleFeature",
+    "warning": null
+  },
+  {
+    "definition": {
+      "component": 32,
+      "depth": "0.2",
+      "diameter": "5.800000000000001",
+      "direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "hole": {
+        "type": "simple"
+      },
+      "participants": [
+        "CornerBracket"
+      ],
+      "position": [
+        42.0,
+        0.0,
+        0.0
+      ]
+    },
+    "error": null,
+    "id": 54,
+    "inputs": [
+      {
+        "expression": "5.800000000000001",
+        "label": "Diameter",
+        "param": "d42",
+        "unit": "mm"
+      },
+      {
+        "expression": "0.2",
+        "label": "Depth",
+        "param": "d43",
+        "unit": "mm"
+      }
+    ],
+    "name": "Hole8",
+    "omitted": [],
+    "rolled_back": false,
+    "suppressed": false,
+    "type": "hole",
+    "type_name": "HoleFeature",
+    "warning": null
+  },
+  {
+    "definition": {
+      "component": 32,
+      "depth": "1",
+      "diameter": "10.4",
+      "direction": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "hole": {
+        "type": "simple"
+      },
+      "participants": [
+        "CornerBracket"
+      ],
+      "position": [
+        -12.0,
+        0.0,
+        -24.0
+      ]
+    },
+    "error": null,
+    "id": 55,
+    "inputs": [
+      {
+        "expression": "10.4",
+        "label": "Diameter",
+        "param": "d44",
+        "unit": "mm"
+      },
+      {
+        "expression": "1",
+        "label": "Depth",
+        "param": "d45",
+        "unit": "mm"
+      }
+    ],
+    "name": "Hole9",
+    "omitted": [],
+    "rolled_back": false,
+    "suppressed": false,
+    "type": "hole",
+    "type_name": "HoleFeature",
+    "warning": null
+  },
+  {
+    "definition": {
+      "component": 32,
+      "depth": "11",
+      "diameter": "5.4",
+      "direction": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "hole": {
+        "cs_angle": "90",
+        "cs_diameter": "10.4",
+        "type": "countersink"
+      },
+      "participants": [
+        "CornerBracket"
+      ],
+      "position": [
+        -11.0,
+        0.0,
+        -24.0
+      ]
+    },
+    "error": null,
+    "id": 56,
+    "inputs": [
+      {
+        "expression": "5.4",
+        "label": "Diameter",
+        "param": "d46",
+        "unit": "mm"
+      },
+      {
+        "expression": "11",
+        "label": "Depth",
+        "param": "d47",
+        "unit": "mm"
+      },
+      {
+        "expression": "10.4",
+        "label": "Countersink diameter",
+        "param": "d48",
+        "unit": "mm"
+      },
+      {
+        "expression": "90",
+        "label": "Countersink angle",
+        "param": "d49",
+        "unit": "deg"
+      }
+    ],
+    "name": "Hole10",
+    "omitted": [],
+    "rolled_back": false,
+    "suppressed": false,
+    "type": "hole",
+    "type_name": "HoleFeature",
+    "warning": null
+  },
+  {
+    "definition": {
+      "component": 32,
+      "depth": "0.2",
+      "diameter": "10.8",
+      "direction": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "hole": {
+        "type": "simple"
+      },
+      "participants": [
+        "CornerBracket"
+      ],
+      "position": [
+        -12.0,
+        0.0,
+        -24.0
+      ]
+    },
+    "error": null,
+    "id": 57,
+    "inputs": [
+      {
+        "expression": "10.8",
+        "label": "Diameter",
+        "param": "d50",
+        "unit": "mm"
+      },
+      {
+        "expression": "0.2",
+        "label": "Depth",
+        "param": "d51",
+        "unit": "mm"
+      }
+    ],
+    "name": "Hole11",
+    "omitted": [],
+    "rolled_back": false,
+    "suppressed": false,
+    "type": "hole",
+    "type_name": "HoleFeature",
+    "warning": null
+  },
+  {
+    "definition": {
+      "component": 32,
+      "depth": "0.2",
+      "diameter": "5.800000000000001",
+      "direction": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "hole": {
+        "type": "simple"
+      },
+      "participants": [
+        "CornerBracket"
+      ],
+      "position": [
+        0.0,
+        0.0,
+        -24.0
+      ]
+    },
+    "error": null,
+    "id": 58,
+    "inputs": [
+      {
+        "expression": "5.800000000000001",
+        "label": "Diameter",
+        "param": "d52",
+        "unit": "mm"
+      },
+      {
+        "expression": "0.2",
+        "label": "Depth",
+        "param": "d53",
+        "unit": "mm"
+      }
+    ],
+    "name": "Hole12",
+    "omitted": [],
+    "rolled_back": false,
+    "suppressed": false,
+    "type": "hole",
+    "type_name": "HoleFeature",
+    "warning": null
+  },
+  {
+    "definition": {
+      "component": 32,
+      "depth": "1",
+      "diameter": "10.4",
+      "direction": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "hole": {
+        "type": "simple"
+      },
+      "participants": [
+        "CornerBracket"
+      ],
+      "position": [
+        -12.0,
+        0.0,
+        -42.0
+      ]
+    },
+    "error": null,
+    "id": 59,
+    "inputs": [
+      {
+        "expression": "10.4",
+        "label": "Diameter",
+        "param": "d54",
+        "unit": "mm"
+      },
+      {
+        "expression": "1",
+        "label": "Depth",
+        "param": "d55",
+        "unit": "mm"
+      }
+    ],
+    "name": "Hole13",
+    "omitted": [],
+    "rolled_back": false,
+    "suppressed": false,
+    "type": "hole",
+    "type_name": "HoleFeature",
+    "warning": null
+  },
+  {
+    "definition": {
+      "component": 32,
+      "depth": "11",
+      "diameter": "5.4",
+      "direction": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "hole": {
+        "cs_angle": "90",
+        "cs_diameter": "10.4",
+        "type": "countersink"
+      },
+      "participants": [
+        "CornerBracket"
+      ],
+      "position": [
+        -11.0,
+        0.0,
+        -42.0
+      ]
+    },
+    "error": null,
+    "id": 60,
+    "inputs": [
+      {
+        "expression": "5.4",
+        "label": "Diameter",
+        "param": "d56",
+        "unit": "mm"
+      },
+      {
+        "expression": "11",
+        "label": "Depth",
+        "param": "d57",
+        "unit": "mm"
+      },
+      {
+        "expression": "10.4",
+        "label": "Countersink diameter",
+        "param": "d58",
+        "unit": "mm"
+      },
+      {
+        "expression": "90",
+        "label": "Countersink angle",
+        "param": "d59",
+        "unit": "deg"
+      }
+    ],
+    "name": "Hole14",
+    "omitted": [],
+    "rolled_back": false,
+    "suppressed": false,
+    "type": "hole",
+    "type_name": "HoleFeature",
+    "warning": null
+  },
+  {
+    "definition": {
+      "component": 32,
+      "depth": "0.2",
+      "diameter": "10.8",
+      "direction": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "hole": {
+        "type": "simple"
+      },
+      "participants": [
+        "CornerBracket"
+      ],
+      "position": [
+        -12.0,
+        0.0,
+        -42.0
+      ]
+    },
+    "error": null,
+    "id": 61,
+    "inputs": [
+      {
+        "expression": "10.8",
+        "label": "Diameter",
+        "param": "d60",
+        "unit": "mm"
+      },
+      {
+        "expression": "0.2",
+        "label": "Depth",
+        "param": "d61",
+        "unit": "mm"
+      }
+    ],
+    "name": "Hole15",
+    "omitted": [],
+    "rolled_back": false,
+    "suppressed": false,
+    "type": "hole",
+    "type_name": "HoleFeature",
+    "warning": null
+  },
+  {
+    "definition": {
+      "component": 32,
+      "depth": "0.2",
+      "diameter": "5.800000000000001",
+      "direction": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "hole": {
+        "type": "simple"
+      },
+      "participants": [
+        "CornerBracket"
+      ],
+      "position": [
+        0.0,
+        0.0,
+        -42.0
+      ]
+    },
+    "error": null,
+    "id": 62,
+    "inputs": [
+      {
+        "expression": "5.800000000000001",
+        "label": "Diameter",
+        "param": "d62",
+        "unit": "mm"
+      },
+      {
+        "expression": "0.2",
+        "label": "Depth",
+        "param": "d63",
+        "unit": "mm"
+      }
+    ],
+    "name": "Hole16",
+    "omitted": [],
+    "rolled_back": false,
+    "suppressed": false,
+    "type": "hole",
+    "type_name": "HoleFeature",
+    "warning": null
+  },
+  {
+    "definition": {
+      "component": 70,
+      "plane": {
+        "name": "XZ",
+        "type": "origin"
+      }
+    },
+    "error": null,
+    "id": 72,
+    "inputs": [],
+    "name": "d7_GlassStrip__Profile",
+    "omitted": [
+      {
+        "field": "sketch",
+        "what": "the sketch geometry (sketch.inspect; edit it with the sketch commands)"
+      }
+    ],
+    "rolled_back": false,
+    "suppressed": false,
+    "type": "sketch",
+    "type_name": "Sketch",
+    "warning": null
+  },
+  {
+    "definition": {
+      "body_names": [
+        "GlassStrip"
+      ],
+      "component": 70,
+      "extent": {
+        "convention": "total_distance",
+        "direction": "positive",
+        "distance": "glazing_wood_depth"
+      },
+      "operation": "new_body",
+      "profiles": {
+        "type": "all"
+      },
+      "sketch": 72
+    },
+    "error": null,
+    "id": 73,
+    "inputs": [
+      {
+        "expression": "glazing_wood_depth",
+        "label": "Distance",
+        "param": "d64",
+        "unit": "mm"
+      }
+    ],
+    "name": "Extrude7",
+    "omitted": [],
+    "rolled_back": false,
+    "suppressed": false,
+    "type": "extrude",
+    "type_name": "ExtrudeFeature",
+    "warning": null
+  },
+  {
+    "definition": {
+      "component": 75,
+      "plane": {
+        "name": "XZ",
+        "type": "origin"
+      }
+    },
+    "error": null,
+    "id": 77,
+    "inputs": [],
+    "name": "d8_GlassStrip_2__Profile",
+    "omitted": [
+      {
+        "field": "sketch",
+        "what": "the sketch geometry (sketch.inspect; edit it with the sketch commands)"
+      }
+    ],
+    "rolled_back": false,
+    "suppressed": false,
+    "type": "sketch",
+    "type_name": "Sketch",
+    "warning": null
+  },
+  {
+    "definition": {
+      "body_names": [
+        "GlassStrip_2"
+      ],
+      "component": 75,
+      "extent": {
+        "convention": "total_distance",
+        "direction": "positive",
+        "distance": "glazing_wood_depth"
+      },
+      "operation": "new_body",
+      "profiles": {
+        "type": "all"
+      },
+      "sketch": 77
+    },
+    "error": null,
+    "id": 78,
+    "inputs": [
+      {
+        "expression": "glazing_wood_depth",
+        "label": "Distance",
+        "param": "d65",
+        "unit": "mm"
+      }
+    ],
+    "name": "Extrude8",
+    "omitted": [],
+    "rolled_back": false,
+    "suppressed": false,
+    "type": "extrude",
+    "type_name": "ExtrudeFeature",
+    "warning": null
+  },
+  {
+    "definition": {
+      "body_names": [
+        "Window"
+      ],
+      "component": 80,
+      "corner": [
+        -420.0,
+        "glazing_wood_depth",
+        "frame_wood_thickness + ((opening_height - 360 mm) / 2)"
+      ],
+      "height": "360",
+      "length": "840",
+      "operation": "new_body",
+      "width": "4"
+    },
+    "error": null,
+    "id": 82,
+    "inputs": [
+      {
+        "expression": "840",
+        "label": "Length",
+        "param": "d66",
+        "unit": "mm"
+      },
+      {
+        "expression": "4",
+        "label": "Width",
+        "param": "d67",
+        "unit": "mm"
+      },
+      {
+        "expression": "360",
+        "label": "Height",
+        "param": "d68",
+        "unit": "mm"
+      }
+    ],
+    "name": "Box5",
+    "omitted": [],
+    "rolled_back": false,
+    "suppressed": false,
+    "type": "box",
+    "type_name": "BoxFeature",
+    "warning": null
+  },
+  {
+    "constraints": [],
+    "curves": [
+      {
+        "construction": false,
+        "end": "a.end",
+        "end_at": [
+          79.85,
+          0.0
+        ],
+        "fixed": false,
+        "fully_constrained": false,
+        "id": "a",
+        "start": "a.start",
+        "start_at": [
+          -79.85,
+          0.0
+        ],
+        "type": "line"
+      },
+      {
+        "construction": false,
+        "end": "b.end",
+        "end_at": [
+          79.85,
+          -319.71
+        ],
+        "fixed": false,
+        "fully_constrained": false,
+        "id": "b",
+        "start": "a.end",
+        "start_at": [
+          79.85,
+          0.0
+        ],
+        "type": "line"
+      },
+      {
+        "construction": false,
+        "end": "c.end",
+        "end_at": [
+          -79.85,
+          -319.71
+        ],
+        "fixed": false,
+        "fully_constrained": false,
+        "id": "c",
+        "start": "b.end",
+        "start_at": [
+          79.85,
+          -319.71
+        ],
+        "type": "line"
+      },
+      {
+        "construction": false,
+        "end": "a.start",
+        "end_at": [
+          -79.85,
+          0.0
+        ],
+        "fixed": false,
+        "fully_constrained": false,
+        "id": "d",
+        "start": "c.end",
+        "start_at": [
+          -79.85,
+          -319.71
+        ],
+        "type": "line"
+      }
+    ],
+    "dof": 8,
+    "failing": [],
+    "fully_constrained": false,
+    "id": 11,
+    "links": [],
+    "name": "d1_Hub75PanelBasic__Profile",
+    "planar_dof": 8,
+    "plane": {
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "x_dir": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "y_dir": [
+        0.0,
+        0.0,
+        -1.0
+      ]
+    },
+    "points": [
+      {
+        "at": [
+          0.0,
+          0.0
+        ],
+        "fixed": true,
+        "fully_constrained": true,
+        "id": "origin",
+        "link": null,
+        "world": [
+          0.0,
+          32.25,
+          33.14500000000001
+        ]
+      },
+      {
+        "at": [
+          -79.85,
+          0.0
+        ],
+        "fixed": false,
+        "fully_constrained": false,
+        "id": "a.start",
+        "link": null,
+        "world": [
+          -79.85,
+          32.25,
+          33.14500000000001
+        ]
+      },
+      {
+        "at": [
+          79.85,
+          0.0
+        ],
+        "fixed": false,
+        "fully_constrained": false,
+        "id": "a.end",
+        "link": null,
+        "world": [
+          79.85,
+          32.25,
+          33.14500000000001
+        ]
+      },
+      {
+        "at": [
+          79.85,
+          -319.71
+        ],
+        "fixed": false,
+        "fully_constrained": false,
+        "id": "b.end",
+        "link": null,
+        "world": [
+          79.85,
+          32.25,
+          352.855
+        ]
+      },
+      {
+        "at": [
+          -79.85,
+          -319.71
+        ],
+        "fixed": false,
+        "fully_constrained": false,
+        "id": "c.end",
+        "link": null,
+        "world": [
+          -79.85,
+          32.25,
+          352.855
+        ]
+      }
+    ],
+    "profiles": [
+      {
+        "area_mm2": 51057.68699999999,
+        "centroid_sketch": [
+          0.0,
+          -159.855
+        ],
+        "curves": [
+          "a",
+          "d",
+          "c",
+          "b"
+        ],
+        "holes": [],
+        "index": 0
+      }
+    ],
+    "profiles_3d": [],
+    "status": "solved",
+    "visible": false,
+    "wire_constraints": [],
+    "wires": [],
+    "wires_solve": null,
+    "world_plane": {
+      "origin": [
+        0.0,
+        32.25,
+        33.14500000000001
+      ],
+      "x_dir": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "y_dir": [
+        0.0,
+        0.0,
+        -1.0
+      ]
+    }
+  },
+  {
+    "constraints": [
+      {
+        "id": "k1",
+        "name": "Coincident",
+        "p": 0,
+        "q": 1,
+        "type": "coincident"
+      }
+    ],
+    "curves": [
+      {
+        "construction": false,
+        "end": "i_corner.end",
+        "end_at": [
+          59.4,
+          0.0
+        ],
+        "fixed": false,
+        "fully_constrained": false,
+        "id": "i_corner",
+        "start": "i_corner.start",
+        "start_at": [
+          0.0,
+          0.0
+        ],
+        "type": "line"
+      },
+      {
+        "construction": false,
+        "end": "tip_hor_relief.end",
+        "end_at": [
+          60.0,
+          -0.6
+        ],
+        "fixed": false,
+        "fully_constrained": false,
+        "id": "tip_hor_relief",
+        "start": "i_corner.end",
+        "start_at": [
+          59.4,
+          0.0
+        ],
+        "type": "line"
+      },
+      {
+        "construction": false,
+        "end": "o_hor_tip.end",
+        "end_at": [
+          60.0,
+          -9.0
+        ],
+        "fixed": false,
+        "fully_constrained": false,
+        "id": "o_hor_tip",
+        "start": "tip_hor_relief.end",
+        "start_at": [
+          60.0,
+          -0.6
+        ],
+        "type": "line"
+      },
+      {
+        "construction": false,
+        "end": "o_hor_bevel.end",
+        "end_at": [
+          57.0,
+          -12.0
+        ],
+        "fixed": false,
+        "fully_constrained": false,
+        "id": "o_hor_bevel",
+        "start": "o_hor_tip.end",
+        "start_at": [
+          60.0,
+          -9.0
+        ],
+        "type": "line"
+      },
+      {
+        "construction": false,
+        "end": "o_hor.end",
+        "end_at": [
+          -6.0,
+          -12.0
+        ],
+        "fixed": false,
+        "fully_constrained": false,
+        "id": "o_hor",
+        "start": "o_hor_bevel.end",
+        "start_at": [
+          57.0,
+          -12.0
+        ],
+        "type": "line"
+      },
+      {
+        "construction": false,
+        "end": "o_corner.end",
+        "end_at": [
+          -12.0,
+          -6.0
+        ],
+        "fixed": false,
+        "fully_constrained": false,
+        "id": "o_corner",
+        "start": "o_hor.end",
+        "start_at": [
+          -6.0,
+          -12.0
+        ],
+        "type": "line"
+      },
+      {
+        "construction": false,
+        "end": "o_vert.end",
+        "end_at": [
+          -12.0,
+          57.0
+        ],
+        "fixed": false,
+        "fully_constrained": false,
+        "id": "o_vert",
+        "start": "o_corner.end",
+        "start_at": [
+          -12.0,
+          -6.0
+        ],
+        "type": "line"
+      },
+      {
+        "construction": false,
+        "end": "o_vert_bevel.end",
+        "end_at": [
+          -9.0,
+          60.0
+        ],
+        "fixed": false,
+        "fully_constrained": false,
+        "id": "o_vert_bevel",
+        "start": "o_vert.end",
+        "start_at": [
+          -12.0,
+          57.0
+        ],
+        "type": "line"
+      },
+      {
+        "construction": false,
+        "end": "o_vert_end.end",
+        "end_at": [
+          -0.6,
+          60.0
+        ],
+        "fixed": false,
+        "fully_constrained": false,
+        "id": "o_vert_end",
+        "start": "o_vert_bevel.end",
+        "start_at": [
+          -9.0,
+          60.0
+        ],
+        "type": "line"
+      },
+      {
+        "construction": false,
+        "end": "tip_vert_relief.end",
+        "end_at": [
+          0.0,
+          59.4
+        ],
+        "fixed": false,
+        "fully_constrained": false,
+        "id": "tip_vert_relief",
+        "start": "o_vert_end.end",
+        "start_at": [
+          -0.6,
+          60.0
+        ],
+        "type": "line"
+      },
+      {
+        "construction": false,
+        "end": "i_corner.start",
+        "end_at": [
+          0.0,
+          0.0
+        ],
+        "fixed": false,
+        "fully_constrained": false,
+        "id": "v_tip",
+        "start": "tip_vert_relief.end",
+        "start_at": [
+          0.0,
+          59.4
+        ],
+        "type": "line"
+      }
+    ],
+    "dof": 20,
+    "failing": [],
+    "fully_constrained": false,
+    "id": 34,
+    "links": [],
+    "name": "d6_CornerBracket__Profile",
+    "planar_dof": 20,
+    "plane": {
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "x_dir": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "y_dir": [
+        0.0,
+        0.0,
+        -1.0
+      ]
+    },
+    "points": [
+      {
+        "at": [
+          0.0,
+          0.0
+        ],
+        "fixed": true,
+        "fully_constrained": true,
+        "id": "origin",
+        "link": null,
+        "world": [
+          -434.0,
+          12.0,
+          386.0
+        ]
+      },
+      {
+        "at": [
+          0.0,
+          0.0
+        ],
+        "fixed": false,
+        "fully_constrained": true,
+        "id": "i_corner.start",
+        "link": null,
+        "world": [
+          -434.0,
+          12.0,
+          386.0
+        ]
+      },
+      {
+        "at": [
+          59.4,
+          0.0
+        ],
+        "fixed": false,
+        "fully_constrained": false,
+        "id": "i_corner.end",
+        "link": null,
+        "world": [
+          -374.6,
+          12.0,
+          386.0
+        ]
+      },
+      {
+        "at": [
+          60.0,
+          -0.6
+        ],
+        "fixed": false,
+        "fully_constrained": false,
+        "id": "tip_hor_relief.end",
+        "link": null,
+        "world": [
+          -374.0,
+          12.0,
+          386.6
+        ]
+      },
+      {
+        "at": [
+          60.0,
+          -9.0
+        ],
+        "fixed": false,
+        "fully_constrained": false,
+        "id": "o_hor_tip.end",
+        "link": null,
+        "world": [
+          -374.0,
+          12.0,
+          395.0
+        ]
+      },
+      {
+        "at": [
+          57.0,
+          -12.0
+        ],
+        "fixed": false,
+        "fully_constrained": false,
+        "id": "o_hor_bevel.end",
+        "link": null,
+        "world": [
+          -377.0,
+          12.0,
+          398.0
+        ]
+      },
+      {
+        "at": [
+          -6.0,
+          -12.0
+        ],
+        "fixed": false,
+        "fully_constrained": false,
+        "id": "o_hor.end",
+        "link": null,
+        "world": [
+          -440.0,
+          12.0,
+          398.0
+        ]
+      },
+      {
+        "at": [
+          -12.0,
+          -6.0
+        ],
+        "fixed": false,
+        "fully_constrained": false,
+        "id": "o_corner.end",
+        "link": null,
+        "world": [
+          -446.0,
+          12.0,
+          392.0
+        ]
+      },
+      {
+        "at": [
+          -12.0,
+          57.0
+        ],
+        "fixed": false,
+        "fully_constrained": false,
+        "id": "o_vert.end",
+        "link": null,
+        "world": [
+          -446.0,
+          12.0,
+          329.0
+        ]
+      },
+      {
+        "at": [
+          -9.0,
+          60.0
+        ],
+        "fixed": false,
+        "fully_constrained": false,
+        "id": "o_vert_bevel.end",
+        "link": null,
+        "world": [
+          -443.0,
+          12.0,
+          326.0
+        ]
+      },
+      {
+        "at": [
+          -0.6,
+          60.0
+        ],
+        "fixed": false,
+        "fully_constrained": false,
+        "id": "o_vert_end.end",
+        "link": null,
+        "world": [
+          -434.6,
+          12.0,
+          326.0
+        ]
+      },
+      {
+        "at": [
+          0.0,
+          59.4
+        ],
+        "fixed": false,
+        "fully_constrained": false,
+        "id": "tip_vert_relief.end",
+        "link": null,
+        "world": [
+          -434.0,
+          12.0,
+          326.6
+        ]
+      }
+    ],
+    "profiles": [
+      {
+        "area_mm2": 1556.6399999999999,
+        "centroid_sketch": [
+          10.515772432932469,
+          10.515772432932469
+        ],
+        "curves": [
+          "i_corner",
+          "v_tip",
+          "tip_vert_relief",
+          "o_vert_end",
+          "o_vert_bevel",
+          "o_vert",
+          "o_corner",
+          "o_hor",
+          "o_hor_bevel",
+          "o_hor_tip",
+          "tip_hor_relief"
+        ],
+        "holes": [],
+        "index": 0
+      }
+    ],
+    "profiles_3d": [],
+    "status": "solved",
+    "visible": false,
+    "wire_constraints": [],
+    "wires": [],
+    "wires_solve": null,
+    "world_plane": {
+      "origin": [
+        -434.0,
+        12.0,
+        386.0
+      ],
+      "x_dir": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "y_dir": [
+        0.0,
+        0.0,
+        -1.0
+      ]
+    }
+  },
+  {
+    "constraints": [],
+    "curves": [
+      {
+        "construction": false,
+        "end": "a.end",
+        "end_at": [
+          1.0,
+          -1.0
+        ],
+        "fixed": false,
+        "fully_constrained": false,
+        "id": "a",
+        "start": "a.start",
+        "start_at": [
+          -1.6,
+          -1.0
+        ],
+        "type": "line"
+      },
+      {
+        "construction": false,
+        "end": "b.end",
+        "end_at": [
+          1.0,
+          1.6
+        ],
+        "fixed": false,
+        "fully_constrained": false,
+        "id": "b",
+        "start": "a.end",
+        "start_at": [
+          1.0,
+          -1.0
+        ],
+        "type": "line"
+      },
+      {
+        "construction": false,
+        "end": "a.start",
+        "end_at": [
+          -1.6,
+          -1.0
+        ],
+        "fixed": false,
+        "fully_constrained": false,
+        "id": "c",
+        "start": "b.end",
+        "start_at": [
+          1.0,
+          1.6
+        ],
+        "type": "line"
+      }
+    ],
+    "dof": 6,
+    "failing": [],
+    "fully_constrained": false,
+    "id": 39,
+    "links": [],
+    "name": "d6_CornerBracket__Horizontal tip relief +Y",
+    "planar_dof": 6,
+    "plane": {
+      "origin": [
+        57.292893218813454,
+        12.707106781186548,
+        0.0
+      ],
+      "x_dir": [
+        0.7071067811865476,
+        0.7071067811865475,
+        0.0
+      ],
+      "y_dir": [
+        -0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "points": [
+      {
+        "at": [
+          0.0,
+          0.0
+        ],
+        "fixed": true,
+        "fully_constrained": true,
+        "id": "origin",
+        "link": null,
+        "world": [
+          -376.70710678118655,
+          24.707106781186546,
+          386.0
+        ]
+      },
+      {
+        "at": [
+          -1.6,
+          -1.0
+        ],
+        "fixed": false,
+        "fully_constrained": false,
+        "id": "a.start",
+        "link": null,
+        "world": [
+          -377.838477631085,
+          23.57573593128807,
+          385.0
+        ]
+      },
+      {
+        "at": [
+          1.0,
+          -1.0
+        ],
+        "fixed": false,
+        "fully_constrained": false,
+        "id": "a.end",
+        "link": null,
+        "world": [
+          -376.0,
+          25.414213562373092,
+          385.0
+        ]
+      },
+      {
+        "at": [
+          1.0,
+          1.6
+        ],
+        "fixed": false,
+        "fully_constrained": false,
+        "id": "b.end",
+        "link": null,
+        "world": [
+          -376.0,
+          25.414213562373092,
+          387.6
+        ]
+      }
+    ],
+    "profiles": [
+      {
+        "area_mm2": 3.3800000000000003,
+        "centroid_sketch": [
+          0.1333333333333333,
+          -0.1333333333333333
+        ],
+        "curves": [
+          "a",
+          "b",
+          "c"
+        ],
+        "holes": [],
+        "index": 0
+      }
+    ],
+    "profiles_3d": [],
+    "status": "solved",
+    "visible": false,
+    "wire_constraints": [],
+    "wires": [],
+    "wires_solve": null,
+    "world_plane": {
+      "origin": [
+        -376.70710678118655,
+        24.707106781186546,
+        386.0
+      ],
+      "x_dir": [
+        0.7071067811865476,
+        0.7071067811865475,
+        0.0
+      ],
+      "y_dir": [
+        -0.0,
+        0.0,
+        1.0
+      ]
+    }
+  },
+  {
+    "constraints": [],
+    "curves": [
+      {
+        "construction": false,
+        "end": "a.end",
+        "end_at": [
+          1.0,
+          -1.0
+        ],
+        "fixed": false,
+        "fully_constrained": false,
+        "id": "a",
+        "start": "a.start",
+        "start_at": [
+          -1.6,
+          -1.0
+        ],
+        "type": "line"
+      },
+      {
+        "construction": false,
+        "end": "b.end",
+        "end_at": [
+          1.0,
+          1.6
+        ],
+        "fixed": false,
+        "fully_constrained": false,
+        "id": "b",
+        "start": "a.end",
+        "start_at": [
+          1.0,
+          -1.0
+        ],
+        "type": "line"
+      },
+      {
+        "construction": false,
+        "end": "a.start",
+        "end_at": [
+          -1.6,
+          -1.0
+        ],
+        "fixed": false,
+        "fully_constrained": false,
+        "id": "c",
+        "start": "b.end",
+        "start_at": [
+          1.0,
+          1.6
+        ],
+        "type": "line"
+      }
+    ],
+    "dof": 6,
+    "failing": [],
+    "fully_constrained": false,
+    "id": 41,
+    "links": [],
+    "name": "d6_CornerBracket__Horizontal tip relief -Y",
+    "planar_dof": 6,
+    "plane": {
+      "origin": [
+        57.292893218813454,
+        -12.707106781186548,
+        0.0
+      ],
+      "x_dir": [
+        0.7071067811865476,
+        -0.7071067811865475,
+        0.0
+      ],
+      "y_dir": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "points": [
+      {
+        "at": [
+          0.0,
+          0.0
+        ],
+        "fixed": true,
+        "fully_constrained": true,
+        "id": "origin",
+        "link": null,
+        "world": [
+          -376.70710678118655,
+          -0.7071067811865479,
+          386.0
+        ]
+      },
+      {
+        "at": [
+          -1.6,
+          -1.0
+        ],
+        "fixed": false,
+        "fully_constrained": false,
+        "id": "a.start",
+        "link": null,
+        "world": [
+          -377.838477631085,
+          0.4242640687119281,
+          385.0
+        ]
+      },
+      {
+        "at": [
+          1.0,
+          -1.0
+        ],
+        "fixed": false,
+        "fully_constrained": false,
+        "id": "a.end",
+        "link": null,
+        "world": [
+          -376.0,
+          -1.4142135623730954,
+          385.0
+        ]
+      },
+      {
+        "at": [
+          1.0,
+          1.6
+        ],
+        "fixed": false,
+        "fully_constrained": false,
+        "id": "b.end",
+        "link": null,
+        "world": [
+          -376.0,
+          -1.4142135623730954,
+          387.6
+        ]
+      }
+    ],
+    "profiles": [
+      {
+        "area_mm2": 3.3800000000000003,
+        "centroid_sketch": [
+          0.1333333333333333,
+          -0.1333333333333333
+        ],
+        "curves": [
+          "a",
+          "b",
+          "c"
+        ],
+        "holes": [],
+        "index": 0
+      }
+    ],
+    "profiles_3d": [],
+    "status": "solved",
+    "visible": false,
+    "wire_constraints": [],
+    "wires": [],
+    "wires_solve": null,
+    "world_plane": {
+      "origin": [
+        -376.70710678118655,
+        -0.7071067811865479,
+        386.0
+      ],
+      "x_dir": [
+        0.7071067811865476,
+        -0.7071067811865475,
+        0.0
+      ],
+      "y_dir": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  },
+  {
+    "constraints": [],
+    "curves": [
+      {
+        "construction": false,
+        "end": "a.end",
+        "end_at": [
+          1.0,
+          -1.0
+        ],
+        "fixed": false,
+        "fully_constrained": false,
+        "id": "a",
+        "start": "a.start",
+        "start_at": [
+          -1.6,
+          -1.0
+        ],
+        "type": "line"
+      },
+      {
+        "construction": false,
+        "end": "b.end",
+        "end_at": [
+          1.0,
+          1.6
+        ],
+        "fixed": false,
+        "fully_constrained": false,
+        "id": "b",
+        "start": "a.end",
+        "start_at": [
+          1.0,
+          -1.0
+        ],
+        "type": "line"
+      },
+      {
+        "construction": false,
+        "end": "a.start",
+        "end_at": [
+          -1.6,
+          -1.0
+        ],
+        "fixed": false,
+        "fully_constrained": false,
+        "id": "c",
+        "start": "b.end",
+        "start_at": [
+          1.0,
+          1.6
+        ],
+        "type": "line"
+      }
+    ],
+    "dof": 6,
+    "failing": [],
+    "fully_constrained": false,
+    "id": 43,
+    "links": [],
+    "name": "d6_CornerBracket__Vertical tip relief +Y",
+    "planar_dof": 6,
+    "plane": {
+      "origin": [
+        0.0,
+        9.292893218813452,
+        -60.707106781186546
+      ],
+      "x_dir": [
+        0.0,
+        0.7071067811865476,
+        -0.7071067811865475
+      ],
+      "y_dir": [
+        -1.0,
+        0.0,
+        0.0
+      ]
+    },
+    "points": [
+      {
+        "at": [
+          0.0,
+          0.0
+        ],
+        "fixed": true,
+        "fully_constrained": true,
+        "id": "origin",
+        "link": null,
+        "world": [
+          -434.0,
+          21.292893218813454,
+          325.29289321881345
+        ]
+      },
+      {
+        "at": [
+          -1.6,
+          -1.0
+        ],
+        "fixed": false,
+        "fully_constrained": false,
+        "id": "a.start",
+        "link": null,
+        "world": [
+          -433.0,
+          20.161522368914977,
+          326.4242640687119
+        ]
+      },
+      {
+        "at": [
+          1.0,
+          -1.0
+        ],
+        "fixed": false,
+        "fully_constrained": false,
+        "id": "a.end",
+        "link": null,
+        "world": [
+          -433.0,
+          22.0,
+          324.5857864376269
+        ]
+      },
+      {
+        "at": [
+          1.0,
+          1.6
+        ],
+        "fixed": false,
+        "fully_constrained": false,
+        "id": "b.end",
+        "link": null,
+        "world": [
+          -435.6,
+          22.0,
+          324.5857864376269
+        ]
+      }
+    ],
+    "profiles": [
+      {
+        "area_mm2": 3.3800000000000003,
+        "centroid_sketch": [
+          0.1333333333333333,
+          -0.1333333333333333
+        ],
+        "curves": [
+          "a",
+          "b",
+          "c"
+        ],
+        "holes": [],
+        "index": 0
+      }
+    ],
+    "profiles_3d": [],
+    "status": "solved",
+    "visible": false,
+    "wire_constraints": [],
+    "wires": [],
+    "wires_solve": null,
+    "world_plane": {
+      "origin": [
+        -434.0,
+        21.292893218813454,
+        325.29289321881345
+      ],
+      "x_dir": [
+        0.0,
+        0.7071067811865476,
+        -0.7071067811865475
+      ],
+      "y_dir": [
+        -1.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  {
+    "constraints": [],
+    "curves": [
+      {
+        "construction": false,
+        "end": "a.end",
+        "end_at": [
+          1.0,
+          -1.0
+        ],
+        "fixed": false,
+        "fully_constrained": false,
+        "id": "a",
+        "start": "a.start",
+        "start_at": [
+          -1.6,
+          -1.0
+        ],
+        "type": "line"
+      },
+      {
+        "construction": false,
+        "end": "b.end",
+        "end_at": [
+          1.0,
+          1.6
+        ],
+        "fixed": false,
+        "fully_constrained": false,
+        "id": "b",
+        "start": "a.end",
+        "start_at": [
+          1.0,
+          -1.0
+        ],
+        "type": "line"
+      },
+      {
+        "construction": false,
+        "end": "a.start",
+        "end_at": [
+          -1.6,
+          -1.0
+        ],
+        "fixed": false,
+        "fully_constrained": false,
+        "id": "c",
+        "start": "b.end",
+        "start_at": [
+          1.0,
+          1.6
+        ],
+        "type": "line"
+      }
+    ],
+    "dof": 6,
+    "failing": [],
+    "fully_constrained": false,
+    "id": 45,
+    "links": [],
+    "name": "d6_CornerBracket__Vertical tip relief -Y",
+    "planar_dof": 6,
+    "plane": {
+      "origin": [
+        0.0,
+        -9.292893218813452,
+        -60.707106781186546
+      ],
+      "x_dir": [
+        0.0,
+        -0.7071067811865476,
+        -0.7071067811865475
+      ],
+      "y_dir": [
+        -1.0,
+        0.0,
+        -0.0
+      ]
+    },
+    "points": [
+      {
+        "at": [
+          0.0,
+          0.0
+        ],
+        "fixed": true,
+        "fully_constrained": true,
+        "id": "origin",
+        "link": null,
+        "world": [
+          -434.0,
+          2.707106781186548,
+          325.29289321881345
+        ]
+      },
+      {
+        "at": [
+          -1.6,
+          -1.0
+        ],
+        "fixed": false,
+        "fully_constrained": false,
+        "id": "a.start",
+        "link": null,
+        "world": [
+          -433.0,
+          3.8384776310850244,
+          326.4242640687119
+        ]
+      },
+      {
+        "at": [
+          1.0,
+          -1.0
+        ],
+        "fixed": false,
+        "fully_constrained": false,
+        "id": "a.end",
+        "link": null,
+        "world": [
+          -433.0,
+          2.0000000000000004,
+          324.5857864376269
+        ]
+      },
+      {
+        "at": [
+          1.0,
+          1.6
+        ],
+        "fixed": false,
+        "fully_constrained": false,
+        "id": "b.end",
+        "link": null,
+        "world": [
+          -435.6,
+          2.0000000000000004,
+          324.5857864376269
+        ]
+      }
+    ],
+    "profiles": [
+      {
+        "area_mm2": 3.3800000000000003,
+        "centroid_sketch": [
+          0.1333333333333333,
+          -0.1333333333333333
+        ],
+        "curves": [
+          "a",
+          "b",
+          "c"
+        ],
+        "holes": [],
+        "index": 0
+      }
+    ],
+    "profiles_3d": [],
+    "status": "solved",
+    "visible": false,
+    "wire_constraints": [],
+    "wires": [],
+    "wires_solve": null,
+    "world_plane": {
+      "origin": [
+        -434.0,
+        2.707106781186548,
+        325.29289321881345
+      ],
+      "x_dir": [
+        0.0,
+        -0.7071067811865476,
+        -0.7071067811865475
+      ],
+      "y_dir": [
+        -1.0,
+        0.0,
+        -0.0
+      ]
+    }
+  },
+  {
+    "constraints": [],
+    "curves": [
+      {
+        "construction": false,
+        "end": "p2",
+        "end_at": [
+          422.0,
+          0.0
+        ],
+        "fixed": false,
+        "fully_constrained": true,
+        "id": "a",
+        "start": "p1",
+        "start_at": [
+          -422.0,
+          0.0
+        ],
+        "type": "line"
+      },
+      {
+        "construction": false,
+        "end": "p3",
+        "end_at": [
+          410.0,
+          -12.0
+        ],
+        "fixed": false,
+        "fully_constrained": true,
+        "id": "b",
+        "start": "p2",
+        "start_at": [
+          422.0,
+          0.0
+        ],
+        "type": "line"
+      },
+      {
+        "construction": false,
+        "end": "p4",
+        "end_at": [
+          -410.0,
+          -12.0
+        ],
+        "fixed": false,
+        "fully_constrained": true,
+        "id": "c",
+        "start": "p3",
+        "start_at": [
+          410.0,
+          -12.0
+        ],
+        "type": "line"
+      },
+      {
+        "construction": false,
+        "end": "p1",
+        "end_at": [
+          -422.0,
+          0.0
+        ],
+        "fixed": false,
+        "fully_constrained": true,
+        "id": "d",
+        "start": "p4",
+        "start_at": [
+          -410.0,
+          -12.0
+        ],
+        "type": "line"
+      }
+    ],
+    "dof": 0,
+    "failing": [],
+    "fully_constrained": true,
+    "id": 72,
+    "links": [],
+    "name": "d7_GlassStrip__Profile",
+    "planar_dof": 0,
+    "plane": {
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "x_dir": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "y_dir": [
+        0.0,
+        0.0,
+        -1.0
+      ]
+    },
+    "points": [
+      {
+        "at": [
+          0.0,
+          0.0
+        ],
+        "fixed": true,
+        "fully_constrained": true,
+        "id": "origin",
+        "link": null,
+        "world": [
+          0.0,
+          0.0,
+          12.0
+        ]
+      },
+      {
+        "at": [
+          -422.0,
+          0.0
+        ],
+        "fixed": true,
+        "fixed_by": {
+          "x": "-(opening_width / 2)"
+        },
+        "fully_constrained": true,
+        "id": "p1",
+        "link": null,
+        "world": [
+          -422.0,
+          0.0,
+          12.0
+        ]
+      },
+      {
+        "at": [
+          422.0,
+          0.0
+        ],
+        "fixed": true,
+        "fixed_by": {
+          "x": "opening_width / 2"
+        },
+        "fully_constrained": true,
+        "id": "p2",
+        "link": null,
+        "world": [
+          422.0,
+          0.0,
+          12.0
+        ]
+      },
+      {
+        "at": [
+          410.0,
+          -12.0
+        ],
+        "fixed": true,
+        "fixed_by": {
+          "x": "(opening_width / 2) - (glazing_wood_width)",
+          "y": "-(glazing_wood_width)"
+        },
+        "fully_constrained": true,
+        "id": "p3",
+        "link": null,
+        "world": [
+          410.0,
+          0.0,
+          24.0
+        ]
+      },
+      {
+        "at": [
+          -410.0,
+          -12.0
+        ],
+        "fixed": true,
+        "fixed_by": {
+          "x": "(-(opening_width / 2)) + (glazing_wood_width)",
+          "y": "-(glazing_wood_width)"
+        },
+        "fully_constrained": true,
+        "id": "p4",
+        "link": null,
+        "world": [
+          -410.0,
+          0.0,
+          24.0
+        ]
+      }
+    ],
+    "profiles": [
+      {
+        "area_mm2": 9984.0,
+        "centroid_sketch": [
+          0.0,
+          -5.971153846153846
+        ],
+        "curves": [
+          "a",
+          "d",
+          "c",
+          "b"
+        ],
+        "holes": [],
+        "index": 0
+      }
+    ],
+    "profiles_3d": [],
+    "status": "solved",
+    "visible": false,
+    "wire_constraints": [],
+    "wires": [],
+    "wires_solve": null,
+    "world_plane": {
+      "origin": [
+        0.0,
+        0.0,
+        12.0
+      ],
+      "x_dir": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "y_dir": [
+        0.0,
+        0.0,
+        -1.0
+      ]
+    }
+  },
+  {
+    "constraints": [],
+    "curves": [
+      {
+        "construction": false,
+        "end": "p2",
+        "end_at": [
+          181.0,
+          0.0
+        ],
+        "fixed": false,
+        "fully_constrained": true,
+        "id": "a",
+        "start": "p1",
+        "start_at": [
+          -181.0,
+          0.0
+        ],
+        "type": "line"
+      },
+      {
+        "construction": false,
+        "end": "p3",
+        "end_at": [
+          169.0,
+          -12.0
+        ],
+        "fixed": false,
+        "fully_constrained": true,
+        "id": "b",
+        "start": "p2",
+        "start_at": [
+          181.0,
+          0.0
+        ],
+        "type": "line"
+      },
+      {
+        "construction": false,
+        "end": "p4",
+        "end_at": [
+          -169.0,
+          -12.0
+        ],
+        "fixed": false,
+        "fully_constrained": true,
+        "id": "c",
+        "start": "p3",
+        "start_at": [
+          169.0,
+          -12.0
+        ],
+        "type": "line"
+      },
+      {
+        "construction": false,
+        "end": "p1",
+        "end_at": [
+          -181.0,
+          0.0
+        ],
+        "fixed": false,
+        "fully_constrained": true,
+        "id": "d",
+        "start": "p4",
+        "start_at": [
+          -169.0,
+          -12.0
+        ],
+        "type": "line"
+      }
+    ],
+    "dof": 0,
+    "failing": [],
+    "fully_constrained": true,
+    "id": 77,
+    "links": [],
+    "name": "d8_GlassStrip_2__Profile",
+    "planar_dof": 0,
+    "plane": {
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "x_dir": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "y_dir": [
+        0.0,
+        0.0,
+        -1.0
+      ]
+    },
+    "points": [
+      {
+        "at": [
+          0.0,
+          0.0
+        ],
+        "fixed": true,
+        "fully_constrained": true,
+        "id": "origin",
+        "link": null,
+        "world": [
+          -422.0,
+          0.0,
+          193.0
+        ]
+      },
+      {
+        "at": [
+          -181.0,
+          0.0
+        ],
+        "fixed": true,
+        "fixed_by": {
+          "x": "-(opening_height / 2)"
+        },
+        "fully_constrained": true,
+        "id": "p1",
+        "link": null,
+        "world": [
+          -422.0,
+          0.0,
+          374.0
+        ]
+      },
+      {
+        "at": [
+          181.0,
+          0.0
+        ],
+        "fixed": true,
+        "fixed_by": {
+          "x": "opening_height / 2"
+        },
+        "fully_constrained": true,
+        "id": "p2",
+        "link": null,
+        "world": [
+          -422.0,
+          0.0,
+          12.0
+        ]
+      },
+      {
+        "at": [
+          169.0,
+          -12.0
+        ],
+        "fixed": true,
+        "fixed_by": {
+          "x": "(opening_height / 2) - (glazing_wood_width)",
+          "y": "-(glazing_wood_width)"
+        },
+        "fully_constrained": true,
+        "id": "p3",
+        "link": null,
+        "world": [
+          -410.0,
+          0.0,
+          24.0
+        ]
+      },
+      {
+        "at": [
+          -169.0,
+          -12.0
+        ],
+        "fixed": true,
+        "fixed_by": {
+          "x": "(-(opening_height / 2)) + (glazing_wood_width)",
+          "y": "-(glazing_wood_width)"
+        },
+        "fully_constrained": true,
+        "id": "p4",
+        "link": null,
+        "world": [
+          -410.0,
+          0.0,
+          362.0
+        ]
+      }
+    ],
+    "profiles": [
+      {
+        "area_mm2": 4200.0,
+        "centroid_sketch": [
+          0.0,
+          -5.9314285714285715
+        ],
+        "curves": [
+          "a",
+          "d",
+          "c",
+          "b"
+        ],
+        "holes": [],
+        "index": 0
+      }
+    ],
+    "profiles_3d": [],
+    "status": "solved",
+    "visible": false,
+    "wire_constraints": [],
+    "wires": [],
+    "wires_solve": null,
+    "world_plane": {
+      "origin": [
+        -422.0,
+        0.0,
+        193.0
+      ],
+      "x_dir": [
+        6.123233995736766e-17,
+        0.0,
+        -1.0
+      ],
+      "y_dir": [
+        -1.0,
+        0.0,
+        -6.123233995736766e-17
+      ]
+    }
+  }
+]

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="710" height="550" viewBox="0 0 710 550" role="img">
+<title>Sketch 77</title><desc>Displayed in world Z/X axes. Equal scale; dashed lines are construction geometry.</desc>
+<rect width="710" height="550" fill="#ffffff"/>
+<g font-family="sans-serif" font-size="15" fill="#25364a">
+<text x="24" y="27">Sketch 77 — Z/X plane view</text>
+<g fill="none" stroke="#154568" stroke-width="2.4" stroke-linejoin="round">
+<line x1="640.000" y1="274.448" x2="70.000" y2="274.448"><title>a</title></line>
+<line x1="70.000" y1="274.448" x2="88.895" y2="255.552"><title>b</title></line>
+<line x1="88.895" y1="255.552" x2="621.105" y2="255.552"><title>c</title></line>
+<line x1="621.105" y1="255.552" x2="640.000" y2="274.448"><title>d</title></line>
+</g>
+<circle cx="640.000" cy="274.448" r="3" fill="#007c83"/>
+<text x="647.000" y="267.448" font-size="13" font-weight="bold" fill="#25364a">P1</text>
+<circle cx="70.000" cy="274.448" r="3" fill="#007c83"/>
+<text x="77.000" y="267.448" font-size="13" font-weight="bold" fill="#25364a">P2</text>
+<circle cx="88.895" cy="255.552" r="3" fill="#007c83"/>
+<text x="95.895" y="248.552" font-size="13" font-weight="bold" fill="#25364a">P3</text>
+<circle cx="621.105" cy="255.552" r="3" fill="#007c83"/>
+<text x="628.105" y="248.552" font-size="13" font-weight="bold" fill="#25364a">P4</text>
+<path d="M28 513 h35 M28 513 v-35" stroke="#25364a" fill="none" stroke-width="1.5"/>
+<text x="68" y="518">+Z</text><text x="18" y="473">+X</text>
+<text x="150" y="522" font-size="13">Visible extent: 362 × 12 mm (captured geometry)</text>
+</g></svg>

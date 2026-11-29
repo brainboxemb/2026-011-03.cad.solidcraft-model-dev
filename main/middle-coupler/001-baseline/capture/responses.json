@@ -1,7 +1,7 @@
 [
   {
-    "document_id": "7a15a6b6af3729e6982af0033ffa303f-2",
-    "revision": 1415274445469943
+    "document_id": "cbdcc47158ccdab514f40d1ebadcbdea-2",
+    "revision": 1510801082589915
   },
   {
     "active_sketch": null,
@@ -89,7 +89,7 @@
         "value": 6.0
       }
     ],
-    "path": "/output/site-source/static/data/middle-coupler/model/model.sc",
+    "path": "/output/site-source/static/data/middle-coupler/001-baseline/model.sc",
     "redo": 0,
     "revision": 1,
     "selection": [],

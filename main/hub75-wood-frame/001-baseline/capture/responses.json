@@ -1,0 +1,4769 @@
+[
+  {
+    "document_id": "cf8227b624778e257f5a607f324d90dd-2",
+    "revision": 3465498455313279
+  },
+  {
+    "active_sketch": null,
+    "bodies": [
+      {
+        "area_mm2": 614400.0,
+        "bbox": {
+          "max": [
+            420.0,
+            16.0,
+            373.0
+          ],
+          "min": [
+            -420.0,
+            12.0,
+            13.0
+          ]
+        },
+        "center_of_mass": [
+          3.4737644859382675e-15,
+          14.0,
+          193.0
+        ],
+        "closed": true,
+        "edges": 12,
+        "face_types": {
+          "plane": 6
+        },
+        "faces": 6,
+        "kernel": {
+          "edges": 12,
+          "faces": 6,
+          "shells": 1,
+          "vertices": 8
+        },
+        "measured_by": "smlib",
+        "name": "Window",
+        "notes": [],
+        "vertices": 8,
+        "visible": true,
+        "volume_mm3": 1209600.0
+      },
+      {
+        "area_mm2": 40343.293505963455,
+        "bbox": {
+          "max": [
+            422.0,
+            12.0,
+            24.0
+          ],
+          "min": [
+            -422.0,
+            0.0,
+            12.0
+          ]
+        },
+        "center_of_mass": [
+          1.0476899499902866e-14,
+          6.0,
+          17.971153846153847
+        ],
+        "closed": true,
+        "edges": 12,
+        "face_types": {
+          "plane": 6
+        },
+        "faces": 6,
+        "kernel": {
+          "edges": 12,
+          "faces": 6,
+          "shells": 1,
+          "vertices": 8
+        },
+        "measured_by": "smlib",
+        "name": "GlassStrip",
+        "notes": [],
+        "vertices": 8,
+        "visible": true,
+        "volume_mm3": 119808.0
+      },
+      {
+        "area_mm2": 40343.293505963455,
+        "bbox": {
+          "max": [
+            422.0,
+            12.0,
+            374.0
+          ],
+          "min": [
+            -422.0,
+            -1.7763568394002505e-15,
+            362.0
+          ]
+        },
+        "center_of_mass": [
+          1.1608745503812307e-14,
+          6.0,
+          368.02884615384613
+        ],
+        "closed": true,
+        "edges": 12,
+        "face_types": {
+          "plane": 6
+        },
+        "faces": 6,
+        "kernel": {
+          "edges": 12,
+          "faces": 6,
+          "shells": 1,
+          "vertices": 8
+        },
+        "measured_by": "smlib",
+        "name": "GlassStrip (WoodGlassFrame:1/GlassStrip:2)",
+        "notes": [],
+        "vertices": 8,
+        "visible": true,
+        "volume_mm3": 119808.00000000001
+      },
+      {
+        "area_mm2": 17207.29350596345,
+        "bbox": {
+          "max": [
+            -410.0,
+            12.0,
+            374.0
+          ],
+          "min": [
+            -422.0,
+            0.0,
+            12.0
+          ]
+        },
+        "center_of_mass": [
+          -416.06857142857143,
+          5.999999999999999,
+          193.0
+        ],
+        "closed": true,
+        "edges": 12,
+        "face_types": {
+          "plane": 6
+        },
+        "faces": 6,
+        "kernel": {
+          "edges": 12,
+          "faces": 6,
+          "shells": 1,
+          "vertices": 8
+        },
+        "measured_by": "smlib",
+        "name": "GlassStrip_2",
+        "notes": [],
+        "vertices": 8,
+        "visible": true,
+        "volume_mm3": 50400.00000000001
+      },
+      {
+        "area_mm2": 17207.29350596345,
+        "bbox": {
+          "max": [
+            422.0,
+            12.0,
+            374.0
+          ],
+          "min": [
+            410.0,
+            0.0,
+            12.0
+          ]
+        },
+        "center_of_mass": [
+          416.06857142857143,
+          5.999999999999999,
+          193.0
+        ],
+        "closed": true,
+        "edges": 12,
+        "face_types": {
+          "plane": 6
+        },
+        "faces": 6,
+        "kernel": {
+          "edges": 12,
+          "faces": 6,
+          "shells": 1,
+          "vertices": 8
+        },
+        "measured_by": "smlib",
+        "name": "GlassStrip_2 (WoodGlassFrame:1/GlassStrip 2:2)",
+        "notes": [],
+        "vertices": 8,
+        "visible": true,
+        "volume_mm3": 50400.00000000001
+      },
+      {
+        "area_mm2": 9959.995887510557,
+        "bbox": {
+          "max": [
+            -374.0,
+            24.0,
+            398.00000000000006
+          ],
+          "min": [
+            -446.00000000000006,
+            0.0,
+            326.0
+          ]
+        },
+        "center_of_mass": [
+          -423.59318091996255,
+          12.000000000000002,
+          375.5931809199625
+        ],
+        "closed": true,
+        "edges": 144,
+        "face_types": {
+          "cone": 6,
+          "cylinder": 17,
+          "plane": 43
+        },
+        "faces": 66,
+        "kernel": {
+          "edges": 148,
+          "faces": 66,
+          "shells": 1,
+          "vertices": 92
+        },
+        "measured_by": "smlib",
+        "name": "CornerBracket",
+        "notes": [],
+        "vertices": 88,
+        "visible": true,
+        "volume_mm3": 35136.384483490474
+      },
+      {
+        "area_mm2": 9959.995887510562,
+        "bbox": {
+          "max": [
+            -374.0,
+            100.0,
+            398.00000000000006
+          ],
+          "min": [
+            -446.00000000000006,
+            76.0,
+            326.0
+          ]
+        },
+        "center_of_mass": [
+          -423.59318091996255,
+          88.0,
+          375.59318091996255
+        ],
+        "closed": true,
+        "edges": 144,
+        "face_types": {
+          "cone": 6,
+          "cylinder": 17,
+          "plane": 43
+        },
+        "faces": 66,
+        "kernel": {
+          "edges": 148,
+          "faces": 66,
+          "shells": 1,
+          "vertices": 92
+        },
+        "measured_by": "smlib",
+        "name": "CornerBracket (CornerBrackets:1/CornerBracket:2)",
+        "notes": [],
+        "vertices": 88,
+        "visible": true,
+        "volume_mm3": 35136.384483490474
+      },
+      {
+        "area_mm2": 9959.995887510559,
+        "bbox": {
+          "max": [
+            446.00000000000006,
+            24.0,
+            398.0000000000001
+          ],
+          "min": [
+            374.0,
+            0.0,
+            326.0
+          ]
+        },
+        "center_of_mass": [
+          423.59318091996255,
+          12.0,
+          375.5931809199625
+        ],
+        "closed": true,
+        "edges": 144,
+        "face_types": {
+          "cone": 6,
+          "cylinder": 17,
+          "plane": 43
+        },
+        "faces": 66,
+        "kernel": {
+          "edges": 148,
+          "faces": 66,
+          "shells": 1,
+          "vertices": 92
+        },
+        "measured_by": "smlib",
+        "name": "CornerBracket (CornerBrackets:1/CornerBracket:3)",
+        "notes": [],
+        "vertices": 88,
+        "visible": true,
+        "volume_mm3": 35136.38448349049
+      },
+      {
+        "area_mm2": 9959.995887510562,
+        "bbox": {
+          "max": [
+            446.00000000000006,
+            100.0,
+            398.0000000000001
+          ],
+          "min": [
+            374.0,
+            76.0,
+            326.0
+          ]
+        },
+        "center_of_mass": [
+          423.59318091996255,
+          88.0,
+          375.5931809199625
+        ],
+        "closed": true,
+        "edges": 144,
+        "face_types": {
+          "cone": 6,
+          "cylinder": 17,
+          "plane": 43
+        },
+        "faces": 66,
+        "kernel": {
+          "edges": 148,
+          "faces": 66,
+          "shells": 1,
+          "vertices": 92
+        },
+        "measured_by": "smlib",
+        "name": "CornerBracket (CornerBrackets:1/CornerBracket:4)",
+        "notes": [],
+        "vertices": 88,
+        "visible": true,
+        "volume_mm3": 35136.38448349049
+      },
+      {
+        "area_mm2": 9959.995887510562,
+        "bbox": {
+          "max": [
+            446.00000000000006,
+            24.0,
+            60.00000000000001
+          ],
+          "min": [
+            374.0,
+            0.0,
+            -12.000000000000007
+          ]
+        },
+        "center_of_mass": [
+          423.59318091996255,
+          11.999999999999998,
+          10.406819080037495
+        ],
+        "closed": true,
+        "edges": 144,
+        "face_types": {
+          "cone": 6,
+          "cylinder": 17,
+          "plane": 43
+        },
+        "faces": 66,
+        "kernel": {
+          "edges": 148,
+          "faces": 66,
+          "shells": 1,
+          "vertices": 92
+        },
+        "measured_by": "smlib",
+        "name": "CornerBracket (CornerBrackets:1/CornerBracket:5)",
+        "notes": [],
+        "vertices": 88,
+        "visible": true,
+        "volume_mm3": 35136.38448349049
+      },
+      {
+        "area_mm2": 9959.995887510564,
+        "bbox": {
+          "max": [
+            446.00000000000006,
+            100.0,
+            60.00000000000001
+          ],
+          "min": [
+            374.0,
+            76.0,
+            -12.000000000000007
+          ]
+        },
+        "center_of_mass": [
+          423.59318091996255,
+          88.0,
+          10.406819080037497
+        ],
+        "closed": true,
+        "edges": 144,
+        "face_types": {
+          "cone": 6,
+          "cylinder": 17,
+          "plane": 43
+        },
+        "faces": 66,
+        "kernel": {
+          "edges": 148,
+          "faces": 66,
+          "shells": 1,
+          "vertices": 92
+        },
+        "measured_by": "smlib",
+        "name": "CornerBracket (CornerBrackets:1/CornerBracket:6)",
+        "notes": [],
+        "vertices": 88,
+        "visible": true,
+        "volume_mm3": 35136.38448349049
+      },
+      {
+        "area_mm2": 9959.995887510562,
+        "bbox": {
+          "max": [
+            -374.0,
+            24.0,
+            60.0
+          ],
+          "min": [
+            -446.00000000000006,
+            0.0,
+            -12.000000000000002
+          ]
+        },
+        "center_of_mass": [
+          -423.59318091996255,
+          12.000000000000002,
+          10.406819080037472
+        ],
+        "closed": true,
+        "edges": 144,
+        "face_types": {
+          "cone": 6,
+          "cylinder": 17,
+          "plane": 43
+        },
+        "faces": 66,
+        "kernel": {
+          "edges": 148,
+          "faces": 66,
+          "shells": 1,
+          "vertices": 92
+        },
+        "measured_by": "smlib",
+        "name": "CornerBracket (CornerBrackets:1/CornerBracket:7)",
+        "notes": [],
+        "vertices": 88,
+        "visible": true,
+        "volume_mm3": 35136.38448349049
+      },
+      {
+        "area_mm2": 9959.995887510566,
+        "bbox": {
+          "max": [
+            -374.0,
+            100.0,
+            60.0
+          ],
+          "min": [
+            -446.0000000000001,
+            76.0,
+            -12.000000000000002
+          ]
+        },
+        "center_of_mass": [
+          -423.59318091996255,
+          88.0,
+          10.406819080037478
+        ],
+        "closed": true,
+        "edges": 144,
+        "face_types": {
+          "cone": 6,
+          "cylinder": 17,
+          "plane": 43
+        },
+        "faces": 66,
+        "kernel": {
+          "edges": 148,
+          "faces": 66,
+          "shells": 1,
+          "vertices": 92
+        },
+        "measured_by": "smlib",
+        "name": "CornerBracket (CornerBrackets:1/CornerBracket:8)",
+        "notes": [],
+        "vertices": 88,
+        "visible": true,
+        "volume_mm3": 35136.384483490496
+      },
+      {
+        "area_mm2": 83488.0,
+        "bbox": {
+          "max": [
+            -422.0,
+            100.0,
+            374.0
+          ],
+          "min": [
+            -434.0,
+            0.0,
+            12.0
+          ]
+        },
+        "center_of_mass": [
+          -428.0,
+          50.0,
+          193.0
+        ],
+        "closed": true,
+        "edges": 12,
+        "face_types": {
+          "plane": 6
+        },
+        "faces": 6,
+        "kernel": {
+          "edges": 12,
+          "faces": 6,
+          "shells": 1,
+          "vertices": 8
+        },
+        "measured_by": "smlib",
+        "name": "Board",
+        "notes": [],
+        "vertices": 8,
+        "visible": true,
+        "volume_mm3": 434399.99999999994
+      },
+      {
+        "area_mm2": 83488.0,
+        "bbox": {
+          "max": [
+            434.0,
+            100.0,
+            374.0
+          ],
+          "min": [
+            422.0,
+            0.0,
+            12.0
+          ]
+        },
+        "center_of_mass": [
+          428.0,
+          50.0,
+          193.0
+        ],
+        "closed": true,
+        "edges": 12,
+        "face_types": {
+          "plane": 6
+        },
+        "faces": 6,
+        "kernel": {
+          "edges": 12,
+          "faces": 6,
+          "shells": 1,
+          "vertices": 8
+        },
+        "measured_by": "smlib",
+        "name": "Board (WoodBoxFrame:1/Board:2)",
+        "notes": [],
+        "vertices": 8,
+        "visible": true,
+        "volume_mm3": 434399.99999999994
+      },
+      {
+        "area_mm2": 196474.90254389332,
+        "bbox": {
+          "max": [
+            434.0,
+            100.0,
+            12.0
+          ],
+          "min": [
+            -434.0,
+            0.0,
+            0.0
+          ]
+        },
+        "center_of_mass": [
+          -3.3119646164966763e-16,
+          50.0,
+          6.003368950300441
+        ],
+        "closed": true,
+        "edges": 18,
+        "face_types": {
+          "cylinder": 2,
+          "plane": 6
+        },
+        "faces": 8,
+        "kernel": {
+          "edges": 18,
+          "faces": 8,
+          "shells": 1,
+          "vertices": 12
+        },
+        "measured_by": "smlib",
+        "name": "Board_2",
+        "notes": [],
+        "vertices": 12,
+        "visible": true,
+        "volume_mm3": 1040913.2741228719
+      },
+      {
+        "area_mm2": 231606.22995618058,
+        "bbox": {
+          "max": [
+            434.0,
+            110.00000000000006,
+            386.0
+          ],
+          "min": [
+            -434.0,
+            -10.0,
+            374.0
+          ]
+        },
+        "center_of_mass": [
+          -7.824258232503518e-15,
+          50.00000000000002,
+          379.99663104969954
+        ],
+        "closed": true,
+        "edges": 18,
+        "face_types": {
+          "cylinder": 2,
+          "plane": 6
+        },
+        "faces": 8,
+        "kernel": {
+          "edges": 18,
+          "faces": 8,
+          "shells": 1,
+          "vertices": 12
+        },
+        "measured_by": "smlib",
+        "name": "Board_3",
+        "notes": [],
+        "vertices": 12,
+        "visible": true,
+        "volume_mm3": 1249095.9289474466
+      },
+      {
+        "area_mm2": 671620.0,
+        "bbox": {
+          "max": [
+            434.0,
+            109.0,
+            374.0
+          ],
+          "min": [
+            -434.0,
+            100.0,
+            0.0
+          ]
+        },
+        "center_of_mass": [
+          -1.9918994785740077e-14,
+          104.5,
+          187.0
+        ],
+        "closed": true,
+        "edges": 12,
+        "face_types": {
+          "plane": 6
+        },
+        "faces": 6,
+        "kernel": {
+          "edges": 12,
+          "faces": 6,
+          "shells": 1,
+          "vertices": 8
+        },
+        "measured_by": "smlib",
+        "name": "Board_4",
+        "notes": [],
+        "vertices": 8,
+        "visible": true,
+        "volume_mm3": 2921688.0
+      },
+      {
+        "area_mm2": 116018.26400000001,
+        "bbox": {
+          "max": [
+            79.85,
+            39.5,
+            352.855
+          ],
+          "min": [
+            -79.85,
+            25.0,
+            33.14500000000001
+          ]
+        },
+        "center_of_mass": [
+          -6.289860239549195e-16,
+          32.25,
+          193.0
+        ],
+        "closed": true,
+        "edges": 12,
+        "face_types": {
+          "plane": 6
+        },
+        "faces": 6,
+        "kernel": {
+          "edges": 12,
+          "faces": 6,
+          "shells": 1,
+          "vertices": 8
+        },
+        "measured_by": "smlib",
+        "name": "Hub75PanelBasic",
+        "notes": [],
+        "vertices": 8,
+        "visible": true,
+        "volume_mm3": 740336.4615
+      },
+      {
+        "area_mm2": 116018.26400000001,
+        "bbox": {
+          "max": [
+            -240.15,
+            39.5,
+            352.855
+          ],
+          "min": [
+            -399.85,
+            25.0,
+            33.14500000000001
+          ]
+        },
+        "center_of_mass": [
+          -320.0,
+          32.25,
+          193.0
+        ],
+        "closed": true,
+        "edges": 12,
+        "face_types": {
+          "plane": 6
+        },
+        "faces": 6,
+        "kernel": {
+          "edges": 12,
+          "faces": 6,
+          "shells": 1,
+          "vertices": 8
+        },
+        "measured_by": "smlib",
+        "name": "Hub75PanelBasic (HUB75Panels:1/Hub75PanelBasic:2)",
+        "notes": [],
+        "vertices": 8,
+        "visible": true,
+        "volume_mm3": 740336.4615000001
+      },
+      {
+        "area_mm2": 116018.26400000001,
+        "bbox": {
+          "max": [
+            -80.15,
+            39.5,
+            352.855
+          ],
+          "min": [
+            -239.85,
+            25.0,
+            33.14500000000001
+          ]
+        },
+        "center_of_mass": [
+          -160.0,
+          32.25,
+          193.0
+        ],
+        "closed": true,
+        "edges": 12,
+        "face_types": {
+          "plane": 6
+        },
+        "faces": 6,
+        "kernel": {
+          "edges": 12,
+          "faces": 6,
+          "shells": 1,
+          "vertices": 8
+        },
+        "measured_by": "smlib",
+        "name": "Hub75PanelBasic (HUB75Panels:1/Hub75PanelBasic:3)",
+        "notes": [],
+        "vertices": 8,
+        "visible": true,
+        "volume_mm3": 740336.4615
+      },
+      {
+        "area_mm2": 116018.26400000002,
+        "bbox": {
+          "max": [
+            239.85,
+            39.5,
+            352.855
+          ],
+          "min": [
+            80.15,
+            25.0,
+            33.14500000000001
+          ]
+        },
+        "center_of_mass": [
+          160.0,
+          32.25,
+          193.0
+        ],
+        "closed": true,
+        "edges": 12,
+        "face_types": {
+          "plane": 6
+        },
+        "faces": 6,
+        "kernel": {
+          "edges": 12,
+          "faces": 6,
+          "shells": 1,
+          "vertices": 8
+        },
+        "measured_by": "smlib",
+        "name": "Hub75PanelBasic (HUB75Panels:1/Hub75PanelBasic:4)",
+        "notes": [],
+        "vertices": 8,
+        "visible": true,
+        "volume_mm3": 740336.4615
+      },
+      {
+        "area_mm2": 116018.26400000004,
+        "bbox": {
+          "max": [
+            399.85,
+            39.5,
+            352.855
+          ],
+          "min": [
+            240.15,
+            25.0,
+            33.14500000000001
+          ]
+        },
+        "center_of_mass": [
+          320.0,
+          32.25,
+          193.0
+        ],
+        "closed": true,
+        "edges": 12,
+        "face_types": {
+          "plane": 6
+        },
+        "faces": 6,
+        "kernel": {
+          "edges": 12,
+          "faces": 6,
+          "shells": 1,
+          "vertices": 8
+        },
+        "measured_by": "smlib",
+        "name": "Hub75PanelBasic (HUB75Panels:1/Hub75PanelBasic:5)",
+        "notes": [],
+        "vertices": 8,
+        "visible": true,
+        "volume_mm3": 740336.4615000001
+      }
+    ],
+    "dirty": false,
+    "hidden_origin": [],
+    "marker": 42,
+    "metadata": {},
+    "name": "model",
+    "params": [
+      {
+        "comment": "",
+        "error": null,
+        "expression": "12",
+        "model": false,
+        "name": "frame_wood_thickness",
+        "unit": "mm",
+        "value": 12.0
+      },
+      {
+        "comment": "",
+        "error": null,
+        "expression": "100",
+        "model": false,
+        "name": "cabinet_depth",
+        "unit": "mm",
+        "value": 100.0
+      },
+      {
+        "comment": "",
+        "error": null,
+        "expression": "362",
+        "model": false,
+        "name": "opening_height",
+        "unit": "mm",
+        "value": 362.0
+      },
+      {
+        "comment": "",
+        "error": null,
+        "expression": "844",
+        "model": false,
+        "name": "opening_width",
+        "unit": "mm",
+        "value": 844.0
+      },
+      {
+        "comment": "",
+        "error": null,
+        "expression": "4",
+        "model": false,
+        "name": "corner_radius",
+        "unit": "mm",
+        "value": 4.0
+      },
+      {
+        "comment": "",
+        "error": null,
+        "expression": "9",
+        "model": false,
+        "name": "panel_wood_thickness",
+        "unit": "mm",
+        "value": 9.0
+      },
+      {
+        "comment": "",
+        "error": null,
+        "expression": "1",
+        "model": false,
+        "name": "roof_rear_overhang",
+        "unit": "mm",
+        "value": 1.0
+      },
+      {
+        "comment": "",
+        "error": null,
+        "expression": "10",
+        "model": false,
+        "name": "roof_front_overhang",
+        "unit": "mm",
+        "value": 10.0
+      },
+      {
+        "comment": "",
+        "error": null,
+        "expression": "24",
+        "model": false,
+        "name": "bracket_width",
+        "unit": "mm",
+        "value": 24.0
+      },
+      {
+        "comment": "",
+        "error": null,
+        "expression": "12",
+        "model": false,
+        "name": "glazing_wood_depth",
+        "unit": "mm",
+        "value": 12.0
+      },
+      {
+        "comment": "",
+        "error": null,
+        "expression": "12",
+        "model": false,
+        "name": "glazing_wood_width",
+        "unit": "mm",
+        "value": 12.0
+      },
+      {
+        "comment": "",
+        "error": null,
+        "expression": "25 mm",
+        "model": false,
+        "name": "panel_recess_depth",
+        "unit": "mm",
+        "value": 25.0
+      }
+    ],
+    "path": "/output/site-source/static/data/hub75-wood-frame/001-baseline/model.sc",
+    "redo": 0,
+    "revision": 1,
+    "selection": [],
+    "sketches": [
+      {
+        "constraints": 0,
+        "curves": 4,
+        "dof": 8,
+        "id": 11,
+        "name": "d1_Hub75PanelBasic__Profile",
+        "plane": {
+          "origin": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "x_dir": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "y_dir": [
+            0.0,
+            0.0,
+            -1.0
+          ]
+        },
+        "points": 5,
+        "profiles": 1,
+        "status": "solved",
+        "visible": false,
+        "wires_ok": true
+      },
+      {
+        "constraints": 1,
+        "curves": 11,
+        "dof": 20,
+        "id": 34,
+        "name": "d6_CornerBracket__Profile",
+        "plane": {
+          "origin": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "x_dir": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "y_dir": [
+            0.0,
+            0.0,
+            -1.0
+          ]
+        },
+        "points": 12,
+        "profiles": 1,
+        "status": "solved",
+        "visible": false,
+        "wires_ok": true
+      },
+      {
+        "constraints": 0,
+        "curves": 3,
+        "dof": 6,
+        "id": 39,
+        "name": "d6_CornerBracket__Horizontal tip relief +Y",
+        "plane": {
+          "origin": [
+            57.292893218813454,
+            12.707106781186548,
+            0.0
+          ],
+          "x_dir": [
+            0.7071067811865476,
+            0.7071067811865475,
+            0.0
+          ],
+          "y_dir": [
+            -0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "points": 4,
+        "profiles": 1,
+        "status": "solved",
+        "visible": false,
+        "wires_ok": true
+      },
+      {
+        "constraints": 0,
+        "curves": 3,
+        "dof": 6,
+        "id": 41,
+        "name": "d6_CornerBracket__Horizontal tip relief -Y",
+        "plane": {
+          "origin": [
+            57.292893218813454,
+            -12.707106781186548,
+            0.0
+          ],
+          "x_dir": [
+            0.7071067811865476,
+            -0.7071067811865475,
+            0.0
+          ],
+          "y_dir": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "points": 4,
+        "profiles": 1,
+        "status": "solved",
+        "visible": false,
+        "wires_ok": true
+      },
+      {
+        "constraints": 0,
+        "curves": 3,
+        "dof": 6,
+        "id": 43,
+        "name": "d6_CornerBracket__Vertical tip relief +Y",
+        "plane": {
+          "origin": [
+            0.0,
+            9.292893218813452,
+            -60.707106781186546
+          ],
+          "x_dir": [
+            0.0,
+            0.7071067811865476,
+            -0.7071067811865475
+          ],
+          "y_dir": [
+            -1.0,
+            0.0,
+            0.0
+          ]
+        },
+        "points": 4,
+        "profiles": 1,
+        "status": "solved",
+        "visible": false,
+        "wires_ok": true
+      },
+      {
+        "constraints": 0,
+        "curves": 3,
+        "dof": 6,
+        "id": 45,
+        "name": "d6_CornerBracket__Vertical tip relief -Y",
+        "plane": {
+          "origin": [
+            0.0,
+            -9.292893218813452,
+            -60.707106781186546
+          ],
+          "x_dir": [
+            0.0,
+            -0.7071067811865476,
+            -0.7071067811865475
+          ],
+          "y_dir": [
+            -1.0,
+            0.0,
+            -0.0
+          ]
+        },
+        "points": 4,
+        "profiles": 1,
+        "status": "solved",
+        "visible": false,
+        "wires_ok": true
+      },
+      {
+        "constraints": 0,
+        "curves": 4,
+        "dof": 0,
+        "id": 72,
+        "name": "d7_GlassStrip__Profile",
+        "plane": {
+          "origin": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "x_dir": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "y_dir": [
+            0.0,
+            0.0,
+            -1.0
+          ]
+        },
+        "points": 5,
+        "profiles": 1,
+        "status": "solved",
+        "visible": false,
+        "wires_ok": true
+      },
+      {
+        "constraints": 0,
+        "curves": 4,
+        "dof": 0,
+        "id": 77,
+        "name": "d8_GlassStrip_2__Profile",
+        "plane": {
+          "origin": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "x_dir": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "y_dir": [
+            0.0,
+            0.0,
+            -1.0
+          ]
+        },
+        "points": 5,
+        "profiles": 1,
+        "status": "solved",
+        "visible": false,
+        "wires_ok": true
+      }
+    ],
+    "timeline": [
+      {
+        "id": 11,
+        "name": "d1_Hub75PanelBasic__Profile",
+        "type": "Sketch"
+      },
+      {
+        "id": 12,
+        "name": "Extrude1",
+        "type": "ExtrudeFeature"
+      },
+      {
+        "id": 19,
+        "name": "Box1",
+        "type": "BoxFeature"
+      },
+      {
+        "id": 23,
+        "name": "Box2",
+        "type": "BoxFeature"
+      },
+      {
+        "id": 24,
+        "name": "Fillet1",
+        "type": "FilletFeature"
+      },
+      {
+        "id": 27,
+        "name": "Box3",
+        "type": "BoxFeature"
+      },
+      {
+        "id": 28,
+        "name": "Fillet2",
+        "type": "FilletFeature"
+      },
+      {
+        "id": 31,
+        "name": "Box4",
+        "type": "BoxFeature"
+      },
+      {
+        "id": 34,
+        "name": "d6_CornerBracket__Profile",
+        "type": "Sketch"
+      },
+      {
+        "id": 35,
+        "name": "Extrude2",
+        "type": "ExtrudeFeature"
+      },
+      {
+        "id": 36,
+        "name": "Fillet3",
+        "type": "FilletFeature"
+      },
+      {
+        "id": 37,
+        "name": "Chamfer1",
+        "type": "ChamferFeature"
+      },
+      {
+        "id": 38,
+        "name": "Chamfer2",
+        "type": "ChamferFeature"
+      },
+      {
+        "id": 39,
+        "name": "d6_CornerBracket__Horizontal tip relief +Y",
+        "type": "Sketch"
+      },
+      {
+        "id": 40,
+        "name": "Extrude3",
+        "type": "ExtrudeFeature"
+      },
+      {
+        "id": 41,
+        "name": "d6_CornerBracket__Horizontal tip relief -Y",
+        "type": "Sketch"
+      },
+      {
+        "id": 42,
+        "name": "Extrude4",
+        "type": "ExtrudeFeature"
+      },
+      {
+        "id": 43,
+        "name": "d6_CornerBracket__Vertical tip relief +Y",
+        "type": "Sketch"
+      },
+      {
+        "id": 44,
+        "name": "Extrude5",
+        "type": "ExtrudeFeature"
+      },
+      {
+        "id": 45,
+        "name": "d6_CornerBracket__Vertical tip relief -Y",
+        "type": "Sketch"
+      },
+      {
+        "id": 46,
+        "name": "Extrude6",
+        "type": "ExtrudeFeature"
+      },
+      {
+        "id": 47,
+        "name": "Hole1",
+        "type": "HoleFeature"
+      },
+      {
+        "id": 48,
+        "name": "Hole2",
+        "type": "HoleFeature"
+      },
+      {
+        "id": 49,
+        "name": "Hole3",
+        "type": "HoleFeature"
+      },
+      {
+        "id": 50,
+        "name": "Hole4",
+        "type": "HoleFeature"
+      },
+      {
+        "id": 51,
+        "name": "Hole5",
+        "type": "HoleFeature"
+      },
+      {
+        "id": 52,
+        "name": "Hole6",
+        "type": "HoleFeature"
+      },
+      {
+        "id": 53,
+        "name": "Hole7",
+        "type": "HoleFeature"
+      },
+      {
+        "id": 54,
+        "name": "Hole8",
+        "type": "HoleFeature"
+      },
+      {
+        "id": 55,
+        "name": "Hole9",
+        "type": "HoleFeature"
+      },
+      {
+        "id": 56,
+        "name": "Hole10",
+        "type": "HoleFeature"
+      },
+      {
+        "id": 57,
+        "name": "Hole11",
+        "type": "HoleFeature"
+      },
+      {
+        "id": 58,
+        "name": "Hole12",
+        "type": "HoleFeature"
+      },
+      {
+        "id": 59,
+        "name": "Hole13",
+        "type": "HoleFeature"
+      },
+      {
+        "id": 60,
+        "name": "Hole14",
+        "type": "HoleFeature"
+      },
+      {
+        "id": 61,
+        "name": "Hole15",
+        "type": "HoleFeature"
+      },
+      {
+        "id": 62,
+        "name": "Hole16",
+        "type": "HoleFeature"
+      },
+      {
+        "id": 72,
+        "name": "d7_GlassStrip__Profile",
+        "type": "Sketch"
+      },
+      {
+        "id": 73,
+        "name": "Extrude7",
+        "type": "ExtrudeFeature"
+      },
+      {
+        "id": 77,
+        "name": "d8_GlassStrip_2__Profile",
+        "type": "Sketch"
+      },
+      {
+        "id": 78,
+        "name": "Extrude8",
+        "type": "ExtrudeFeature"
+      },
+      {
+        "id": 82,
+        "name": "Box5",
+        "type": "BoxFeature"
+      }
+    ],
+    "undo": 0,
+    "units": "mm"
+  },
+  {
+    "count": 80,
+    "cycles": [],
+    "parameters": [
+      {
+        "comment": "",
+        "display_value": 12.0,
+        "error": null,
+        "expression": "12",
+        "favorite": false,
+        "name": "frame_wood_thickness",
+        "source": "user",
+        "unit": "mm",
+        "used_by": [
+          "d11",
+          "d13",
+          "d15",
+          "d2",
+          "d5",
+          "d7",
+          "d9"
+        ],
+        "uses": [],
+        "value": 12.0
+      },
+      {
+        "comment": "",
+        "display_value": 100.0,
+        "error": null,
+        "expression": "100",
+        "favorite": false,
+        "name": "cabinet_depth",
+        "source": "user",
+        "unit": "mm",
+        "used_by": [
+          "d10",
+          "d3",
+          "d6"
+        ],
+        "uses": [],
+        "value": 100.0
+      },
+      {
+        "comment": "",
+        "display_value": 362.0,
+        "error": null,
+        "expression": "362",
+        "favorite": false,
+        "name": "opening_height",
+        "source": "user",
+        "unit": "mm",
+        "used_by": [
+          "d15",
+          "d4",
+          "Feature:d8_GlassStrip_2__Profile"
+        ],
+        "uses": [],
+        "value": 362.0
+      },
+      {
+        "comment": "",
+        "display_value": 844.0,
+        "error": null,
+        "expression": "844",
+        "favorite": false,
+        "name": "opening_width",
+        "source": "user",
+        "unit": "mm",
+        "used_by": [
+          "d13",
+          "d5",
+          "d9",
+          "Feature:d7_GlassStrip__Profile"
+        ],
+        "uses": [],
+        "value": 844.0
+      },
+      {
+        "comment": "",
+        "display_value": 4.0,
+        "error": null,
+        "expression": "4",
+        "favorite": false,
+        "name": "corner_radius",
+        "source": "user",
+        "unit": "mm",
+        "used_by": [
+          "d12",
+          "d17",
+          "d8"
+        ],
+        "uses": [],
+        "value": 4.0
+      },
+      {
+        "comment": "",
+        "display_value": 9.0,
+        "error": null,
+        "expression": "9",
+        "favorite": false,
+        "name": "panel_wood_thickness",
+        "source": "user",
+        "unit": "mm",
+        "used_by": [
+          "d10",
+          "d14"
+        ],
+        "uses": [],
+        "value": 9.0
+      },
+      {
+        "comment": "",
+        "display_value": 1.0,
+        "error": null,
+        "expression": "1",
+        "favorite": false,
+        "name": "roof_rear_overhang",
+        "source": "user",
+        "unit": "mm",
+        "used_by": [
+          "d10"
+        ],
+        "uses": [],
+        "value": 1.0
+      },
+      {
+        "comment": "",
+        "display_value": 10.0,
+        "error": null,
+        "expression": "10",
+        "favorite": false,
+        "name": "roof_front_overhang",
+        "source": "user",
+        "unit": "mm",
+        "used_by": [
+          "d10"
+        ],
+        "uses": [],
+        "value": 10.0
+      },
+      {
+        "comment": "",
+        "display_value": 24.0,
+        "error": null,
+        "expression": "24",
+        "favorite": false,
+        "name": "bracket_width",
+        "source": "user",
+        "unit": "mm",
+        "used_by": [
+          "d16"
+        ],
+        "uses": [],
+        "value": 24.0
+      },
+      {
+        "comment": "",
+        "display_value": 12.0,
+        "error": null,
+        "expression": "12",
+        "favorite": false,
+        "name": "glazing_wood_depth",
+        "source": "user",
+        "unit": "mm",
+        "used_by": [
+          "d64",
+          "d65"
+        ],
+        "uses": [],
+        "value": 12.0
+      },
+      {
+        "comment": "",
+        "display_value": 12.0,
+        "error": null,
+        "expression": "12",
+        "favorite": false,
+        "name": "glazing_wood_width",
+        "source": "user",
+        "unit": "mm",
+        "used_by": [
+          "Feature:d7_GlassStrip__Profile",
+          "Feature:d8_GlassStrip_2__Profile"
+        ],
+        "uses": [],
+        "value": 12.0
+      },
+      {
+        "comment": "",
+        "display_value": 25.0,
+        "error": null,
+        "expression": "25 mm",
+        "favorite": false,
+        "name": "panel_recess_depth",
+        "source": "user",
+        "unit": "mm",
+        "used_by": [],
+        "uses": [],
+        "value": 25.0
+      },
+      {
+        "comment": "",
+        "display_value": 14.5,
+        "error": null,
+        "expression": "14.5",
+        "favorite": false,
+        "feature": "Extrude1",
+        "input": "Distance",
+        "name": "d1",
+        "source": "feature",
+        "unit": "mm",
+        "used_by": [],
+        "uses": [],
+        "value": 14.5
+      },
+      {
+        "comment": "",
+        "display_value": 12.0,
+        "error": null,
+        "expression": "frame_wood_thickness",
+        "favorite": false,
+        "feature": "Box1",
+        "input": "Length",
+        "name": "d2",
+        "source": "feature",
+        "unit": "mm",
+        "used_by": [],
+        "uses": [
+          "frame_wood_thickness"
+        ],
+        "value": 12.0
+      },
+      {
+        "comment": "",
+        "display_value": 100.0,
+        "error": null,
+        "expression": "cabinet_depth",
+        "favorite": false,
+        "feature": "Box1",
+        "input": "Width",
+        "name": "d3",
+        "source": "feature",
+        "unit": "mm",
+        "used_by": [],
+        "uses": [
+          "cabinet_depth"
+        ],
+        "value": 100.0
+      },
+      {
+        "comment": "",
+        "display_value": 362.0,
+        "error": null,
+        "expression": "opening_height",
+        "favorite": false,
+        "feature": "Box1",
+        "input": "Height",
+        "name": "d4",
+        "source": "feature",
+        "unit": "mm",
+        "used_by": [],
+        "uses": [
+          "opening_height"
+        ],
+        "value": 362.0
+      },
+      {
+        "comment": "",
+        "display_value": 868.0,
+        "error": null,
+        "expression": "opening_width + (frame_wood_thickness * 2)",
+        "favorite": false,
+        "feature": "Box2",
+        "input": "Length",
+        "name": "d5",
+        "source": "feature",
+        "unit": "mm",
+        "used_by": [],
+        "uses": [
+          "opening_width",
+          "frame_wood_thickness"
+        ],
+        "value": 868.0
+      },
+      {
+        "comment": "",
+        "display_value": 100.0,
+        "error": null,
+        "expression": "cabinet_depth",
+        "favorite": false,
+        "feature": "Box2",
+        "input": "Width",
+        "name": "d6",
+        "source": "feature",
+        "unit": "mm",
+        "used_by": [],
+        "uses": [
+          "cabinet_depth"
+        ],
+        "value": 100.0
+      },
+      {
+        "comment": "",
+        "display_value": 12.0,
+        "error": null,
+        "expression": "frame_wood_thickness",
+        "favorite": false,
+        "feature": "Box2",
+        "input": "Height",
+        "name": "d7",
+        "source": "feature",
+        "unit": "mm",
+        "used_by": [],
+        "uses": [
+          "frame_wood_thickness"
+        ],
+        "value": 12.0
+      },
+      {
+        "comment": "",
+        "display_value": 4.0,
+        "error": null,
+        "expression": "corner_radius",
+        "favorite": false,
+        "feature": "Fillet1",
+        "input": "Radius",
+        "name": "d8",
+        "source": "feature",
+        "unit": "mm",
+        "used_by": [],
+        "uses": [
+          "corner_radius"
+        ],
+        "value": 4.0
+      },
+      {
+        "comment": "",
+        "display_value": 868.0,
+        "error": null,
+        "expression": "opening_width + (frame_wood_thickness * 2)",
+        "favorite": false,
+        "feature": "Box3",
+        "input": "Length",
+        "name": "d9",
+        "source": "feature",
+        "unit": "mm",
+        "used_by": [],
+        "uses": [
+          "opening_width",
+          "frame_wood_thickness"
+        ],
+        "value": 868.0
+      },
+      {
+        "comment": "",
+        "display_value": 120.0,
+        "error": null,
+        "expression": "((cabinet_depth + (panel_wood_thickness)) + (roof_rear_overhang)) - (-(roof_front_overhang))",
+        "favorite": false,
+        "feature": "Box3",
+        "input": "Width",
+        "name": "d10",
+        "source": "feature",
+        "unit": "mm",
+        "used_by": [],
+        "uses": [
+          "cabinet_depth",
+          "panel_wood_thickness",
+          "roof_rear_overhang",
+          "roof_front_overhang"
+        ],
+        "value": 120.0
+      },
+      {
+        "comment": "",
+        "display_value": 12.0,
+        "error": null,
+        "expression": "frame_wood_thickness",
+        "favorite": false,
+        "feature": "Box3",
+        "input": "Height",
+        "name": "d11",
+        "source": "feature",
+        "unit": "mm",
+        "used_by": [],
+        "uses": [
+          "frame_wood_thickness"
+        ],
+        "value": 12.0
+      },
+      {
+        "comment": "",
+        "display_value": 4.0,
+        "error": null,
+        "expression": "corner_radius",
+        "favorite": false,
+        "feature": "Fillet2",
+        "input": "Radius",
+        "name": "d12",
+        "source": "feature",
+        "unit": "mm",
+        "used_by": [],
+        "uses": [
+          "corner_radius"
+        ],
+        "value": 4.0
+      },
+      {
+        "comment": "",
+        "display_value": 868.0,
+        "error": null,
+        "expression": "opening_width + (frame_wood_thickness * 2)",
+        "favorite": false,
+        "feature": "Box4",
+        "input": "Length",
+        "name": "d13",
+        "source": "feature",
+        "unit": "mm",
+        "used_by": [],
+        "uses": [
+          "opening_width",
+          "frame_wood_thickness"
+        ],
+        "value": 868.0
+      },
+      {
+        "comment": "",
+        "display_value": 9.0,
+        "error": null,
+        "expression": "panel_wood_thickness",
+        "favorite": false,
+        "feature": "Box4",
+        "input": "Width",
+        "name": "d14",
+        "source": "feature",
+        "unit": "mm",
+        "used_by": [],
+        "uses": [
+          "panel_wood_thickness"
+        ],
+        "value": 9.0
+      },
+      {
+        "comment": "",
+        "display_value": 374.0,
+        "error": null,
+        "expression": "frame_wood_thickness + (opening_height)",
+        "favorite": false,
+        "feature": "Box4",
+        "input": "Height",
+        "name": "d15",
+        "source": "feature",
+        "unit": "mm",
+        "used_by": [],
+        "uses": [
+          "frame_wood_thickness",
+          "opening_height"
+        ],
+        "value": 374.0
+      },
+      {
+        "comment": "",
+        "display_value": 24.0,
+        "error": null,
+        "expression": "bracket_width",
+        "favorite": false,
+        "feature": "Extrude2",
+        "input": "Distance",
+        "name": "d16",
+        "source": "feature",
+        "unit": "mm",
+        "used_by": [],
+        "uses": [
+          "bracket_width"
+        ],
+        "value": 24.0
+      },
+      {
+        "comment": "",
+        "display_value": 4.0,
+        "error": null,
+        "expression": "corner_radius",
+        "favorite": false,
+        "feature": "Fillet3",
+        "input": "Radius",
+        "name": "d17",
+        "source": "feature",
+        "unit": "mm",
+        "used_by": [],
+        "uses": [
+          "corner_radius"
+        ],
+        "value": 4.0
+      },
+      {
+        "comment": "",
+        "display_value": 2.0,
+        "error": null,
+        "expression": "2",
+        "favorite": false,
+        "feature": "Chamfer1",
+        "input": "Distance",
+        "name": "d18",
+        "source": "feature",
+        "unit": "mm",
+        "used_by": [],
+        "uses": [],
+        "value": 2.0
+      },
+      {
+        "comment": "",
+        "display_value": 0.6,
+        "error": null,
+        "expression": "0.6",
+        "favorite": false,
+        "feature": "Chamfer2",
+        "input": "Distance",
+        "name": "d19",
+        "source": "feature",
+        "unit": "mm",
+        "used_by": [],
+        "uses": [],
+        "value": 0.6
+      },
+      {
+        "comment": "",
+        "display_value": 4.82842712475,
+        "error": null,
+        "expression": "4.82842712474619",
+        "favorite": false,
+        "feature": "Extrude3",
+        "input": "Distance",
+        "name": "d20",
+        "source": "feature",
+        "unit": "mm",
+        "used_by": [],
+        "uses": [],
+        "value": 4.82842712475
+      },
+      {
+        "comment": "",
+        "display_value": 4.82842712475,
+        "error": null,
+        "expression": "4.82842712474619",
+        "favorite": false,
+        "feature": "Extrude4",
+        "input": "Distance",
+        "name": "d21",
+        "source": "feature",
+        "unit": "mm",
+        "used_by": [],
+        "uses": [],
+        "value": 4.82842712475
+      },
+      {
+        "comment": "",
+        "display_value": 4.82842712475,
+        "error": null,
+        "expression": "4.82842712474619",
+        "favorite": false,
+        "feature": "Extrude5",
+        "input": "Distance",
+        "name": "d22",
+        "source": "feature",
+        "unit": "mm",
+        "used_by": [],
+        "uses": [],
+        "value": 4.82842712475
+      },
+      {
+        "comment": "",
+        "display_value": 4.82842712475,
+        "error": null,
+        "expression": "4.82842712474619",
+        "favorite": false,
+        "feature": "Extrude6",
+        "input": "Distance",
+        "name": "d23",
+        "source": "feature",
+        "unit": "mm",
+        "used_by": [],
+        "uses": [],
+        "value": 4.82842712475
+      },
+      {
+        "comment": "",
+        "display_value": 10.4,
+        "error": null,
+        "expression": "10.4",
+        "favorite": false,
+        "feature": "Hole1",
+        "input": "Diameter",
+        "name": "d24",
+        "source": "feature",
+        "unit": "mm",
+        "used_by": [],
+        "uses": [],
+        "value": 10.4
+      },
+      {
+        "comment": "",
+        "display_value": 1.0,
+        "error": null,
+        "expression": "1",
+        "favorite": false,
+        "feature": "Hole1",
+        "input": "Depth",
+        "name": "d25",
+        "source": "feature",
+        "unit": "mm",
+        "used_by": [],
+        "uses": [],
+        "value": 1.0
+      },
+      {
+        "comment": "",
+        "display_value": 5.4,
+        "error": null,
+        "expression": "5.4",
+        "favorite": false,
+        "feature": "Hole2",
+        "input": "Diameter",
+        "name": "d26",
+        "source": "feature",
+        "unit": "mm",
+        "used_by": [],
+        "uses": [],
+        "value": 5.4
+      },
+      {
+        "comment": "",
+        "display_value": 11.0,
+        "error": null,
+        "expression": "11",
+        "favorite": false,
+        "feature": "Hole2",
+        "input": "Depth",
+        "name": "d27",
+        "source": "feature",
+        "unit": "mm",
+        "used_by": [],
+        "uses": [],
+        "value": 11.0
+      },
+      {
+        "comment": "",
+        "display_value": 10.4,
+        "error": null,
+        "expression": "10.4",
+        "favorite": false,
+        "feature": "Hole2",
+        "input": "Countersink diameter",
+        "name": "d28",
+        "source": "feature",
+        "unit": "mm",
+        "used_by": [],
+        "uses": [],
+        "value": 10.4
+      },
+      {
+        "comment": "",
+        "display_value": 90.0,
+        "error": null,
+        "expression": "90",
+        "favorite": false,
+        "feature": "Hole2",
+        "input": "Countersink angle",
+        "name": "d29",
+        "source": "feature",
+        "unit": "deg",
+        "used_by": [],
+        "uses": [],
+        "value": 90.0
+      },
+      {
+        "comment": "",
+        "display_value": 10.8,
+        "error": null,
+        "expression": "10.8",
+        "favorite": false,
+        "feature": "Hole3",
+        "input": "Diameter",
+        "name": "d30",
+        "source": "feature",
+        "unit": "mm",
+        "used_by": [],
+        "uses": [],
+        "value": 10.8
+      },
+      {
+        "comment": "",
+        "display_value": 0.2,
+        "error": null,
+        "expression": "0.2",
+        "favorite": false,
+        "feature": "Hole3",
+        "input": "Depth",
+        "name": "d31",
+        "source": "feature",
+        "unit": "mm",
+        "used_by": [],
+        "uses": [],
+        "value": 0.2
+      },
+      {
+        "comment": "",
+        "display_value": 5.8,
+        "error": null,
+        "expression": "5.800000000000001",
+        "favorite": false,
+        "feature": "Hole4",
+        "input": "Diameter",
+        "name": "d32",
+        "source": "feature",
+        "unit": "mm",
+        "used_by": [],
+        "uses": [],
+        "value": 5.8
+      },
+      {
+        "comment": "",
+        "display_value": 0.2,
+        "error": null,
+        "expression": "0.2",
+        "favorite": false,
+        "feature": "Hole4",
+        "input": "Depth",
+        "name": "d33",
+        "source": "feature",
+        "unit": "mm",
+        "used_by": [],
+        "uses": [],
+        "value": 0.2
+      },
+      {
+        "comment": "",
+        "display_value": 10.4,
+        "error": null,
+        "expression": "10.4",
+        "favorite": false,
+        "feature": "Hole5",
+        "input": "Diameter",
+        "name": "d34",
+        "source": "feature",
+        "unit": "mm",
+        "used_by": [],
+        "uses": [],
+        "value": 10.4
+      },
+      {
+        "comment": "",
+        "display_value": 1.0,
+        "error": null,
+        "expression": "1",
+        "favorite": false,
+        "feature": "Hole5",
+        "input": "Depth",
+        "name": "d35",
+        "source": "feature",
+        "unit": "mm",
+        "used_by": [],
+        "uses": [],
+        "value": 1.0
+      },
+      {
+        "comment": "",
+        "display_value": 5.4,
+        "error": null,
+        "expression": "5.4",
+        "favorite": false,
+        "feature": "Hole6",
+        "input": "Diameter",
+        "name": "d36",
+        "source": "feature",
+        "unit": "mm",
+        "used_by": [],
+        "uses": [],
+        "value": 5.4
+      },
+      {
+        "comment": "",
+        "display_value": 11.0,
+        "error": null,
+        "expression": "11",
+        "favorite": false,
+        "feature": "Hole6",
+        "input": "Depth",
+        "name": "d37",
+        "source": "feature",
+        "unit": "mm",
+        "used_by": [],
+        "uses": [],
+        "value": 11.0
+      },
+      {
+        "comment": "",
+        "display_value": 10.4,
+        "error": null,
+        "expression": "10.4",
+        "favorite": false,
+        "feature": "Hole6",
+        "input": "Countersink diameter",
+        "name": "d38",
+        "source": "feature",
+        "unit": "mm",
+        "used_by": [],
+        "uses": [],
+        "value": 10.4
+      },
+      {
+        "comment": "",
+        "display_value": 90.0,
+        "error": null,
+        "expression": "90",
+        "favorite": false,
+        "feature": "Hole6",
+        "input": "Countersink angle",
+        "name": "d39",
+        "source": "feature",
+        "unit": "deg",
+        "used_by": [],
+        "uses": [],
+        "value": 90.0
+      },
+      {
+        "comment": "",
+        "display_value": 10.8,
+        "error": null,
+        "expression": "10.8",
+        "favorite": false,
+        "feature": "Hole7",
+        "input": "Diameter",
+        "name": "d40",
+        "source": "feature",
+        "unit": "mm",
+        "used_by": [],
+        "uses": [],
+        "value": 10.8
+      },
+      {
+        "comment": "",
+        "display_value": 0.2,
+        "error": null,
+        "expression": "0.2",
+        "favorite": false,
+        "feature": "Hole7",
+        "input": "Depth",
+        "name": "d41",
+        "source": "feature",
+        "unit": "mm",
+        "used_by": [],
+        "uses": [],
+        "value": 0.2
+      },
+      {
+        "comment": "",
+        "display_value": 5.8,
+        "error": null,
+        "expression": "5.800000000000001",
+        "favorite": false,
+        "feature": "Hole8",
+        "input": "Diameter",
+        "name": "d42",
+        "source": "feature",
+        "unit": "mm",
+        "used_by": [],
+        "uses": [],
+        "value": 5.8
+      },
+      {
+        "comment": "",
+        "display_value": 0.2,
+        "error": null,
+        "expression": "0.2",
+        "favorite": false,
+        "feature": "Hole8",
+        "input": "Depth",
+        "name": "d43",
+        "source": "feature",
+        "unit": "mm",
+        "used_by": [],
+        "uses": [],
+        "value": 0.2
+      },
+      {
+        "comment": "",
+        "display_value": 10.4,
+        "error": null,
+        "expression": "10.4",
+        "favorite": false,
+        "feature": "Hole9",
+        "input": "Diameter",
+        "name": "d44",
+        "source": "feature",
+        "unit": "mm",
+        "used_by": [],
+        "uses": [],
+        "value": 10.4
+      },
+      {
+        "comment": "",
+        "display_value": 1.0,
+        "error": null,
+        "expression": "1",
+        "favorite": false,
+        "feature": "Hole9",
+        "input": "Depth",
+        "name": "d45",
+        "source": "feature",
+        "unit": "mm",
+        "used_by": [],
+        "uses": [],
+        "value": 1.0
+      },
+      {
+        "comment": "",
+        "display_value": 5.4,
+        "error": null,
+        "expression": "5.4",
+        "favorite": false,
+        "feature": "Hole10",
+        "input": "Diameter",
+        "name": "d46",
+        "source": "feature",
+        "unit": "mm",
+        "used_by": [],
+        "uses": [],
+        "value": 5.4
+      },
+      {
+        "comment": "",
+        "display_value": 11.0,
+        "error": null,
+        "expression": "11",
+        "favorite": false,
+        "feature": "Hole10",
+        "input": "Depth",
+        "name": "d47",
+        "source": "feature",
+        "unit": "mm",
+        "used_by": [],
+        "uses": [],
+        "value": 11.0
+      },
+      {
+        "comment": "",
+        "display_value": 10.4,
+        "error": null,
+        "expression": "10.4",
+        "favorite": false,
+        "feature": "Hole10",
+        "input": "Countersink diameter",
+        "name": "d48",
+        "source": "feature",
+        "unit": "mm",
+        "used_by": [],
+        "uses": [],
+        "value": 10.4
+      },
+      {
+        "comment": "",
+        "display_value": 90.0,
+        "error": null,
+        "expression": "90",
+        "favorite": false,
+        "feature": "Hole10",
+        "input": "Countersink angle",
+        "name": "d49",
+        "source": "feature",
+        "unit": "deg",
+        "used_by": [],
+        "uses": [],
+        "value": 90.0
+      },
+      {
+        "comment": "",
+        "display_value": 10.8,
+        "error": null,
+        "expression": "10.8",
+        "favorite": false,
+        "feature": "Hole11",
+        "input": "Diameter",
+        "name": "d50",
+        "source": "feature",
+        "unit": "mm",
+        "used_by": [],
+        "uses": [],
+        "value": 10.8
+      },
+      {
+        "comment": "",
+        "display_value": 0.2,
+        "error": null,
+        "expression": "0.2",
+        "favorite": false,
+        "feature": "Hole11",
+        "input": "Depth",
+        "name": "d51",
+        "source": "feature",
+        "unit": "mm",
+        "used_by": [],
+        "uses": [],
+        "value": 0.2
+      },
+      {
+        "comment": "",
+        "display_value": 5.8,
+        "error": null,
+        "expression": "5.800000000000001",
+        "favorite": false,
+        "feature": "Hole12",
+        "input": "Diameter",
+        "name": "d52",
+        "source": "feature",
+        "unit": "mm",
+        "used_by": [],
+        "uses": [],
+        "value": 5.8
+      },
+      {
+        "comment": "",
+        "display_value": 0.2,
+        "error": null,
+        "expression": "0.2",
+        "favorite": false,
+        "feature": "Hole12",
+        "input": "Depth",
+        "name": "d53",
+        "source": "feature",
+        "unit": "mm",
+        "used_by": [],
+        "uses": [],
+        "value": 0.2
+      },
+      {
+        "comment": "",
+        "display_value": 10.4,
+        "error": null,
+        "expression": "10.4",
+        "favorite": false,
+        "feature": "Hole13",
+        "input": "Diameter",
+        "name": "d54",
+        "source": "feature",
+        "unit": "mm",
+        "used_by": [],
+        "uses": [],
+        "value": 10.4
+      },
+      {
+        "comment": "",
+        "display_value": 1.0,
+        "error": null,
+        "expression": "1",
+        "favorite": false,
+        "feature": "Hole13",
+        "input": "Depth",
+        "name": "d55",
+        "source": "feature",
+        "unit": "mm",
+        "used_by": [],
+        "uses": [],
+        "value": 1.0
+      },
+      {
+        "comment": "",
+        "display_value": 5.4,
+        "error": null,
+        "expression": "5.4",
+        "favorite": false,
+        "feature": "Hole14",
+        "input": "Diameter",
+        "name": "d56",
+        "source": "feature",
+        "unit": "mm",
+        "used_by": [],
+        "uses": [],
+        "value": 5.4
+      },
+      {
+        "comment": "",
+        "display_value": 11.0,
+        "error": null,
+        "expression": "11",
+        "favorite": false,
+        "feature": "Hole14",
+        "input": "Depth",
+        "name": "d57",
+        "source": "feature",
+        "unit": "mm",
+        "used_by": [],
+        "uses": [],
+        "value": 11.0
+      },
+      {
+        "comment": "",
+        "display_value": 10.4,
+        "error": null,
+        "expression": "10.4",
+        "favorite": false,
+        "feature": "Hole14",
+        "input": "Countersink diameter",
+        "name": "d58",
+        "source": "feature",
+        "unit": "mm",
+        "used_by": [],
+        "uses": [],
+        "value": 10.4
+      },
+      {
+        "comment": "",
+        "display_value": 90.0,
+        "error": null,
+        "expression": "90",
+        "favorite": false,
+        "feature": "Hole14",
+        "input": "Countersink angle",
+        "name": "d59",
+        "source": "feature",
+        "unit": "deg",
+        "used_by": [],
+        "uses": [],
+        "value": 90.0
+      },
+      {
+        "comment": "",
+        "display_value": 10.8,
+        "error": null,
+        "expression": "10.8",
+        "favorite": false,
+        "feature": "Hole15",
+        "input": "Diameter",
+        "name": "d60",
+        "source": "feature",
+        "unit": "mm",
+        "used_by": [],
+        "uses": [],
+        "value": 10.8
+      },
+      {
+        "comment": "",
+        "display_value": 0.2,
+        "error": null,
+        "expression": "0.2",
+        "favorite": false,
+        "feature": "Hole15",
+        "input": "Depth",
+        "name": "d61",
+        "source": "feature",
+        "unit": "mm",
+        "used_by": [],
+        "uses": [],
+        "value": 0.2
+      },
+      {
+        "comment": "",
+        "display_value": 5.8,
+        "error": null,
+        "expression": "5.800000000000001",
+        "favorite": false,
+        "feature": "Hole16",
+        "input": "Diameter",
+        "name": "d62",
+        "source": "feature",
+        "unit": "mm",
+        "used_by": [],
+        "uses": [],
+        "value": 5.8
+      },
+      {
+        "comment": "",
+        "display_value": 0.2,
+        "error": null,
+        "expression": "0.2",
+        "favorite": false,
+        "feature": "Hole16",
+        "input": "Depth",
+        "name": "d63",
+        "source": "feature",
+        "unit": "mm",
+        "used_by": [],
+        "uses": [],
+        "value": 0.2
+      },
+      {
+        "comment": "",
+        "display_value": 12.0,
+        "error": null,
+        "expression": "glazing_wood_depth",
+        "favorite": false,
+        "feature": "Extrude7",
+        "input": "Distance",
+        "name": "d64",
+        "source": "feature",
+        "unit": "mm",
+        "used_by": [],
+        "uses": [
+          "glazing_wood_depth"
+        ],
+        "value": 12.0
+      },
+      {
+        "comment": "",
+        "display_value": 12.0,
+        "error": null,
+        "expression": "glazing_wood_depth",
+        "favorite": false,
+        "feature": "Extrude8",
+        "input": "Distance",
+        "name": "d65",
+        "source": "feature",
+        "unit": "mm",
+        "used_by": [],
+        "uses": [
+          "glazing_wood_depth"
+        ],
+        "value": 12.0
+      },
+      {
+        "comment": "",
+        "display_value": 840.0,
+        "error": null,
+        "expression": "840",
+        "favorite": false,
+        "feature": "Box5",
+        "input": "Length",
+        "name": "d66",
+        "source": "feature",
+        "unit": "mm",
+        "used_by": [],
+        "uses": [],
+        "value": 840.0
+      },
+      {
+        "comment": "",
+        "display_value": 4.0,
+        "error": null,
+        "expression": "4",
+        "favorite": false,
+        "feature": "Box5",
+        "input": "Width",
+        "name": "d67",
+        "source": "feature",
+        "unit": "mm",
+        "used_by": [],
+        "uses": [],
+        "value": 4.0
+      },
+      {
+        "comment": "",
+        "display_value": 360.0,
+        "error": null,
+        "expression": "360",
+        "favorite": false,
+        "feature": "Box5",
+        "input": "Height",
+        "name": "d68",
+        "source": "feature",
+        "unit": "mm",
+        "used_by": [],
+        "uses": [],
+        "value": 360.0
+      }
+    ]
+  },
+  {
+    "active": 0,
+    "active_path": [],
+    "components": [
+      {
+        "bodies": [],
+        "children": [
+          {
+            "component": 1,
+            "grounded": false,
+            "id": 2,
+            "name": "HUB75Panels:1",
+            "parent": 0,
+            "transform": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ]
+          },
+          {
+            "component": 3,
+            "grounded": false,
+            "id": 4,
+            "name": "WoodBoxFrame:1",
+            "parent": 0,
+            "transform": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ]
+          },
+          {
+            "component": 5,
+            "grounded": false,
+            "id": 6,
+            "name": "CornerBrackets:1",
+            "parent": 0,
+            "transform": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ]
+          },
+          {
+            "component": 7,
+            "grounded": false,
+            "id": 8,
+            "name": "WoodGlassFrame:1",
+            "parent": 0,
+            "transform": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ]
+          },
+          {
+            "component": 80,
+            "grounded": false,
+            "id": 81,
+            "name": "Window:1",
+            "parent": 0,
+            "transform": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ]
+          }
+        ],
+        "construction": [],
+        "features": [],
+        "id": 0,
+        "name": "model",
+        "occurrences": [],
+        "parent": null,
+        "sketches": []
+      },
+      {
+        "bodies": [],
+        "children": [
+          {
+            "component": 9,
+            "grounded": false,
+            "id": 10,
+            "name": "Hub75PanelBasic:1",
+            "parent": 1,
+            "transform": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                32.25,
+                33.14500000000001,
+                1.0
+              ]
+            ]
+          },
+          {
+            "component": 9,
+            "grounded": false,
+            "id": 13,
+            "name": "Hub75PanelBasic:2",
+            "parent": 1,
+            "transform": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                -320.0,
+                32.25,
+                33.14500000000001,
+                1.0
+              ]
+            ]
+          },
+          {
+            "component": 9,
+            "grounded": false,
+            "id": 14,
+            "name": "Hub75PanelBasic:3",
+            "parent": 1,
+            "transform": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                -160.0,
+                32.25,
+                33.14500000000001,
+                1.0
+              ]
+            ]
+          },
+          {
+            "component": 9,
+            "grounded": false,
+            "id": 15,
+            "name": "Hub75PanelBasic:4",
+            "parent": 1,
+            "transform": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                160.0,
+                32.25,
+                33.14500000000001,
+                1.0
+              ]
+            ]
+          },
+          {
+            "component": 9,
+            "grounded": false,
+            "id": 16,
+            "name": "Hub75PanelBasic:5",
+            "parent": 1,
+            "transform": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                320.0,
+                32.25,
+                33.14500000000001,
+                1.0
+              ]
+            ]
+          }
+        ],
+        "construction": [],
+        "features": [],
+        "id": 1,
+        "name": "HUB75Panels",
+        "occurrences": [
+          {
+            "component": 1,
+            "grounded": false,
+            "id": 2,
+            "name": "HUB75Panels:1",
+            "parent": 0,
+            "transform": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ]
+          }
+        ],
+        "parent": 0,
+        "sketches": []
+      },
+      {
+        "bodies": [],
+        "children": [
+          {
+            "component": 17,
+            "grounded": false,
+            "id": 18,
+            "name": "Board:1",
+            "parent": 3,
+            "transform": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                -428.0,
+                0.0,
+                12.0,
+                1.0
+              ]
+            ]
+          },
+          {
+            "component": 17,
+            "grounded": false,
+            "id": 20,
+            "name": "Board:2",
+            "parent": 3,
+            "transform": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                428.0,
+                0.0,
+                12.0,
+                1.0
+              ]
+            ]
+          },
+          {
+            "component": 21,
+            "grounded": false,
+            "id": 22,
+            "name": "Board 2:1",
+            "parent": 3,
+            "transform": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ]
+          },
+          {
+            "component": 25,
+            "grounded": false,
+            "id": 26,
+            "name": "Board 3:1",
+            "parent": 3,
+            "transform": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                -10.0,
+                374.0,
+                1.0
+              ]
+            ]
+          },
+          {
+            "component": 29,
+            "grounded": false,
+            "id": 30,
+            "name": "Board 4:1",
+            "parent": 3,
+            "transform": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                100.0,
+                0.0,
+                1.0
+              ]
+            ]
+          }
+        ],
+        "construction": [],
+        "features": [],
+        "id": 3,
+        "name": "WoodBoxFrame",
+        "occurrences": [
+          {
+            "component": 3,
+            "grounded": false,
+            "id": 4,
+            "name": "WoodBoxFrame:1",
+            "parent": 0,
+            "transform": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ]
+          }
+        ],
+        "parent": 0,
+        "sketches": []
+      },
+      {
+        "bodies": [],
+        "children": [
+          {
+            "component": 32,
+            "grounded": false,
+            "id": 33,
+            "name": "CornerBracket:1",
+            "parent": 5,
+            "transform": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                -434.0,
+                12.0,
+                386.0,
+                1.0
+              ]
+            ]
+          },
+          {
+            "component": 32,
+            "grounded": false,
+            "id": 63,
+            "name": "CornerBracket:2",
+            "parent": 5,
+            "transform": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                -434.0,
+                88.0,
+                386.0,
+                1.0
+              ]
+            ]
+          },
+          {
+            "component": 32,
+            "grounded": false,
+            "id": 64,
+            "name": "CornerBracket:3",
+            "parent": 5,
+            "transform": [
+              [
+                6.123233995736766e-17,
+                0.0,
+                -1.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                1.0,
+                0.0,
+                6.123233995736766e-17,
+                0.0
+              ],
+              [
+                434.0,
+                12.0,
+                386.0,
+                1.0
+              ]
+            ]
+          },
+          {
+            "component": 32,
+            "grounded": false,
+            "id": 65,
+            "name": "CornerBracket:4",
+            "parent": 5,
+            "transform": [
+              [
+                6.123233995736766e-17,
+                0.0,
+                -1.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                1.0,
+                0.0,
+                6.123233995736766e-17,
+                0.0
+              ],
+              [
+                434.0,
+                88.0,
+                386.0,
+                1.0
+              ]
+            ]
+          },
+          {
+            "component": 32,
+            "grounded": false,
+            "id": 66,
+            "name": "CornerBracket:5",
+            "parent": 5,
+            "transform": [
+              [
+                -1.0,
+                0.0,
+                -1.2246467991473532e-16,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                1.2246467991473532e-16,
+                0.0,
+                -1.0,
+                0.0
+              ],
+              [
+                434.0,
+                12.0,
+                0.0,
+                1.0
+              ]
+            ]
+          },
+          {
+            "component": 32,
+            "grounded": false,
+            "id": 67,
+            "name": "CornerBracket:6",
+            "parent": 5,
+            "transform": [
+              [
+                -1.0,
+                0.0,
+                -1.2246467991473532e-16,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                1.2246467991473532e-16,
+                0.0,
+                -1.0,
+                0.0
+              ],
+              [
+                434.0,
+                88.0,
+                0.0,
+                1.0
+              ]
+            ]
+          },
+          {
+            "component": 32,
+            "grounded": false,
+            "id": 68,
+            "name": "CornerBracket:7",
+            "parent": 5,
+            "transform": [
+              [
+                -1.8369701987210297e-16,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                -1.0,
+                0.0,
+                -1.8369701987210297e-16,
+                0.0
+              ],
+              [
+                -434.0,
+                12.0,
+                0.0,
+                1.0
+              ]
+            ]
+          },
+          {
+            "component": 32,
+            "grounded": false,
+            "id": 69,
+            "name": "CornerBracket:8",
+            "parent": 5,
+            "transform": [
+              [
+                -1.8369701987210297e-16,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                -1.0,
+                0.0,
+                -1.8369701987210297e-16,
+                0.0
+              ],
+              [
+                -434.0,
+                88.0,
+                0.0,
+                1.0
+              ]
+            ]
+          }
+        ],
+        "construction": [],
+        "features": [],
+        "id": 5,
+        "name": "CornerBrackets",
+        "occurrences": [
+          {
+            "component": 5,
+            "grounded": false,
+            "id": 6,
+            "name": "CornerBrackets:1",
+            "parent": 0,
+            "transform": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ]
+          }
+        ],
+        "parent": 0,
+        "sketches": []
+      },
+      {
+        "bodies": [],
+        "children": [
+          {
+            "component": 70,
+            "grounded": false,
+            "id": 71,
+            "name": "GlassStrip:1",
+            "parent": 7,
+            "transform": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                12.0,
+                1.0
+              ]
+            ]
+          },
+          {
+            "component": 70,
+            "grounded": false,
+            "id": 74,
+            "name": "GlassStrip:2",
+            "parent": 7,
+            "transform": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                -1.0,
+                1.2246467991473532e-16,
+                0.0
+              ],
+              [
+                0.0,
+                -1.2246467991473532e-16,
+                -1.0,
+                0.0
+              ],
+              [
+                0.0,
+                12.0,
+                374.0,
+                1.0
+              ]
+            ]
+          },
+          {
+            "component": 75,
+            "grounded": false,
+            "id": 76,
+            "name": "GlassStrip 2:1",
+            "parent": 7,
+            "transform": [
+              [
+                6.123233995736766e-17,
+                0.0,
+                -1.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                1.0,
+                0.0,
+                6.123233995736766e-17,
+                0.0
+              ],
+              [
+                -422.0,
+                0.0,
+                193.0,
+                1.0
+              ]
+            ]
+          },
+          {
+            "component": 75,
+            "grounded": false,
+            "id": 79,
+            "name": "GlassStrip 2:2",
+            "parent": 7,
+            "transform": [
+              [
+                6.123233995736766e-17,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                -1.0,
+                0.0,
+                6.123233995736766e-17,
+                0.0
+              ],
+              [
+                422.0,
+                0.0,
+                193.0,
+                1.0
+              ]
+            ]
+          }
+        ],
+        "construction": [],
+        "features": [],
+        "id": 7,
+        "name": "WoodGlassFrame",
+        "occurrences": [
+          {
+            "component": 7,
+            "grounded": false,
+            "id": 8,
+            "name": "WoodGlassFrame:1",
+            "parent": 0,
+            "transform": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ]
+          }
+        ],
+        "parent": 0,
+        "sketches": []
+      },
+      {
+        "bodies": [
+          "Hub75PanelBasic"
+        ],
+        "children": [],
+        "construction": [],
+        "features": [
+          "Extrude1"
+        ],
+        "id": 9,
+        "name": "Hub75PanelBasic",
+        "occurrences": [
+          {
+            "component": 9,
+            "grounded": false,
+            "id": 10,
+            "name": "Hub75PanelBasic:1",
+            "parent": 1,
+            "transform": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                32.25,
+                33.14500000000001,
+                1.0
+              ]
+            ]
+          },
+          {
+            "component": 9,
+            "grounded": false,
+            "id": 13,
+            "name": "Hub75PanelBasic:2",
+            "parent": 1,
+            "transform": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                -320.0,
+                32.25,
+                33.14500000000001,
+                1.0
+              ]
+            ]
+          },
+          {
+            "component": 9,
+            "grounded": false,
+            "id": 14,
+            "name": "Hub75PanelBasic:3",
+            "parent": 1,
+            "transform": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                -160.0,
+                32.25,
+                33.14500000000001,
+                1.0
+              ]
+            ]
+          },
+          {
+            "component": 9,
+            "grounded": false,
+            "id": 15,
+            "name": "Hub75PanelBasic:4",
+            "parent": 1,
+            "transform": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                160.0,
+                32.25,
+                33.14500000000001,
+                1.0
+              ]
+            ]
+          },
+          {
+            "component": 9,
+            "grounded": false,
+            "id": 16,
+            "name": "Hub75PanelBasic:5",
+            "parent": 1,
+            "transform": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                320.0,
+                32.25,
+                33.14500000000001,
+                1.0
+              ]
+            ]
+          }
+        ],
+        "parent": 1,
+        "sketches": [
+          "d1_Hub75PanelBasic__Profile"
+        ]
+      },
+      {
+        "bodies": [
+          "Board"
+        ],
+        "children": [],
+        "construction": [],
+        "features": [
+          "Box1"
+        ],
+        "id": 17,
+        "name": "Board",
+        "occurrences": [
+          {
+            "component": 17,
+            "grounded": false,
+            "id": 18,
+            "name": "Board:1",
+            "parent": 3,
+            "transform": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                -428.0,
+                0.0,
+                12.0,
+                1.0
+              ]
+            ]
+          },
+          {
+            "component": 17,
+            "grounded": false,
+            "id": 20,
+            "name": "Board:2",
+            "parent": 3,
+            "transform": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                428.0,
+                0.0,
+                12.0,
+                1.0
+              ]
+            ]
+          }
+        ],
+        "parent": 3,
+        "sketches": []
+      },
+      {
+        "bodies": [
+          "Board_2"
+        ],
+        "children": [],
+        "construction": [],
+        "features": [
+          "Box2",
+          "Fillet1"
+        ],
+        "id": 21,
+        "name": "Board 2",
+        "occurrences": [
+          {
+            "component": 21,
+            "grounded": false,
+            "id": 22,
+            "name": "Board 2:1",
+            "parent": 3,
+            "transform": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ]
+          }
+        ],
+        "parent": 3,
+        "sketches": []
+      },
+      {
+        "bodies": [
+          "Board_3"
+        ],
+        "children": [],
+        "construction": [],
+        "features": [
+          "Box3",
+          "Fillet2"
+        ],
+        "id": 25,
+        "name": "Board 3",
+        "occurrences": [
+          {
+            "component": 25,
+            "grounded": false,
+            "id": 26,
+            "name": "Board 3:1",
+            "parent": 3,
+            "transform": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                -10.0,
+                374.0,
+                1.0
+              ]
+            ]
+          }
+        ],
+        "parent": 3,
+        "sketches": []
+      },
+      {
+        "bodies": [
+          "Board_4"
+        ],
+        "children": [],
+        "construction": [],
+        "features": [
+          "Box4"
+        ],
+        "id": 29,
+        "name": "Board 4",
+        "occurrences": [
+          {
+            "component": 29,
+            "grounded": false,
+            "id": 30,
+            "name": "Board 4:1",
+            "parent": 3,
+            "transform": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                100.0,
+                0.0,
+                1.0
+              ]
+            ]
+          }
+        ],
+        "parent": 3,
+        "sketches": []
+      },
+      {
+        "bodies": [
+          "CornerBracket"
+        ],
+        "children": [],
+        "construction": [],
+        "features": [
+          "Extrude2",
+          "Fillet3",
+          "Chamfer1",
+          "Chamfer2",
+          "Extrude3",
+          "Extrude4",
+          "Extrude5",
+          "Extrude6",
+          "Hole1",
+          "Hole2",
+          "Hole3",
+          "Hole4",
+          "Hole5",
+          "Hole6",
+          "Hole7",
+          "Hole8",
+          "Hole9",
+          "Hole10",
+          "Hole11",
+          "Hole12",
+          "Hole13",
+          "Hole14",
+          "Hole15",
+          "Hole16"
+        ],
+        "id": 32,
+        "name": "CornerBracket",
+        "occurrences": [
+          {
+            "component": 32,
+            "grounded": false,
+            "id": 33,
+            "name": "CornerBracket:1",
+            "parent": 5,
+            "transform": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                -434.0,
+                12.0,
+                386.0,
+                1.0
+              ]
+            ]
+          },
+          {
+            "component": 32,
+            "grounded": false,
+            "id": 63,
+            "name": "CornerBracket:2",
+            "parent": 5,
+            "transform": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                -434.0,
+                88.0,
+                386.0,
+                1.0
+              ]
+            ]
+          },
+          {
+            "component": 32,
+            "grounded": false,
+            "id": 64,
+            "name": "CornerBracket:3",
+            "parent": 5,
+            "transform": [
+              [
+                6.123233995736766e-17,
+                0.0,
+                -1.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                1.0,
+                0.0,
+                6.123233995736766e-17,
+                0.0
+              ],
+              [
+                434.0,
+                12.0,
+                386.0,
+                1.0
+              ]
+            ]
+          },
+          {
+            "component": 32,
+            "grounded": false,
+            "id": 65,
+            "name": "CornerBracket:4",
+            "parent": 5,
+            "transform": [
+              [
+                6.123233995736766e-17,
+                0.0,
+                -1.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                1.0,
+                0.0,
+                6.123233995736766e-17,
+                0.0
+              ],
+              [
+                434.0,
+                88.0,
+                386.0,
+                1.0
+              ]
+            ]
+          },
+          {
+            "component": 32,
+            "grounded": false,
+            "id": 66,
+            "name": "CornerBracket:5",
+            "parent": 5,
+            "transform": [
+              [
+                -1.0,
+                0.0,
+                -1.2246467991473532e-16,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                1.2246467991473532e-16,
+                0.0,
+                -1.0,
+                0.0
+              ],
+              [
+                434.0,
+                12.0,
+                0.0,
+                1.0
+              ]
+            ]
+          },
+          {
+            "component": 32,
+            "grounded": false,
+            "id": 67,
+            "name": "CornerBracket:6",
+            "parent": 5,
+            "transform": [
+              [
+                -1.0,
+                0.0,
+                -1.2246467991473532e-16,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                1.2246467991473532e-16,
+                0.0,
+                -1.0,
+                0.0
+              ],
+              [
+                434.0,
+                88.0,
+                0.0,
+                1.0
+              ]
+            ]
+          },
+          {
+            "component": 32,
+            "grounded": false,
+            "id": 68,
+            "name": "CornerBracket:7",
+            "parent": 5,
+            "transform": [
+              [
+                -1.8369701987210297e-16,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                -1.0,
+                0.0,
+                -1.8369701987210297e-16,
+                0.0
+              ],
+              [
+                -434.0,
+                12.0,
+                0.0,
+                1.0
+              ]
+            ]
+          },
+          {
+            "component": 32,
+            "grounded": false,
+            "id": 69,
+            "name": "CornerBracket:8",
+            "parent": 5,
+            "transform": [
+              [
+                -1.8369701987210297e-16,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                -1.0,
+                0.0,
+                -1.8369701987210297e-16,
+                0.0
+              ],
+              [
+                -434.0,
+                88.0,
+                0.0,
+                1.0
+              ]
+            ]
+          }
+        ],
+        "parent": 5,
+        "sketches": [
+          "d6_CornerBracket__Profile",
+          "d6_CornerBracket__Horizontal tip relief +Y",
+          "d6_CornerBracket__Horizontal tip relief -Y",
+          "d6_CornerBracket__Vertical tip relief +Y",
+          "d6_CornerBracket__Vertical tip relief -Y"
+        ]
+      },
+      {
+        "bodies": [
+          "GlassStrip"
+        ],
+        "children": [],
+        "construction": [],
+        "features": [
+          "Extrude7"
+        ],
+        "id": 70,
+        "name": "GlassStrip",
+        "occurrences": [
+          {
+            "component": 70,
+            "grounded": false,
+            "id": 71,
+            "name": "GlassStrip:1",
+            "parent": 7,
+            "transform": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                12.0,
+                1.0
+              ]
+            ]
+          },
+          {
+            "component": 70,
+            "grounded": false,
+            "id": 74,
+            "name": "GlassStrip:2",
+            "parent": 7,
+            "transform": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                -1.0,
+                1.2246467991473532e-16,
+                0.0
+              ],
+              [
+                0.0,
+                -1.2246467991473532e-16,
+                -1.0,
+                0.0
+              ],
+              [
+                0.0,
+                12.0,
+                374.0,
+                1.0
+              ]
+            ]
+          }
+        ],
+        "parent": 7,
+        "sketches": [
+          "d7_GlassStrip__Profile"
+        ]
+      },
+      {
+        "bodies": [
+          "GlassStrip_2"
+        ],
+        "children": [],
+        "construction": [],
+        "features": [
+          "Extrude8"
+        ],
+        "id": 75,
+        "name": "GlassStrip 2",
+        "occurrences": [
+          {
+            "component": 75,
+            "grounded": false,
+            "id": 76,
+            "name": "GlassStrip 2:1",
+            "parent": 7,
+            "transform": [
+              [
+                6.123233995736766e-17,
+                0.0,
+                -1.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                1.0,
+                0.0,
+                6.123233995736766e-17,
+                0.0
+              ],
+              [
+                -422.0,
+                0.0,
+                193.0,
+                1.0
+              ]
+            ]
+          },
+          {
+            "component": 75,
+            "grounded": false,
+            "id": 79,
+            "name": "GlassStrip 2:2",
+            "parent": 7,
+            "transform": [
+              [
+                6.123233995736766e-17,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                -1.0,
+                0.0,
+                6.123233995736766e-17,
+                0.0
+              ],
+              [
+                422.0,
+                0.0,
+                193.0,
+                1.0
+              ]
+            ]
+          }
+        ],
+        "parent": 7,
+        "sketches": [
+          "d8_GlassStrip_2__Profile"
+        ]
+      },
+      {
+        "bodies": [
+          "Window"
+        ],
+        "children": [],
+        "construction": [],
+        "features": [
+          "Box5"
+        ],
+        "id": 80,
+        "name": "Window",
+        "occurrences": [
+          {
+            "component": 80,
+            "grounded": false,
+            "id": 81,
+            "name": "Window:1",
+            "parent": 0,
+            "transform": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ]
+          }
+        ],
+        "parent": 0,
+        "sketches": []
+      }
+    ],
+    "pending_moves": []
+  }
+]

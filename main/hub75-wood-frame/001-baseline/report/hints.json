@@ -1,0 +1,92 @@
+[
+  {
+    "rule": "sketch.remaining_dof",
+    "severity": "suggestion",
+    "entity": {
+      "kind": "sketch",
+      "id": 11,
+      "name": "d1_Hub75PanelBasic__Profile"
+    },
+    "message": "Sketch has 8 remaining degrees of freedom; review whether intentional.",
+    "evidence": [
+      1,
+      46
+    ],
+    "confidence": "observed"
+  },
+  {
+    "rule": "sketch.remaining_dof",
+    "severity": "suggestion",
+    "entity": {
+      "kind": "sketch",
+      "id": 34,
+      "name": "d6_CornerBracket__Profile"
+    },
+    "message": "Sketch has 20 remaining degrees of freedom; review whether intentional.",
+    "evidence": [
+      1,
+      47
+    ],
+    "confidence": "observed"
+  },
+  {
+    "rule": "sketch.remaining_dof",
+    "severity": "suggestion",
+    "entity": {
+      "kind": "sketch",
+      "id": 39,
+      "name": "d6_CornerBracket__Horizontal tip relief +Y"
+    },
+    "message": "Sketch has 6 remaining degrees of freedom; review whether intentional.",
+    "evidence": [
+      1,
+      48
+    ],
+    "confidence": "observed"
+  },
+  {
+    "rule": "sketch.remaining_dof",
+    "severity": "suggestion",
+    "entity": {
+      "kind": "sketch",
+      "id": 41,
+      "name": "d6_CornerBracket__Horizontal tip relief -Y"
+    },
+    "message": "Sketch has 6 remaining degrees of freedom; review whether intentional.",
+    "evidence": [
+      1,
+      49
+    ],
+    "confidence": "observed"
+  },
+  {
+    "rule": "sketch.remaining_dof",
+    "severity": "suggestion",
+    "entity": {
+      "kind": "sketch",
+      "id": 43,
+      "name": "d6_CornerBracket__Vertical tip relief +Y"
+    },
+    "message": "Sketch has 6 remaining degrees of freedom; review whether intentional.",
+    "evidence": [
+      1,
+      50
+    ],
+    "confidence": "observed"
+  },
+  {
+    "rule": "sketch.remaining_dof",
+    "severity": "suggestion",
+    "entity": {
+      "kind": "sketch",
+      "id": 45,
+      "name": "d6_CornerBracket__Vertical tip relief -Y"
+    },
+    "message": "Sketch has 6 remaining degrees of freedom; review whether intentional.",
+    "evidence": [
+      1,
+      51
+    ],
+    "confidence": "observed"
+  }
+]

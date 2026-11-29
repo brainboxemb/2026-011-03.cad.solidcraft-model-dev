@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="710" height="550" viewBox="0 0 710 550" role="img">
+<title>Sketch 34</title><desc>Displayed in world X/Z axes. Equal scale; dashed lines are construction geometry.</desc>
+<rect width="710" height="550" fill="#ffffff"/>
+<g font-family="sans-serif" font-size="15" fill="#25364a">
+<text x="24" y="27">Sketch 34 — X/Z plane view</text>
+<g fill="none" stroke="#154568" stroke-width="2.4" stroke-linejoin="round">
+<line x1="218.333" y1="128.333" x2="556.583" y2="128.333"><title>i_corner</title></line>
+<line x1="556.583" y1="128.333" x2="560.000" y2="124.917"><title>tip_hor_relief</title></line>
+<line x1="560.000" y1="124.917" x2="560.000" y2="77.083"><title>o_hor_tip</title></line>
+<line x1="560.000" y1="77.083" x2="542.917" y2="60.000"><title>o_hor_bevel</title></line>
+<line x1="542.917" y1="60.000" x2="184.167" y2="60.000"><title>o_hor</title></line>
+<line x1="184.167" y1="60.000" x2="150.000" y2="94.167"><title>o_corner</title></line>
+<line x1="150.000" y1="94.167" x2="150.000" y2="452.917"><title>o_vert</title></line>
+<line x1="150.000" y1="452.917" x2="167.083" y2="470.000"><title>o_vert_bevel</title></line>
+<line x1="167.083" y1="470.000" x2="214.917" y2="470.000"><title>o_vert_end</title></line>
+<line x1="214.917" y1="470.000" x2="218.333" y2="466.583"><title>tip_vert_relief</title></line>
+<line x1="218.333" y1="466.583" x2="218.333" y2="128.333"><title>v_tip</title></line>
+</g>
+<circle cx="218.333" cy="128.333" r="3" fill="#007c83"/>
+<text x="225.333" y="121.333" font-size="13" font-weight="bold" fill="#25364a">P1</text>
+<circle cx="556.583" cy="128.333" r="3" fill="#007c83"/>
+<text x="563.583" y="121.333" font-size="13" font-weight="bold" fill="#25364a">P2</text>
+<circle cx="560.000" cy="124.917" r="3" fill="#007c83"/>
+<text x="567.000" y="117.917" font-size="13" font-weight="bold" fill="#25364a">P3</text>
+<circle cx="560.000" cy="77.083" r="3" fill="#007c83"/>
+<text x="567.000" y="70.083" font-size="13" font-weight="bold" fill="#25364a">P4</text>
+<circle cx="542.917" cy="60.000" r="3" fill="#007c83"/>
+<text x="549.917" y="53.000" font-size="13" font-weight="bold" fill="#25364a">P5</text>
+<circle cx="184.167" cy="60.000" r="3" fill="#007c83"/>
+<text x="191.167" y="53.000" font-size="13" font-weight="bold" fill="#25364a">P6</text>
+<circle cx="150.000" cy="94.167" r="3" fill="#007c83"/>
+<text x="157.000" y="87.167" font-size="13" font-weight="bold" fill="#25364a">P7</text>
+<circle cx="150.000" cy="452.917" r="3" fill="#007c83"/>
+<text x="157.000" y="445.917" font-size="13" font-weight="bold" fill="#25364a">P8</text>
+<circle cx="167.083" cy="470.000" r="3" fill="#007c83"/>
+<text x="174.083" y="463.000" font-size="13" font-weight="bold" fill="#25364a">P9</text>
+<circle cx="214.917" cy="470.000" r="3" fill="#007c83"/>
+<text x="221.917" y="463.000" font-size="13" font-weight="bold" fill="#25364a">P10</text>
+<circle cx="218.333" cy="466.583" r="3" fill="#007c83"/>
+<text x="225.333" y="459.583" font-size="13" font-weight="bold" fill="#25364a">P11</text>
+<path d="M28 513 h35 M28 513 v-35" stroke="#25364a" fill="none" stroke-width="1.5"/>
+<text x="68" y="518">+X</text><text x="18" y="473">+Z</text>
+<text x="150" y="522" font-size="13">Visible extent: 72 × 72 mm (captured geometry)</text>
+</g></svg>
