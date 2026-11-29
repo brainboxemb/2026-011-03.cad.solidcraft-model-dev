@@ -1,0 +1,1794 @@
+[
+  {
+    "features": 12,
+    "marker": 1
+  },
+  {
+    "active_sketch": null,
+    "bodies": [],
+    "dirty": true,
+    "hidden_origin": [],
+    "marker": 1,
+    "metadata": {},
+    "name": "model",
+    "params": [],
+    "path": "/output/site-source/static/data/wall-hook/001-baseline/model.sc",
+    "redo": 0,
+    "revision": 2,
+    "selection": [],
+    "sketches": [
+      {
+        "curves": 9,
+        "dof": 16,
+        "id": 3,
+        "name": "d1_WallHook__Sharp hook side profile",
+        "profiles": 1,
+        "status": "solved",
+        "visible": true,
+        "wires_ok": true
+      }
+    ],
+    "timeline": [
+      {
+        "id": 3,
+        "name": "d1_WallHook__Sharp hook side profile",
+        "type": "Sketch"
+      },
+      {
+        "id": 4,
+        "name": "Extrude1",
+        "rolled_back": true,
+        "type": "ExtrudeFeature"
+      },
+      {
+        "id": 5,
+        "name": "Fillet1",
+        "rolled_back": true,
+        "type": "FilletFeature"
+      },
+      {
+        "id": 6,
+        "name": "d1_WallHook__Sharp triangular gusset window",
+        "rolled_back": true,
+        "type": "Sketch"
+      },
+      {
+        "id": 7,
+        "name": "Extrude2",
+        "rolled_back": true,
+        "type": "ExtrudeFeature"
+      },
+      {
+        "id": 8,
+        "name": "Fillet2",
+        "rolled_back": true,
+        "type": "FilletFeature"
+      },
+      {
+        "id": 9,
+        "name": "Cylinder1",
+        "rolled_back": true,
+        "type": "CylinderFeature"
+      },
+      {
+        "id": 10,
+        "name": "Chamfer1",
+        "rolled_back": true,
+        "type": "ChamferFeature"
+      },
+      {
+        "id": 11,
+        "name": "Hole1",
+        "rolled_back": true,
+        "type": "HoleFeature"
+      },
+      {
+        "id": 12,
+        "name": "Hole2",
+        "rolled_back": true,
+        "type": "HoleFeature"
+      },
+      {
+        "id": 13,
+        "name": "Hole3",
+        "rolled_back": true,
+        "type": "HoleFeature"
+      },
+      {
+        "id": 14,
+        "name": "Hole4",
+        "rolled_back": true,
+        "type": "HoleFeature"
+      }
+    ],
+    "undo": 1,
+    "units": "mm"
+  },
+  {
+    "bytes": 7499,
+    "cache_not_saved": "Model cache not saved: there are no evaluated bodies to cache; opening this design will rebuild its model.",
+    "name": "step-001",
+    "path": "/tmp/cad-prefix-ln914fq5/step-001.sc",
+    "warnings": [
+      "Model cache not saved: there are no evaluated bodies to cache; opening this design will rebuild its model."
+    ]
+  },
+  {
+    "features": 12,
+    "marker": 2
+  },
+  {
+    "active_sketch": null,
+    "bodies": [
+      {
+        "area_mm2": 4533.543289325507,
+        "bbox": {
+          "max": [
+            32.0,
+            7.5,
+            57.0
+          ],
+          "min": [
+            0.0,
+            -7.5,
+            0.0
+          ]
+        },
+        "center_of_mass": [
+          11.927827380952381,
+          -1.5867387281232952e-16,
+          24.943824404761905
+        ],
+        "closed": true,
+        "edges": 27,
+        "face_types": {
+          "plane": 11
+        },
+        "faces": 11,
+        "kernel": {
+          "edges": 27,
+          "faces": 11,
+          "shells": 1,
+          "vertices": 18
+        },
+        "measured_by": "smlib",
+        "name": "WallHook",
+        "notes": [],
+        "vertices": 18,
+        "visible": true,
+        "volume_mm3": 13440.0
+      }
+    ],
+    "dirty": true,
+    "hidden_origin": [],
+    "marker": 2,
+    "metadata": {},
+    "name": "step-001",
+    "params": [],
+    "path": "/tmp/cad-prefix-ln914fq5/step-001.sc",
+    "redo": 0,
+    "revision": 4,
+    "selection": [],
+    "sketches": [
+      {
+        "curves": 9,
+        "dof": 16,
+        "id": 3,
+        "name": "d1_WallHook__Sharp hook side profile",
+        "profiles": 1,
+        "status": "solved",
+        "visible": false,
+        "wires_ok": true
+      }
+    ],
+    "timeline": [
+      {
+        "id": 3,
+        "name": "d1_WallHook__Sharp hook side profile",
+        "type": "Sketch"
+      },
+      {
+        "id": 4,
+        "name": "Extrude1",
+        "type": "ExtrudeFeature"
+      },
+      {
+        "id": 5,
+        "name": "Fillet1",
+        "rolled_back": true,
+        "type": "FilletFeature"
+      },
+      {
+        "id": 6,
+        "name": "d1_WallHook__Sharp triangular gusset window",
+        "rolled_back": true,
+        "type": "Sketch"
+      },
+      {
+        "id": 7,
+        "name": "Extrude2",
+        "rolled_back": true,
+        "type": "ExtrudeFeature"
+      },
+      {
+        "id": 8,
+        "name": "Fillet2",
+        "rolled_back": true,
+        "type": "FilletFeature"
+      },
+      {
+        "id": 9,
+        "name": "Cylinder1",
+        "rolled_back": true,
+        "type": "CylinderFeature"
+      },
+      {
+        "id": 10,
+        "name": "Chamfer1",
+        "rolled_back": true,
+        "type": "ChamferFeature"
+      },
+      {
+        "id": 11,
+        "name": "Hole1",
+        "rolled_back": true,
+        "type": "HoleFeature"
+      },
+      {
+        "id": 12,
+        "name": "Hole2",
+        "rolled_back": true,
+        "type": "HoleFeature"
+      },
+      {
+        "id": 13,
+        "name": "Hole3",
+        "rolled_back": true,
+        "type": "HoleFeature"
+      },
+      {
+        "id": 14,
+        "name": "Hole4",
+        "rolled_back": true,
+        "type": "HoleFeature"
+      }
+    ],
+    "undo": 2,
+    "units": "mm"
+  },
+  {
+    "bytes": 13924,
+    "name": "step-002",
+    "path": "/tmp/cad-prefix-ln914fq5/step-002.sc"
+  },
+  {
+    "features": 12,
+    "marker": 3
+  },
+  {
+    "active_sketch": null,
+    "bodies": [
+      {
+        "area_mm2": 4435.334104502262,
+        "bbox": {
+          "max": [
+            32.0,
+            7.500000000000007,
+            57.0
+          ],
+          "min": [
+            0.0,
+            -7.5,
+            0.0
+          ]
+        },
+        "center_of_mass": [
+          11.929687660062097,
+          -1.682231958048176e-16,
+          24.891395549464352
+        ],
+        "closed": true,
+        "edges": 54,
+        "face_types": {
+          "cylinder": 9,
+          "plane": 11
+        },
+        "faces": 20,
+        "kernel": {
+          "edges": 54,
+          "faces": 20,
+          "shells": 1,
+          "vertices": 36
+        },
+        "measured_by": "smlib",
+        "name": "WallHook",
+        "notes": [],
+        "vertices": 36,
+        "visible": true,
+        "volume_mm3": 13398.789931730613
+      }
+    ],
+    "dirty": true,
+    "hidden_origin": [],
+    "marker": 3,
+    "metadata": {},
+    "name": "step-002",
+    "params": [],
+    "path": "/tmp/cad-prefix-ln914fq5/step-002.sc",
+    "redo": 0,
+    "revision": 6,
+    "selection": [],
+    "sketches": [
+      {
+        "curves": 9,
+        "dof": 16,
+        "id": 3,
+        "name": "d1_WallHook__Sharp hook side profile",
+        "profiles": 1,
+        "status": "solved",
+        "visible": false,
+        "wires_ok": true
+      }
+    ],
+    "timeline": [
+      {
+        "id": 3,
+        "name": "d1_WallHook__Sharp hook side profile",
+        "type": "Sketch"
+      },
+      {
+        "id": 4,
+        "name": "Extrude1",
+        "type": "ExtrudeFeature"
+      },
+      {
+        "id": 5,
+        "name": "Fillet1",
+        "type": "FilletFeature"
+      },
+      {
+        "id": 6,
+        "name": "d1_WallHook__Sharp triangular gusset window",
+        "rolled_back": true,
+        "type": "Sketch"
+      },
+      {
+        "id": 7,
+        "name": "Extrude2",
+        "rolled_back": true,
+        "type": "ExtrudeFeature"
+      },
+      {
+        "id": 8,
+        "name": "Fillet2",
+        "rolled_back": true,
+        "type": "FilletFeature"
+      },
+      {
+        "id": 9,
+        "name": "Cylinder1",
+        "rolled_back": true,
+        "type": "CylinderFeature"
+      },
+      {
+        "id": 10,
+        "name": "Chamfer1",
+        "rolled_back": true,
+        "type": "ChamferFeature"
+      },
+      {
+        "id": 11,
+        "name": "Hole1",
+        "rolled_back": true,
+        "type": "HoleFeature"
+      },
+      {
+        "id": 12,
+        "name": "Hole2",
+        "rolled_back": true,
+        "type": "HoleFeature"
+      },
+      {
+        "id": 13,
+        "name": "Hole3",
+        "rolled_back": true,
+        "type": "HoleFeature"
+      },
+      {
+        "id": 14,
+        "name": "Hole4",
+        "rolled_back": true,
+        "type": "HoleFeature"
+      }
+    ],
+    "undo": 3,
+    "units": "mm"
+  },
+  {
+    "bytes": 25765,
+    "name": "step-003",
+    "path": "/tmp/cad-prefix-ln914fq5/step-003.sc"
+  },
+  {
+    "features": 12,
+    "marker": 4
+  },
+  {
+    "active_sketch": null,
+    "bodies": [
+      {
+        "area_mm2": 4435.334104502262,
+        "bbox": {
+          "max": [
+            32.0,
+            7.500000000000007,
+            57.0
+          ],
+          "min": [
+            0.0,
+            -7.5,
+            0.0
+          ]
+        },
+        "center_of_mass": [
+          11.929687660062097,
+          -1.682231958048176e-16,
+          24.891395549464352
+        ],
+        "closed": true,
+        "edges": 54,
+        "face_types": {
+          "cylinder": 9,
+          "plane": 11
+        },
+        "faces": 20,
+        "kernel": {
+          "edges": 54,
+          "faces": 20,
+          "shells": 1,
+          "vertices": 36
+        },
+        "measured_by": "smlib",
+        "name": "WallHook",
+        "notes": [],
+        "vertices": 36,
+        "visible": true,
+        "volume_mm3": 13398.789931730613
+      }
+    ],
+    "dirty": true,
+    "hidden_origin": [],
+    "marker": 4,
+    "metadata": {},
+    "name": "step-003",
+    "params": [],
+    "path": "/tmp/cad-prefix-ln914fq5/step-003.sc",
+    "redo": 0,
+    "revision": 8,
+    "selection": [],
+    "sketches": [
+      {
+        "curves": 9,
+        "dof": 16,
+        "id": 3,
+        "name": "d1_WallHook__Sharp hook side profile",
+        "profiles": 1,
+        "status": "solved",
+        "visible": false,
+        "wires_ok": true
+      },
+      {
+        "curves": 3,
+        "dof": 6,
+        "id": 6,
+        "name": "d1_WallHook__Sharp triangular gusset window",
+        "profiles": 1,
+        "status": "solved",
+        "visible": true,
+        "wires_ok": true
+      }
+    ],
+    "timeline": [
+      {
+        "id": 3,
+        "name": "d1_WallHook__Sharp hook side profile",
+        "type": "Sketch"
+      },
+      {
+        "id": 4,
+        "name": "Extrude1",
+        "type": "ExtrudeFeature"
+      },
+      {
+        "id": 5,
+        "name": "Fillet1",
+        "type": "FilletFeature"
+      },
+      {
+        "id": 6,
+        "name": "d1_WallHook__Sharp triangular gusset window",
+        "type": "Sketch"
+      },
+      {
+        "id": 7,
+        "name": "Extrude2",
+        "rolled_back": true,
+        "type": "ExtrudeFeature"
+      },
+      {
+        "id": 8,
+        "name": "Fillet2",
+        "rolled_back": true,
+        "type": "FilletFeature"
+      },
+      {
+        "id": 9,
+        "name": "Cylinder1",
+        "rolled_back": true,
+        "type": "CylinderFeature"
+      },
+      {
+        "id": 10,
+        "name": "Chamfer1",
+        "rolled_back": true,
+        "type": "ChamferFeature"
+      },
+      {
+        "id": 11,
+        "name": "Hole1",
+        "rolled_back": true,
+        "type": "HoleFeature"
+      },
+      {
+        "id": 12,
+        "name": "Hole2",
+        "rolled_back": true,
+        "type": "HoleFeature"
+      },
+      {
+        "id": 13,
+        "name": "Hole3",
+        "rolled_back": true,
+        "type": "HoleFeature"
+      },
+      {
+        "id": 14,
+        "name": "Hole4",
+        "rolled_back": true,
+        "type": "HoleFeature"
+      }
+    ],
+    "undo": 4,
+    "units": "mm"
+  },
+  {
+    "bytes": 26028,
+    "name": "step-004",
+    "path": "/tmp/cad-prefix-ln914fq5/step-004.sc"
+  },
+  {
+    "features": 12,
+    "marker": 5
+  },
+  {
+    "active_sketch": null,
+    "bodies": [
+      {
+        "area_mm2": 5025.553584061017,
+        "bbox": {
+          "max": [
+            32.0,
+            7.500000000000007,
+            57.0
+          ],
+          "min": [
+            0.0,
+            -7.5,
+            0.0
+          ]
+        },
+        "center_of_mass": [
+          11.948645798994598,
+          -1.1416242982488848e-16,
+          25.871897729111712
+        ],
+        "closed": true,
+        "edges": 63,
+        "face_types": {
+          "cylinder": 9,
+          "plane": 14
+        },
+        "faces": 23,
+        "kernel": {
+          "edges": 63,
+          "faces": 23,
+          "shells": 1,
+          "vertices": 42
+        },
+        "measured_by": "smlib",
+        "name": "WallHook",
+        "notes": [],
+        "vertices": 42,
+        "visible": true,
+        "volume_mm3": 11098.049667683654
+      }
+    ],
+    "dirty": true,
+    "hidden_origin": [],
+    "marker": 5,
+    "metadata": {},
+    "name": "step-004",
+    "params": [],
+    "path": "/tmp/cad-prefix-ln914fq5/step-004.sc",
+    "redo": 0,
+    "revision": 10,
+    "selection": [],
+    "sketches": [
+      {
+        "curves": 9,
+        "dof": 16,
+        "id": 3,
+        "name": "d1_WallHook__Sharp hook side profile",
+        "profiles": 1,
+        "status": "solved",
+        "visible": false,
+        "wires_ok": true
+      },
+      {
+        "curves": 3,
+        "dof": 6,
+        "id": 6,
+        "name": "d1_WallHook__Sharp triangular gusset window",
+        "profiles": 1,
+        "status": "solved",
+        "visible": false,
+        "wires_ok": true
+      }
+    ],
+    "timeline": [
+      {
+        "id": 3,
+        "name": "d1_WallHook__Sharp hook side profile",
+        "type": "Sketch"
+      },
+      {
+        "id": 4,
+        "name": "Extrude1",
+        "type": "ExtrudeFeature"
+      },
+      {
+        "id": 5,
+        "name": "Fillet1",
+        "type": "FilletFeature"
+      },
+      {
+        "id": 6,
+        "name": "d1_WallHook__Sharp triangular gusset window",
+        "type": "Sketch"
+      },
+      {
+        "id": 7,
+        "name": "Extrude2",
+        "type": "ExtrudeFeature"
+      },
+      {
+        "id": 8,
+        "name": "Fillet2",
+        "rolled_back": true,
+        "type": "FilletFeature"
+      },
+      {
+        "id": 9,
+        "name": "Cylinder1",
+        "rolled_back": true,
+        "type": "CylinderFeature"
+      },
+      {
+        "id": 10,
+        "name": "Chamfer1",
+        "rolled_back": true,
+        "type": "ChamferFeature"
+      },
+      {
+        "id": 11,
+        "name": "Hole1",
+        "rolled_back": true,
+        "type": "HoleFeature"
+      },
+      {
+        "id": 12,
+        "name": "Hole2",
+        "rolled_back": true,
+        "type": "HoleFeature"
+      },
+      {
+        "id": 13,
+        "name": "Hole3",
+        "rolled_back": true,
+        "type": "HoleFeature"
+      },
+      {
+        "id": 14,
+        "name": "Hole4",
+        "rolled_back": true,
+        "type": "HoleFeature"
+      }
+    ],
+    "undo": 5,
+    "units": "mm"
+  },
+  {
+    "bytes": 38855,
+    "name": "step-005",
+    "path": "/tmp/cad-prefix-ln914fq5/step-005.sc"
+  },
+  {
+    "features": 12,
+    "marker": 6
+  },
+  {
+    "active_sketch": null,
+    "bodies": [
+      {
+        "area_mm2": 4885.838191560883,
+        "bbox": {
+          "max": [
+            32.0,
+            7.500000000000007,
+            57.0
+          ],
+          "min": [
+            0.0,
+            -7.500000000000002,
+            0.0
+          ]
+        },
+        "center_of_mass": [
+          11.971078627379917,
+          -4.205712824659143e-16,
+          25.76612636502012
+        ],
+        "closed": true,
+        "edges": 72,
+        "face_types": {
+          "cylinder": 12,
+          "plane": 14
+        },
+        "faces": 26,
+        "kernel": {
+          "edges": 72,
+          "faces": 26,
+          "shells": 1,
+          "vertices": 48
+        },
+        "measured_by": "smlib",
+        "name": "WallHook",
+        "notes": [],
+        "vertices": 48,
+        "visible": true,
+        "volume_mm3": 11259.259735953041
+      }
+    ],
+    "dirty": true,
+    "hidden_origin": [],
+    "marker": 6,
+    "metadata": {},
+    "name": "step-005",
+    "params": [],
+    "path": "/tmp/cad-prefix-ln914fq5/step-005.sc",
+    "redo": 0,
+    "revision": 12,
+    "selection": [],
+    "sketches": [
+      {
+        "curves": 9,
+        "dof": 16,
+        "id": 3,
+        "name": "d1_WallHook__Sharp hook side profile",
+        "profiles": 1,
+        "status": "solved",
+        "visible": false,
+        "wires_ok": true
+      },
+      {
+        "curves": 3,
+        "dof": 6,
+        "id": 6,
+        "name": "d1_WallHook__Sharp triangular gusset window",
+        "profiles": 1,
+        "status": "solved",
+        "visible": false,
+        "wires_ok": true
+      }
+    ],
+    "timeline": [
+      {
+        "id": 3,
+        "name": "d1_WallHook__Sharp hook side profile",
+        "type": "Sketch"
+      },
+      {
+        "id": 4,
+        "name": "Extrude1",
+        "type": "ExtrudeFeature"
+      },
+      {
+        "id": 5,
+        "name": "Fillet1",
+        "type": "FilletFeature"
+      },
+      {
+        "id": 6,
+        "name": "d1_WallHook__Sharp triangular gusset window",
+        "type": "Sketch"
+      },
+      {
+        "id": 7,
+        "name": "Extrude2",
+        "type": "ExtrudeFeature"
+      },
+      {
+        "id": 8,
+        "name": "Fillet2",
+        "type": "FilletFeature"
+      },
+      {
+        "id": 9,
+        "name": "Cylinder1",
+        "rolled_back": true,
+        "type": "CylinderFeature"
+      },
+      {
+        "id": 10,
+        "name": "Chamfer1",
+        "rolled_back": true,
+        "type": "ChamferFeature"
+      },
+      {
+        "id": 11,
+        "name": "Hole1",
+        "rolled_back": true,
+        "type": "HoleFeature"
+      },
+      {
+        "id": 12,
+        "name": "Hole2",
+        "rolled_back": true,
+        "type": "HoleFeature"
+      },
+      {
+        "id": 13,
+        "name": "Hole3",
+        "rolled_back": true,
+        "type": "HoleFeature"
+      },
+      {
+        "id": 14,
+        "name": "Hole4",
+        "rolled_back": true,
+        "type": "HoleFeature"
+      }
+    ],
+    "undo": 6,
+    "units": "mm"
+  },
+  {
+    "bytes": 54890,
+    "name": "step-006",
+    "path": "/tmp/cad-prefix-ln914fq5/step-006.sc"
+  },
+  {
+    "features": 12,
+    "marker": 7
+  },
+  {
+    "active_sketch": null,
+    "bodies": [
+      {
+        "area_mm2": 4956.964336731448,
+        "bbox": {
+          "max": [
+            32.0,
+            7.500000000000007,
+            57.0
+          ],
+          "min": [
+            0.0,
+            -7.500000000000002,
+            0.0
+          ]
+        },
+        "center_of_mass": [
+          11.70388486908707,
+          -4.109747908334173e-16,
+          26.11127884746596
+        ],
+        "closed": true,
+        "edges": 78,
+        "face_types": {
+          "cylinder": 14,
+          "plane": 14
+        },
+        "faces": 28,
+        "kernel": {
+          "edges": 80,
+          "faces": 28,
+          "shells": 1,
+          "vertices": 54
+        },
+        "measured_by": "smlib",
+        "name": "WallHook",
+        "notes": [],
+        "vertices": 52,
+        "visible": true,
+        "volume_mm3": 10832.739260821883
+      }
+    ],
+    "dirty": true,
+    "hidden_origin": [],
+    "marker": 7,
+    "metadata": {},
+    "name": "step-006",
+    "params": [],
+    "path": "/tmp/cad-prefix-ln914fq5/step-006.sc",
+    "redo": 0,
+    "revision": 14,
+    "selection": [],
+    "sketches": [
+      {
+        "curves": 9,
+        "dof": 16,
+        "id": 3,
+        "name": "d1_WallHook__Sharp hook side profile",
+        "profiles": 1,
+        "status": "solved",
+        "visible": false,
+        "wires_ok": true
+      },
+      {
+        "curves": 3,
+        "dof": 6,
+        "id": 6,
+        "name": "d1_WallHook__Sharp triangular gusset window",
+        "profiles": 1,
+        "status": "solved",
+        "visible": false,
+        "wires_ok": true
+      }
+    ],
+    "timeline": [
+      {
+        "id": 3,
+        "name": "d1_WallHook__Sharp hook side profile",
+        "type": "Sketch"
+      },
+      {
+        "id": 4,
+        "name": "Extrude1",
+        "type": "ExtrudeFeature"
+      },
+      {
+        "id": 5,
+        "name": "Fillet1",
+        "type": "FilletFeature"
+      },
+      {
+        "id": 6,
+        "name": "d1_WallHook__Sharp triangular gusset window",
+        "type": "Sketch"
+      },
+      {
+        "id": 7,
+        "name": "Extrude2",
+        "type": "ExtrudeFeature"
+      },
+      {
+        "id": 8,
+        "name": "Fillet2",
+        "type": "FilletFeature"
+      },
+      {
+        "id": 9,
+        "name": "Cylinder1",
+        "type": "CylinderFeature"
+      },
+      {
+        "id": 10,
+        "name": "Chamfer1",
+        "rolled_back": true,
+        "type": "ChamferFeature"
+      },
+      {
+        "id": 11,
+        "name": "Hole1",
+        "rolled_back": true,
+        "type": "HoleFeature"
+      },
+      {
+        "id": 12,
+        "name": "Hole2",
+        "rolled_back": true,
+        "type": "HoleFeature"
+      },
+      {
+        "id": 13,
+        "name": "Hole3",
+        "rolled_back": true,
+        "type": "HoleFeature"
+      },
+      {
+        "id": 14,
+        "name": "Hole4",
+        "rolled_back": true,
+        "type": "HoleFeature"
+      }
+    ],
+    "undo": 7,
+    "units": "mm"
+  },
+  {
+    "bytes": 77597,
+    "name": "step-007",
+    "path": "/tmp/cad-prefix-ln914fq5/step-007.sc"
+  },
+  {
+    "features": 12,
+    "marker": 8
+  },
+  {
+    "active_sketch": null,
+    "bodies": [
+      {
+        "area_mm2": 4560.433364281327,
+        "bbox": {
+          "max": [
+            32.00000000000003,
+            7.50000000000001,
+            57.000000000000014
+          ],
+          "min": [
+            0.0,
+            -7.5000000000000115,
+            -6.217248937900877e-15
+          ]
+        },
+        "center_of_mass": [
+          11.703430279018061,
+          -1.9665500678548286e-16,
+          26.071387519598524
+        ],
+        "closed": true,
+        "edges": 174,
+        "face_types": {
+          "cone": 24,
+          "cylinder": 14,
+          "plane": 38
+        },
+        "faces": 76,
+        "kernel": {
+          "edges": 176,
+          "faces": 76,
+          "shells": 1,
+          "vertices": 102
+        },
+        "measured_by": "smlib",
+        "name": "WallHook",
+        "notes": [],
+        "vertices": 100,
+        "visible": true,
+        "volume_mm3": 10325.048726806812
+      }
+    ],
+    "dirty": true,
+    "hidden_origin": [],
+    "marker": 8,
+    "metadata": {},
+    "name": "step-007",
+    "params": [],
+    "path": "/tmp/cad-prefix-ln914fq5/step-007.sc",
+    "redo": 0,
+    "revision": 16,
+    "selection": [],
+    "sketches": [
+      {
+        "curves": 9,
+        "dof": 16,
+        "id": 3,
+        "name": "d1_WallHook__Sharp hook side profile",
+        "profiles": 1,
+        "status": "solved",
+        "visible": false,
+        "wires_ok": true
+      },
+      {
+        "curves": 3,
+        "dof": 6,
+        "id": 6,
+        "name": "d1_WallHook__Sharp triangular gusset window",
+        "profiles": 1,
+        "status": "solved",
+        "visible": false,
+        "wires_ok": true
+      }
+    ],
+    "timeline": [
+      {
+        "id": 3,
+        "name": "d1_WallHook__Sharp hook side profile",
+        "type": "Sketch"
+      },
+      {
+        "id": 4,
+        "name": "Extrude1",
+        "type": "ExtrudeFeature"
+      },
+      {
+        "id": 5,
+        "name": "Fillet1",
+        "type": "FilletFeature"
+      },
+      {
+        "id": 6,
+        "name": "d1_WallHook__Sharp triangular gusset window",
+        "type": "Sketch"
+      },
+      {
+        "id": 7,
+        "name": "Extrude2",
+        "type": "ExtrudeFeature"
+      },
+      {
+        "id": 8,
+        "name": "Fillet2",
+        "type": "FilletFeature"
+      },
+      {
+        "id": 9,
+        "name": "Cylinder1",
+        "type": "CylinderFeature"
+      },
+      {
+        "id": 10,
+        "name": "Chamfer1",
+        "type": "ChamferFeature"
+      },
+      {
+        "id": 11,
+        "name": "Hole1",
+        "rolled_back": true,
+        "type": "HoleFeature"
+      },
+      {
+        "id": 12,
+        "name": "Hole2",
+        "rolled_back": true,
+        "type": "HoleFeature"
+      },
+      {
+        "id": 13,
+        "name": "Hole3",
+        "rolled_back": true,
+        "type": "HoleFeature"
+      },
+      {
+        "id": 14,
+        "name": "Hole4",
+        "rolled_back": true,
+        "type": "HoleFeature"
+      }
+    ],
+    "undo": 8,
+    "units": "mm"
+  },
+  {
+    "bytes": 127566,
+    "name": "step-008",
+    "path": "/tmp/cad-prefix-ln914fq5/step-008.sc"
+  },
+  {
+    "features": 12,
+    "marker": 9
+  },
+  {
+    "active_sketch": null,
+    "bodies": [
+      {
+        "area_mm2": 4605.464672281806,
+        "bbox": {
+          "max": [
+            32.00000000000003,
+            7.50000000000001,
+            57.000000000000014
+          ],
+          "min": [
+            0.0,
+            -7.5000000000000115,
+            -6.217248937900877e-15
+          ]
+        },
+        "center_of_mass": [
+          11.778623381391778,
+          1.0675963782748915e-17,
+          25.885764957633015
+        ],
+        "closed": true,
+        "edges": 180,
+        "face_types": {
+          "cone": 25,
+          "cylinder": 15,
+          "plane": 38
+        },
+        "faces": 78,
+        "kernel": {
+          "edges": 182,
+          "faces": 78,
+          "shells": 1,
+          "vertices": 106
+        },
+        "measured_by": "smlib",
+        "name": "WallHook",
+        "notes": [],
+        "vertices": 104,
+        "visible": true,
+        "volume_mm3": 10234.2776430691
+      }
+    ],
+    "dirty": true,
+    "hidden_origin": [],
+    "marker": 9,
+    "metadata": {},
+    "name": "step-008",
+    "params": [],
+    "path": "/tmp/cad-prefix-ln914fq5/step-008.sc",
+    "redo": 0,
+    "revision": 18,
+    "selection": [],
+    "sketches": [
+      {
+        "curves": 9,
+        "dof": 16,
+        "id": 3,
+        "name": "d1_WallHook__Sharp hook side profile",
+        "profiles": 1,
+        "status": "solved",
+        "visible": false,
+        "wires_ok": true
+      },
+      {
+        "curves": 3,
+        "dof": 6,
+        "id": 6,
+        "name": "d1_WallHook__Sharp triangular gusset window",
+        "profiles": 1,
+        "status": "solved",
+        "visible": false,
+        "wires_ok": true
+      }
+    ],
+    "timeline": [
+      {
+        "id": 3,
+        "name": "d1_WallHook__Sharp hook side profile",
+        "type": "Sketch"
+      },
+      {
+        "id": 4,
+        "name": "Extrude1",
+        "type": "ExtrudeFeature"
+      },
+      {
+        "id": 5,
+        "name": "Fillet1",
+        "type": "FilletFeature"
+      },
+      {
+        "id": 6,
+        "name": "d1_WallHook__Sharp triangular gusset window",
+        "type": "Sketch"
+      },
+      {
+        "id": 7,
+        "name": "Extrude2",
+        "type": "ExtrudeFeature"
+      },
+      {
+        "id": 8,
+        "name": "Fillet2",
+        "type": "FilletFeature"
+      },
+      {
+        "id": 9,
+        "name": "Cylinder1",
+        "type": "CylinderFeature"
+      },
+      {
+        "id": 10,
+        "name": "Chamfer1",
+        "type": "ChamferFeature"
+      },
+      {
+        "id": 11,
+        "name": "Hole1",
+        "type": "HoleFeature"
+      },
+      {
+        "id": 12,
+        "name": "Hole2",
+        "rolled_back": true,
+        "type": "HoleFeature"
+      },
+      {
+        "id": 13,
+        "name": "Hole3",
+        "rolled_back": true,
+        "type": "HoleFeature"
+      },
+      {
+        "id": 14,
+        "name": "Hole4",
+        "rolled_back": true,
+        "type": "HoleFeature"
+      }
+    ],
+    "undo": 9,
+    "units": "mm"
+  },
+  {
+    "bytes": 192593,
+    "name": "step-009",
+    "path": "/tmp/cad-prefix-ln914fq5/step-009.sc"
+  },
+  {
+    "features": 12,
+    "marker": 10
+  },
+  {
+    "active_sketch": null,
+    "bodies": [
+      {
+        "area_mm2": 4603.263007422343,
+        "bbox": {
+          "max": [
+            32.00000000000003,
+            7.50000000000001,
+            57.000000000000014
+          ],
+          "min": [
+            -7.836868409118723e-16,
+            -7.5000000000000115,
+            -6.217248937900877e-15
+          ]
+        },
+        "center_of_mass": [
+          11.77933331571689,
+          -8.906349092284555e-17,
+          25.884481564777996
+        ],
+        "closed": true,
+        "edges": 183,
+        "face_types": {
+          "cone": 26,
+          "cylinder": 15,
+          "plane": 38
+        },
+        "faces": 79,
+        "kernel": {
+          "edges": 185,
+          "faces": 79,
+          "shells": 1,
+          "vertices": 108
+        },
+        "measured_by": "smlib",
+        "name": "WallHook",
+        "notes": [],
+        "vertices": 106,
+        "visible": true,
+        "volume_mm3": 10233.655607723686
+      }
+    ],
+    "dirty": true,
+    "hidden_origin": [],
+    "marker": 10,
+    "metadata": {},
+    "name": "step-009",
+    "params": [],
+    "path": "/tmp/cad-prefix-ln914fq5/step-009.sc",
+    "redo": 0,
+    "revision": 20,
+    "selection": [],
+    "sketches": [
+      {
+        "curves": 9,
+        "dof": 16,
+        "id": 3,
+        "name": "d1_WallHook__Sharp hook side profile",
+        "profiles": 1,
+        "status": "solved",
+        "visible": false,
+        "wires_ok": true
+      },
+      {
+        "curves": 3,
+        "dof": 6,
+        "id": 6,
+        "name": "d1_WallHook__Sharp triangular gusset window",
+        "profiles": 1,
+        "status": "solved",
+        "visible": false,
+        "wires_ok": true
+      }
+    ],
+    "timeline": [
+      {
+        "id": 3,
+        "name": "d1_WallHook__Sharp hook side profile",
+        "type": "Sketch"
+      },
+      {
+        "id": 4,
+        "name": "Extrude1",
+        "type": "ExtrudeFeature"
+      },
+      {
+        "id": 5,
+        "name": "Fillet1",
+        "type": "FilletFeature"
+      },
+      {
+        "id": 6,
+        "name": "d1_WallHook__Sharp triangular gusset window",
+        "type": "Sketch"
+      },
+      {
+        "id": 7,
+        "name": "Extrude2",
+        "type": "ExtrudeFeature"
+      },
+      {
+        "id": 8,
+        "name": "Fillet2",
+        "type": "FilletFeature"
+      },
+      {
+        "id": 9,
+        "name": "Cylinder1",
+        "type": "CylinderFeature"
+      },
+      {
+        "id": 10,
+        "name": "Chamfer1",
+        "type": "ChamferFeature"
+      },
+      {
+        "id": 11,
+        "name": "Hole1",
+        "type": "HoleFeature"
+      },
+      {
+        "id": 12,
+        "name": "Hole2",
+        "type": "HoleFeature"
+      },
+      {
+        "id": 13,
+        "name": "Hole3",
+        "rolled_back": true,
+        "type": "HoleFeature"
+      },
+      {
+        "id": 14,
+        "name": "Hole4",
+        "rolled_back": true,
+        "type": "HoleFeature"
+      }
+    ],
+    "undo": 10,
+    "units": "mm"
+  },
+  {
+    "bytes": 269456,
+    "name": "step-010",
+    "path": "/tmp/cad-prefix-ln914fq5/step-010.sc"
+  },
+  {
+    "features": 12,
+    "marker": 11
+  },
+  {
+    "active_sketch": null,
+    "bodies": [
+      {
+        "area_mm2": 4648.294315422825,
+        "bbox": {
+          "max": [
+            32.00000000000003,
+            7.50000000000001,
+            57.000000000000014
+          ],
+          "min": [
+            -7.836868409118723e-16,
+            -7.5000000000000115,
+            -6.217248937900877e-15
+          ]
+        },
+        "center_of_mass": [
+          11.855883224729482,
+          8.440846589115941e-17,
+          25.96399090141449
+        ],
+        "closed": true,
+        "edges": 189,
+        "face_types": {
+          "cone": 27,
+          "cylinder": 16,
+          "plane": 38
+        },
+        "faces": 81,
+        "kernel": {
+          "edges": 191,
+          "faces": 81,
+          "shells": 1,
+          "vertices": 112
+        },
+        "measured_by": "smlib",
+        "name": "WallHook",
+        "notes": [],
+        "vertices": 110,
+        "visible": true,
+        "volume_mm3": 10142.88452398596
+      }
+    ],
+    "dirty": true,
+    "hidden_origin": [],
+    "marker": 11,
+    "metadata": {},
+    "name": "step-010",
+    "params": [],
+    "path": "/tmp/cad-prefix-ln914fq5/step-010.sc",
+    "redo": 0,
+    "revision": 22,
+    "selection": [],
+    "sketches": [
+      {
+        "curves": 9,
+        "dof": 16,
+        "id": 3,
+        "name": "d1_WallHook__Sharp hook side profile",
+        "profiles": 1,
+        "status": "solved",
+        "visible": false,
+        "wires_ok": true
+      },
+      {
+        "curves": 3,
+        "dof": 6,
+        "id": 6,
+        "name": "d1_WallHook__Sharp triangular gusset window",
+        "profiles": 1,
+        "status": "solved",
+        "visible": false,
+        "wires_ok": true
+      }
+    ],
+    "timeline": [
+      {
+        "id": 3,
+        "name": "d1_WallHook__Sharp hook side profile",
+        "type": "Sketch"
+      },
+      {
+        "id": 4,
+        "name": "Extrude1",
+        "type": "ExtrudeFeature"
+      },
+      {
+        "id": 5,
+        "name": "Fillet1",
+        "type": "FilletFeature"
+      },
+      {
+        "id": 6,
+        "name": "d1_WallHook__Sharp triangular gusset window",
+        "type": "Sketch"
+      },
+      {
+        "id": 7,
+        "name": "Extrude2",
+        "type": "ExtrudeFeature"
+      },
+      {
+        "id": 8,
+        "name": "Fillet2",
+        "type": "FilletFeature"
+      },
+      {
+        "id": 9,
+        "name": "Cylinder1",
+        "type": "CylinderFeature"
+      },
+      {
+        "id": 10,
+        "name": "Chamfer1",
+        "type": "ChamferFeature"
+      },
+      {
+        "id": 11,
+        "name": "Hole1",
+        "type": "HoleFeature"
+      },
+      {
+        "id": 12,
+        "name": "Hole2",
+        "type": "HoleFeature"
+      },
+      {
+        "id": 13,
+        "name": "Hole3",
+        "type": "HoleFeature"
+      },
+      {
+        "id": 14,
+        "name": "Hole4",
+        "rolled_back": true,
+        "type": "HoleFeature"
+      }
+    ],
+    "undo": 11,
+    "units": "mm"
+  },
+  {
+    "bytes": 357791,
+    "name": "step-011",
+    "path": "/tmp/cad-prefix-ln914fq5/step-011.sc"
+  },
+  {
+    "features": 12,
+    "marker": 12
+  },
+  {
+    "active_sketch": null,
+    "bodies": [
+      {
+        "area_mm2": 4646.092650563439,
+        "bbox": {
+          "max": [
+            32.00000000000003,
+            7.50000000000001,
+            57.000000000000014
+          ],
+          "min": [
+            -2.873518416676876e-15,
+            -7.5000000000000115,
+            -6.217248937900877e-15
+          ]
+        },
+        "center_of_mass": [
+          11.85660429478154,
+          1.0285782944352041e-16,
+          25.964540672156755
+        ],
+        "closed": true,
+        "edges": 192,
+        "face_types": {
+          "cone": 28,
+          "cylinder": 16,
+          "plane": 38
+        },
+        "faces": 82,
+        "kernel": {
+          "edges": 194,
+          "faces": 82,
+          "shells": 1,
+          "vertices": 114
+        },
+        "measured_by": "smlib",
+        "name": "WallHook",
+        "notes": [],
+        "vertices": 112,
+        "visible": true,
+        "volume_mm3": 10142.262488640552
+      }
+    ],
+    "dirty": true,
+    "hidden_origin": [],
+    "marker": 12,
+    "metadata": {},
+    "name": "step-011",
+    "params": [],
+    "path": "/tmp/cad-prefix-ln914fq5/step-011.sc",
+    "redo": 0,
+    "revision": 24,
+    "selection": [],
+    "sketches": [
+      {
+        "curves": 9,
+        "dof": 16,
+        "id": 3,
+        "name": "d1_WallHook__Sharp hook side profile",
+        "profiles": 1,
+        "status": "solved",
+        "visible": false,
+        "wires_ok": true
+      },
+      {
+        "curves": 3,
+        "dof": 6,
+        "id": 6,
+        "name": "d1_WallHook__Sharp triangular gusset window",
+        "profiles": 1,
+        "status": "solved",
+        "visible": false,
+        "wires_ok": true
+      }
+    ],
+    "timeline": [
+      {
+        "id": 3,
+        "name": "d1_WallHook__Sharp hook side profile",
+        "type": "Sketch"
+      },
+      {
+        "id": 4,
+        "name": "Extrude1",
+        "type": "ExtrudeFeature"
+      },
+      {
+        "id": 5,
+        "name": "Fillet1",
+        "type": "FilletFeature"
+      },
+      {
+        "id": 6,
+        "name": "d1_WallHook__Sharp triangular gusset window",
+        "type": "Sketch"
+      },
+      {
+        "id": 7,
+        "name": "Extrude2",
+        "type": "ExtrudeFeature"
+      },
+      {
+        "id": 8,
+        "name": "Fillet2",
+        "type": "FilletFeature"
+      },
+      {
+        "id": 9,
+        "name": "Cylinder1",
+        "type": "CylinderFeature"
+      },
+      {
+        "id": 10,
+        "name": "Chamfer1",
+        "type": "ChamferFeature"
+      },
+      {
+        "id": 11,
+        "name": "Hole1",
+        "type": "HoleFeature"
+      },
+      {
+        "id": 12,
+        "name": "Hole2",
+        "type": "HoleFeature"
+      },
+      {
+        "id": 13,
+        "name": "Hole3",
+        "type": "HoleFeature"
+      },
+      {
+        "id": 14,
+        "name": "Hole4",
+        "type": "HoleFeature"
+      }
+    ],
+    "undo": 12,
+    "units": "mm"
+  },
+  {
+    "bytes": 454731,
+    "name": "step-012",
+    "path": "/tmp/cad-prefix-ln914fq5/step-012.sc"
+  }
+]

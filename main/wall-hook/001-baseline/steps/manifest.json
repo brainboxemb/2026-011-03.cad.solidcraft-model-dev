@@ -1,0 +1,176 @@
+{
+  "schema": "step-previews/1",
+  "source_sha256": "bf6a012eb397cf808d6561be4a27cc2a4a6462f98ab148d40b6d5dc3b7ff673e",
+  "saved_marker": 12,
+  "source_unchanged": true,
+  "steps": [
+    {
+      "step": 1,
+      "feature_id": 3,
+      "name": "d1_WallHook__Sharp hook side profile",
+      "state": "active",
+      "image": "step-001-feature-3.png",
+      "bodies": 0,
+      "body_volumes_mm3": [],
+      "marker": 1,
+      "checkpoint_sha256": "f34e1fb13551bea9fb02e63119b164668f3f09cbaac91b98589cc9de27d3452b",
+      "image_sha256": "23a31fd1321113e0c0577fb1bb378cb03575db6d8b3da90ee8adc3fa1414b1ca",
+      "reason": "No solid bodies at this step; consult the sketch view for exact geometry."
+    },
+    {
+      "step": 2,
+      "feature_id": 4,
+      "name": "Extrude1",
+      "state": "active",
+      "image": "step-002-feature-4.png",
+      "bodies": 1,
+      "body_volumes_mm3": [
+        13440.0
+      ],
+      "marker": 2,
+      "checkpoint_sha256": "d1f8eae54cfd004208c8566f2020164151981b6af0b69b76b09443d5821789b9",
+      "image_sha256": "6de4294b5d0f3fc809f66a5c2b3967549da2d955644619c5450891a359a1c251"
+    },
+    {
+      "step": 3,
+      "feature_id": 5,
+      "name": "Fillet1",
+      "state": "active",
+      "image": "step-003-feature-5.png",
+      "bodies": 1,
+      "body_volumes_mm3": [
+        13398.789931730613
+      ],
+      "marker": 3,
+      "checkpoint_sha256": "28af88c9e6be3e1e6aa8b4a568b8cd9a4b344516a3cee97d3ba407b0277f84f0",
+      "image_sha256": "6f87459a4870621b7b48a7a4f35bcabf1537e6ff60b64f19f624ca3f543d4290"
+    },
+    {
+      "step": 4,
+      "feature_id": 6,
+      "name": "d1_WallHook__Sharp triangular gusset window",
+      "state": "active",
+      "image": "step-004-feature-6.png",
+      "bodies": 1,
+      "body_volumes_mm3": [
+        13398.789931730613
+      ],
+      "marker": 4,
+      "checkpoint_sha256": "540b741f33b0414eb4149a4e0ee060a5a7c35f6f75ff8fea3f2e9e14250a929d",
+      "image_sha256": "6f87459a4870621b7b48a7a4f35bcabf1537e6ff60b64f19f624ca3f543d4290"
+    },
+    {
+      "step": 5,
+      "feature_id": 7,
+      "name": "Extrude2",
+      "state": "active",
+      "image": "step-005-feature-7.png",
+      "bodies": 1,
+      "body_volumes_mm3": [
+        11098.049667683654
+      ],
+      "marker": 5,
+      "checkpoint_sha256": "fa0e288d08563ce1d27917e3505984e05e86a0c4811f37366882237d591fbb2c",
+      "image_sha256": "4968713c3b0b59c119421f6dc801049a0ea4a52a2e89418a850dfc5eaeaf3d1d"
+    },
+    {
+      "step": 6,
+      "feature_id": 8,
+      "name": "Fillet2",
+      "state": "active",
+      "image": "step-006-feature-8.png",
+      "bodies": 1,
+      "body_volumes_mm3": [
+        11259.259735953041
+      ],
+      "marker": 6,
+      "checkpoint_sha256": "a2ddd0b4f05318ea3f84788f7c27068617578ad0c5e22add4b8a36ff9e97cd6c",
+      "image_sha256": "08bca092fe770a6c8487405643b15918375f6afd758a921406584bae4261bcdd"
+    },
+    {
+      "step": 7,
+      "feature_id": 9,
+      "name": "Cylinder1",
+      "state": "active",
+      "image": "step-007-feature-9.png",
+      "bodies": 1,
+      "body_volumes_mm3": [
+        10832.739260821883
+      ],
+      "marker": 7,
+      "checkpoint_sha256": "b0a61bab54598fcd8df0384f4ba8c655d5a7baef19fe661bb2973f42cf2682e8",
+      "image_sha256": "0240fcaea0bd5c5f97b36437b0434b7109a5a8ebf16fcdc4992108e6bd373a67"
+    },
+    {
+      "step": 8,
+      "feature_id": 10,
+      "name": "Chamfer1",
+      "state": "active",
+      "image": "step-008-feature-10.png",
+      "bodies": 1,
+      "body_volumes_mm3": [
+        10325.048726806812
+      ],
+      "marker": 8,
+      "checkpoint_sha256": "0b662a2e759e5dde8f09734eedc97cabab46b8231e55cc0fa336d421edb00d2b",
+      "image_sha256": "c2527d36a71fe0facf80573602d3a8670dbe5215cf398640d9afa4eec0797646"
+    },
+    {
+      "step": 9,
+      "feature_id": 11,
+      "name": "Hole1",
+      "state": "active",
+      "image": "step-009-feature-11.png",
+      "bodies": 1,
+      "body_volumes_mm3": [
+        10234.2776430691
+      ],
+      "marker": 9,
+      "checkpoint_sha256": "5951390156ba706382bfe7b46302c00f5e82c047a2afc54d1bf5986d1f10a57e",
+      "image_sha256": "9dab9fffb8d32d1dbbb10f0a41b854a8e90f6c7e820d482c8b6cecbea6ff0a66"
+    },
+    {
+      "step": 10,
+      "feature_id": 12,
+      "name": "Hole2",
+      "state": "active",
+      "image": "step-010-feature-12.png",
+      "bodies": 1,
+      "body_volumes_mm3": [
+        10233.655607723686
+      ],
+      "marker": 10,
+      "checkpoint_sha256": "1fea90d6d24680be75e755a4549cd701a0e87a8eb9f028dd8e7a4cc63069f975",
+      "image_sha256": "ada1840267ba89fdda64b99fddd8b2dd02fca4fb1343eca84fba10ffe1a2bc4d"
+    },
+    {
+      "step": 11,
+      "feature_id": 13,
+      "name": "Hole3",
+      "state": "active",
+      "image": "step-011-feature-13.png",
+      "bodies": 1,
+      "body_volumes_mm3": [
+        10142.88452398596
+      ],
+      "marker": 11,
+      "checkpoint_sha256": "fc7802f5d1f7e702fd8d9755e7b3401e14df476f48d0f7afb4d71b7af65b5294",
+      "image_sha256": "d2d3d34d32c87c19f430c7676fafb62d3d508e9e1df3a964f2b0355d52ba79fb"
+    },
+    {
+      "step": 12,
+      "feature_id": 14,
+      "name": "Hole4",
+      "state": "active",
+      "image": "step-012-feature-14.png",
+      "bodies": 1,
+      "body_volumes_mm3": [
+        10142.262488640552
+      ],
+      "marker": 12,
+      "checkpoint_sha256": "0c667b69dc914d477d9ece8a91b96b64b6acbea184b84fa4095e3071f27d7b53",
+      "image_sha256": "2e2352366b3fd1199eae062b87e6518ee234ebeef1bce4f3d2f9538a3e8a623f"
+    }
+  ],
+  "camera": "Native snapshot auto-fit per prefix; not a fixed comparison camera"
+}

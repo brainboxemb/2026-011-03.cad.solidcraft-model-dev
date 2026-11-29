@@ -1,0 +1,244 @@
+{
+  "commands": [
+    {
+      "command": "timeline.roll_to",
+      "params": {
+        "position": 1
+      }
+    },
+    {
+      "command": "document.inspect",
+      "params": {
+        "measure": true,
+        "timeline": "summary"
+      }
+    },
+    {
+      "command": "file.save_as",
+      "params": {
+        "path": "/tmp/cad-prefix-ln914fq5/step-001.sc",
+        "cache": true
+      }
+    },
+    {
+      "command": "timeline.roll_to",
+      "params": {
+        "position": 2
+      }
+    },
+    {
+      "command": "document.inspect",
+      "params": {
+        "measure": true,
+        "timeline": "summary"
+      }
+    },
+    {
+      "command": "file.save_as",
+      "params": {
+        "path": "/tmp/cad-prefix-ln914fq5/step-002.sc",
+        "cache": true
+      }
+    },
+    {
+      "command": "timeline.roll_to",
+      "params": {
+        "position": 3
+      }
+    },
+    {
+      "command": "document.inspect",
+      "params": {
+        "measure": true,
+        "timeline": "summary"
+      }
+    },
+    {
+      "command": "file.save_as",
+      "params": {
+        "path": "/tmp/cad-prefix-ln914fq5/step-003.sc",
+        "cache": true
+      }
+    },
+    {
+      "command": "timeline.roll_to",
+      "params": {
+        "position": 4
+      }
+    },
+    {
+      "command": "document.inspect",
+      "params": {
+        "measure": true,
+        "timeline": "summary"
+      }
+    },
+    {
+      "command": "file.save_as",
+      "params": {
+        "path": "/tmp/cad-prefix-ln914fq5/step-004.sc",
+        "cache": true
+      }
+    },
+    {
+      "command": "timeline.roll_to",
+      "params": {
+        "position": 5
+      }
+    },
+    {
+      "command": "document.inspect",
+      "params": {
+        "measure": true,
+        "timeline": "summary"
+      }
+    },
+    {
+      "command": "file.save_as",
+      "params": {
+        "path": "/tmp/cad-prefix-ln914fq5/step-005.sc",
+        "cache": true
+      }
+    },
+    {
+      "command": "timeline.roll_to",
+      "params": {
+        "position": 6
+      }
+    },
+    {
+      "command": "document.inspect",
+      "params": {
+        "measure": true,
+        "timeline": "summary"
+      }
+    },
+    {
+      "command": "file.save_as",
+      "params": {
+        "path": "/tmp/cad-prefix-ln914fq5/step-006.sc",
+        "cache": true
+      }
+    },
+    {
+      "command": "timeline.roll_to",
+      "params": {
+        "position": 7
+      }
+    },
+    {
+      "command": "document.inspect",
+      "params": {
+        "measure": true,
+        "timeline": "summary"
+      }
+    },
+    {
+      "command": "file.save_as",
+      "params": {
+        "path": "/tmp/cad-prefix-ln914fq5/step-007.sc",
+        "cache": true
+      }
+    },
+    {
+      "command": "timeline.roll_to",
+      "params": {
+        "position": 8
+      }
+    },
+    {
+      "command": "document.inspect",
+      "params": {
+        "measure": true,
+        "timeline": "summary"
+      }
+    },
+    {
+      "command": "file.save_as",
+      "params": {
+        "path": "/tmp/cad-prefix-ln914fq5/step-008.sc",
+        "cache": true
+      }
+    },
+    {
+      "command": "timeline.roll_to",
+      "params": {
+        "position": 9
+      }
+    },
+    {
+      "command": "document.inspect",
+      "params": {
+        "measure": true,
+        "timeline": "summary"
+      }
+    },
+    {
+      "command": "file.save_as",
+      "params": {
+        "path": "/tmp/cad-prefix-ln914fq5/step-009.sc",
+        "cache": true
+      }
+    },
+    {
+      "command": "timeline.roll_to",
+      "params": {
+        "position": 10
+      }
+    },
+    {
+      "command": "document.inspect",
+      "params": {
+        "measure": true,
+        "timeline": "summary"
+      }
+    },
+    {
+      "command": "file.save_as",
+      "params": {
+        "path": "/tmp/cad-prefix-ln914fq5/step-010.sc",
+        "cache": true
+      }
+    },
+    {
+      "command": "timeline.roll_to",
+      "params": {
+        "position": 11
+      }
+    },
+    {
+      "command": "document.inspect",
+      "params": {
+        "measure": true,
+        "timeline": "summary"
+      }
+    },
+    {
+      "command": "file.save_as",
+      "params": {
+        "path": "/tmp/cad-prefix-ln914fq5/step-011.sc",
+        "cache": true
+      }
+    },
+    {
+      "command": "timeline.roll_to",
+      "params": {
+        "position": 12
+      }
+    },
+    {
+      "command": "document.inspect",
+      "params": {
+        "measure": true,
+        "timeline": "summary"
+      }
+    },
+    {
+      "command": "file.save_as",
+      "params": {
+        "path": "/tmp/cad-prefix-ln914fq5/step-012.sc",
+        "cache": true
+      }
+    }
+  ]
+}
