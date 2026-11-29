@@ -1,6 +1,6 @@
 # Developer manual
 
-This consumer follows template.cad.analysis-project at qualified commit b92ed4e7c2a80568d5a284736d6d253156cbd1ca.
+This consumer follows template.cad.analysis-project at qualified commit 2dea0c03936684d5dd6264edb749b15599f6e728.
 
 ## Repository ownership
 
@@ -41,4 +41,4 @@ Use offline tests for owner selection and revision validation. Native engine beh
 
 ## Timeline previews
 
-The requested optional step images belong in the analyzer. See analyzer issue #16. Qualify timeline marker semantics on disposable copies, save/render each active step, verify the input unchanged, and distinguish empty/sketch-only states or suppressed steps. Only then expose a model-local setting, with default off. Large PNGs stay on build; generated Markdown links them from the corresponding construction steps. Do not report this as implemented before native qualification.
+The analyzer owns optional native step views (issue #16 / PR #17). Its qualified candidate produced all 12 Wall Hook images and matched final measured volume without altering the input. The consumer passes enabled owner IDs from analysis.yml step_previews (default false). Each active saved-history prefix is rolled and saved in a disposable session, then rendered; no intermediate native files are published. Empty/sketch-only states and suppressed/rolled-back entries are explicitly identified. Images and manifest are under build/main/<owner>/<revision>/steps/; generated site links them by immutable build commit. Qualify larger assemblies separately. No source-specific screenshot code in this template.
