@@ -1,36 +1,16 @@
-# CAD analysis project template
+# SolidCraft model development
 
-Saved SolidCraft designs in, analysis reports and GitHub Pages out. The analyzer is a separately installed Python dependency. This template has no SCons, CAD-CI configuration, cache engine or per-revision CI items.
+A development workshop for individual CAD models, design analysis, reconstruction and experiments. Qualified reusable models belong in [the stable CAD catalog](https://github.com/brainboxemb/2026-011-02.cad.solidcraft). The reusable analysis engine belongs in [tool.cad.analyzer](https://github.com/brainboxemb/tool.cad.analyzer).
 
-```text
-analysis/
-  example/
-    analysis.yml    # optional
-    model.sc
-  display-frame/
-    analysis.yml
-    revisions/
-      001-base.sc
-      002-holes.sc
-modules/
-  analyzer-package/
-  analyzer/
-  pages/
-.github/workflows/analysis.yml
-```
+## Initial model owners
 
-An owner may contain one model.sc or numbered revision files, never both. Numbered revisions declare a single saved lineage. Unrelated designs use separate owners.
+| Design | Purpose |
+| --- | --- |
+| [Wall Hook](analysis/wall-hook/) | Native baseline and Forge reconstruction research |
+| [HUB75 Center Coupler](analysis/middle-coupler/) | Native baseline and more complex profile/reconstruction research |
 
-Optional owner-local analysis.yml:
+Each owner has a native model.sc or numbered revisions/*.sc, optional analysis.yml and provenance in README.md. Both initial baselines are exact copies from the stable catalog build; no original Forge source is imported.
 
-```yaml
-enabled: true
-title: Display frame
-description: Analysis of the frame.
-```
+Set enabled: false in an owner's analysis.yml to omit it from the next build. The installed pinned analyzer generates a visual construction guide, exact technical context, previews and native evidence. Main publishes to build/main and gh-pages; PRs validate without publishing. Use Settings > Pages > Deploy from a branch > gh-pages / (root) to activate the site.
 
-Set enabled: false to omit that owner from the next build and its published output. Missing settings default to enabled. Every run rebuilds enabled owners; there is deliberately no automatic cache or stale-result reuse. Disabled owners are not deleted from the source branch.
-
-Push to main or manually run Analysis. The workflow analyzes enabled owners with the pinned analyzer package and SolidCraft runtime, produces reports and previews, then publishes successful output to build/main and a Hugo/Hextra site to gh-pages. The site links to immutable build evidence, not duplicated native files. PRs validate without publishing. For Pages choose Deploy from a branch, gh-pages / (root). Public build output includes native files and raw evidence; do not commit confidential designs.
-
-The analyzer dependency pin is an exact qualified candidate commit, not a formal release. See docs/plan.md for remaining qualification.
+This is based on template.cad.analysis-project. Forge implementation and verification are subsequent model-development steps, not part of this initial analysis workflow. See docs/plan.md.

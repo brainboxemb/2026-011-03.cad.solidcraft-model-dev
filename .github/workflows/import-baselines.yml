@@ -1,0 +1,39 @@
+name: One-time baseline import
+on:
+  push:
+    branches: [setup/model-development]
+    paths: [.github/workflows/import-baselines.yml]
+permissions:
+  contents: write
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: Fetch and verify exact saved CAD files
+        run: |
+          python - <<'PY'
+          from urllib.request import urlopen
+          from pathlib import Path
+          import hashlib
+          root = "https://raw.githubusercontent.com/brainboxemb/2026-011-02.cad.solidcraft/0d2c16932366544ad0dfc330647e9e60d170c967/main/models/"
+          for owner, source, expected in [
+              ("wall-hook", "wall-hook", "72d9961eef9990259af7875d5e43245dcfa8051c"),
+              ("middle-coupler", "hub75-frame-coupler-middle", "b6d4fecc12856ee974ca2333df6068b58c7dfeb4"),
+          ]:
+              with urlopen(root + source + "/model.sc", timeout=60) as response:
+                  data = response.read()
+              actual = hashlib.sha1(f"blob {len(data)}\0".encode() + data).hexdigest()
+              assert actual == expected, (owner, actual)
+              path = Path("analysis") / owner / "model.sc"
+              with path.open("xb") as stream:
+                  stream.write(data)
+              print(owner, actual, hashlib.sha256(data).hexdigest(), len(data))
+          PY
+      - name: Commit only the verified baseline files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add analysis/wall-hook/model.sc analysis/middle-coupler/model.sc
+          git commit -m "Import exact stable catalog native baselines"
+          git push origin HEAD:refs/heads/setup/model-development

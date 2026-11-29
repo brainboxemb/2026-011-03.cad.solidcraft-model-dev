@@ -1,7 +1,9 @@
-# Consumer boundary
+# Model development boundary
 
-The analyzer is installed from an exact pinned Python wheel. A small project adapter selects enabled owners and invokes the public analyzer build. Each owner has model.sc or flat numbered revisions. Optional analysis.yml enables/disables an owner and provides presentation metadata. The pipeline builds all enabled owners; disabled owners are omitted from current output rather than presenting stale analysis.
+This repository (03) owns exploratory individual design work. Repository 02 owns qualified catalog models; tool.cad.analyzer owns analysis; Forge owns the modeling API; the corresponding verification owner owns geometry verification.
 
-One native container runs the public analyzer. Hugo/Hextra renders its generated Markdown. A successful main run publishes native files, capture evidence and reports to build/main; a separate offline rendering step links those assets by immutable build commit and publishes gh-pages. PRs do not publish. No scheduler, SCons, automatic incremental cache, per-revision CI or duplicate analysis implementation. Previous generated commits remain in Git history.
+Retain the analysis-project template layout for the initial native design work: one physical owner under analysis/<id>/, with model.sc or explicit numbered revisions and optional analysis.yml. A native baseline is a saved state, not an inferred edit history. Record source catalog build commit and blob identity. Future reconstruction source and validation should remain under the same physical owner; qualify the workflow before extending it.
 
-The earlier shared CAD-CI integration was a working prototype; the owner explicitly chose the simpler path. No changes to shared CAD-CI repositories.
+The pinned public analyzer is installed as a wheel. Simple manual owner selection and a full native analysis build produce Markdown/JSON, sketch diagrams and native previews. Successful main builds publish generated data to build/main and Hugo/Hextra pages to gh-pages with immutable raw links. No SCons or separate CI engine. No generated reports on the source branch.
+
+Main plus temporary branches; no dev/exp lane initially. Transfer qualified work to the catalog deliberately, not by automatic synchronization.
