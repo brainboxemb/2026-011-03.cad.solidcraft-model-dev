@@ -47,7 +47,7 @@ jobs:
         run: |
           hugo --source build/site-source --destination "$PWD/build/site" --baseURL "https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/"
           python - <<'PY'
-          import json, hashlib
+          import json, hashlib, yaml
           from pathlib import Path
           site = Path("build/site")
           rows = json.loads((site / "data/project.json").read_text())["analyses"]
@@ -60,6 +60,12 @@ jobs:
               assert (data / "preview.png").read_bytes().startswith(b"\x89PNG\r\n\x1a\n")
               html = (site / "analysis" / owner / revision / "index.html").read_text()
               assert "Feature history" in html and "Modeling hints" in html
+              register = yaml.safe_load((site / "data" / owner / "revision.yml").read_text())["revisions"]
+              metadata = next(r for r in register if r["id"] == revision)
+              assert row["revision_metadata"] == metadata
+              assert "Recorded revision information" in html and "Download complete revision register" in html
+              assert metadata["summary"] in (data / "report/design-context.md").read_text()
+              assert "Revision history" in (site / "analysis" / owner / "index.html").read_text()
           print("ANALYSIS_SITE_VERIFIED")
           PY
       - uses: actions/upload-artifact@v7

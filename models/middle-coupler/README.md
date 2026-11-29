@@ -8,6 +8,4 @@ Native baseline from [catalog 02 stable build](https://github.com/brainboxemb/20
 
 Use the native baseline for reconstruction research. No original Forge source is copied. Current sketch diagrams omit arcs explicitly; exact captured curves remain available.
 
-| Revision | Parent | Purpose |
-| --- | --- | --- |
-| 001-baseline | None | Exact stable catalog native model |
+Maintain the revision history in [revision.yml](revision.yml), not in this README.

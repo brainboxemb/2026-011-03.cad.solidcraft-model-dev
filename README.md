@@ -10,7 +10,25 @@ A development workshop for individual CAD models, design analysis, reconstructio
 | [HUB75 Center Coupler](models/middle-coupler/) | Complex profile reconstruction |
 | [HUB75 wooden display case](models/hub75-wood-frame/) | Complete original five-panel wooden enclosure and assembly research |
 
-Each owner has analysis.yml, README.md and numbered revisions/*.sc. The initial 001-baseline.sc is the exact stable catalog model. Add a new checkpoint such as 002-profile-edit.sc instead of overwriting an accepted checkpoint. Record its parent and purpose in the owner README. Only consecutive checkpoints of the same saved lineage should be compared; unrelated variants need an explicit separate lineage/design decision.
+Each owner has analysis.yml, revision.yml, README.md and numbered revisions/*.sc. The initial 001-baseline.sc is the exact stable catalog model. Add a new checkpoint such as 002-profile-edit.sc instead of overwriting an accepted checkpoint. Register every checkpoint in revision.yml. The build rejects missing or unregistered native files, incorrect parent chains, missing summaries and invalid source blob identities, even for disabled owners. Only consecutive checkpoints of the same saved lineage should be compared; unrelated variants need an explicit separate lineage/design decision.
+
+## Revision register
+
+One mandatory register per owner (date means the date the revision was recorded, not necessarily the original design date):
+
+```yaml
+revisions:
+  - id: 001-baseline
+    parent: null
+    date: "2026-11-29"
+    summary: Import native baseline.
+  - id: 002-profile-edit
+    parent: 001-baseline
+    date: "2026-11-30"
+    summary: Adjust the profile to improve clearance.
+```
+
+This is an illustrative second revision, not an actual saved model. Each ID must match revisions/<id>.sc exactly. Add an optional source record (repository, commit, path, blob) for an imported native baseline; its Git blob is checked. Keep accepted checkpoints immutable. The website displays the history and each checkpoint's metadata; downloadable reports, design contexts, and the build manifest include the recorded reason alongside measured CAD changes.
 
 ## External software
 
