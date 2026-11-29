@@ -2,6 +2,11 @@
 
 A development workshop for individual CAD models, design analysis, reconstruction and experiments. Qualified reusable models belong in [the stable CAD catalog](https://github.com/brainboxemb/2026-011-02.cad.solidcraft). The reusable analysis engine belongs in [tool.cad.analyzer](https://github.com/brainboxemb/tool.cad.analyzer).
 
+## Manuals
+
+- [User manual](docs/user-manual.md) — how to use this repository.
+- [Developer manual](docs/developer-manual.md) — repository relationships, change ownership and maintenance.
+
 ## Model owners
 
 | Design | Purpose |
