@@ -30,7 +30,9 @@ jobs:
           hugo-version: "0.169.0"
           extended: true
       - run: |
-          python -m pip install PyYAML==6.0.2
+          python -m pip install PyYAML==6.0.2 vcs2l==1.1.7
+          mkdir -p ext
+          vcs import --input dependencies.repos ext
           python modules/analyzer-package/build.py --out build/wheel
           python -m pip install --no-deps build/wheel/*.whl
           python -m unittest discover -s modules/analyzer -p 'test_*.py' -v
@@ -48,10 +50,13 @@ jobs:
           import json, hashlib
           from pathlib import Path
           site = Path("build/site")
-          for row in json.loads((site / "data/project.json").read_text())["analyses"]:
+          rows = json.loads((site / "data/project.json").read_text())["analyses"]
+          for row in rows:
               owner, revision = row["analysis"], row["revision"]
               data = site / "data" / owner / revision
               assert hashlib.sha256((data / "model.sc").read_bytes()).hexdigest() == row["sha256"]
+              original = Path("models") / owner / "revisions" / (revision + ".sc")
+              assert original.is_file() and original.read_bytes() == (data / "model.sc").read_bytes()
               assert (data / "preview.png").read_bytes().startswith(b"\x89PNG\r\n\x1a\n")
               html = (site / "analysis" / owner / revision / "index.html").read_text()
               assert "Feature history" in html and "Modeling hints" in html

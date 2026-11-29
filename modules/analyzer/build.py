@@ -8,7 +8,7 @@ import yaml
 from cad_analyzer.project import build_project, page
 
 def select(project, target):
-    root = project / "analysis"
+    root = project / "models"
     target.mkdir(parents=True, exist_ok=False)
     (target / "analysis").mkdir()
     metadata = {}
@@ -34,9 +34,9 @@ def select(project, target):
         destination.mkdir()
         model = owner / "model.sc"
         revisions = owner / "revisions"
-        if model.exists() and revisions.exists():
-            raise ValueError(f"Choose model.sc OR revisions/: {owner}")
-        sources = [model] if model.exists() else sorted(revisions.glob("*.sc"))
+        if model.exists():
+            raise ValueError(f"Use explicit numbered revisions/ instead of model.sc: {owner}")
+        sources = sorted(revisions.glob("*.sc"))
         if not sources or revisions.is_symlink():
             raise ValueError(f"No native inputs: {owner}")
         for source in sources:
