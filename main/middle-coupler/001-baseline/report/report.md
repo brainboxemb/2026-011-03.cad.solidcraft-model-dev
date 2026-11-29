@@ -4,6 +4,21 @@ Source: model.sc
 SHA-256: 98d8b9768b8e27d8d4b4670709321a0dfa147a7ad61e5055c25eb2c657de4907
 Engine: solidcraft-cli 0.50.0
 
+## Recorded revision information
+
+Designer-maintained metadata (not a measured geometry difference).
+
+| Property | Value |
+| --- | --- |
+| Revision | 001-baseline |
+| Recorded date | 2026-11-29 |
+| Parent | None (baseline) |
+| Change / purpose | Import exact native baseline from stable CAD catalog for model development. |
+| Source repository | brainboxemb/2026-011-02.cad.solidcraft |
+| Source commit | 0d2c16932366544ad0dfc330647e9e60d170c967 |
+| Source path | main/models/hub75-frame-coupler-middle/model.sc |
+| Native Git blob | b6d4fecc12856ee974ca2333df6068b58c7dfeb4 |
+
 ## Design overview
 
 | Property | Value |

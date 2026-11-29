@@ -1,6 +1,6 @@
 {
   "schema": "project/0.1",
-  "source_ref": "18c9d83987e36fc9988792c6646fc7ed77c26291",
+  "source_ref": "f7789628758f6c4eddeb480890f53dfbf27b53f8",
   "analyses": [
     {
       "analysis": "hub75-wood-frame",
@@ -10,7 +10,19 @@
       "features": 42,
       "sketches": 8,
       "hints": 6,
-      "inspection_batches": 2
+      "inspection_batches": 2,
+      "revision_metadata": {
+        "id": "001-baseline",
+        "parent": null,
+        "date": "2026-11-29",
+        "summary": "Import exact native baseline from stable CAD catalog for model development.",
+        "source": {
+          "repository": "brainboxemb/2026-011-02.cad.solidcraft",
+          "commit": "0d2c16932366544ad0dfc330647e9e60d170c967",
+          "path": "main/models/hub75-wood-frame/model.sc",
+          "blob": "f6d05e4916987d26c5ff9e522e7c77567ea5389f"
+        }
+      }
     },
     {
       "analysis": "middle-coupler",
@@ -20,7 +32,19 @@
       "features": 54,
       "sketches": 21,
       "hints": 2,
-      "inspection_batches": 2
+      "inspection_batches": 2,
+      "revision_metadata": {
+        "id": "001-baseline",
+        "parent": null,
+        "date": "2026-11-29",
+        "summary": "Import exact native baseline from stable CAD catalog for model development.",
+        "source": {
+          "repository": "brainboxemb/2026-011-02.cad.solidcraft",
+          "commit": "0d2c16932366544ad0dfc330647e9e60d170c967",
+          "path": "main/models/hub75-frame-coupler-middle/model.sc",
+          "blob": "b6d4fecc12856ee974ca2333df6068b58c7dfeb4"
+        }
+      }
     },
     {
       "analysis": "wall-hook",
@@ -30,7 +54,19 @@
       "features": 12,
       "sketches": 2,
       "hints": 2,
-      "inspection_batches": 2
+      "inspection_batches": 2,
+      "revision_metadata": {
+        "id": "001-baseline",
+        "parent": null,
+        "date": "2026-11-29",
+        "summary": "Import exact native baseline from stable CAD catalog for model development.",
+        "source": {
+          "repository": "brainboxemb/2026-011-02.cad.solidcraft",
+          "commit": "0d2c16932366544ad0dfc330647e9e60d170c967",
+          "path": "main/models/wall-hook/model.sc",
+          "blob": "72d9961eef9990259af7875d5e43245dcfa8051c"
+        }
+      }
     }
   ]
 }

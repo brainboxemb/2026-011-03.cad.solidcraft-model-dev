@@ -4,6 +4,21 @@ Source: model.sc
 SHA-256: 67e260c39f2d5fd3bab75a3b02f132dfe589e551d639d082b1b53f133f99934b
 Engine: solidcraft-cli 0.50.0
 
+## Recorded revision information
+
+Designer-maintained metadata (not a measured geometry difference).
+
+| Property | Value |
+| --- | --- |
+| Revision | 001-baseline |
+| Recorded date | 2026-11-29 |
+| Parent | None (baseline) |
+| Change / purpose | Import exact native baseline from stable CAD catalog for model development. |
+| Source repository | brainboxemb/2026-011-02.cad.solidcraft |
+| Source commit | 0d2c16932366544ad0dfc330647e9e60d170c967 |
+| Source path | main/models/hub75-wood-frame/model.sc |
+| Native Git blob | f6d05e4916987d26c5ff9e522e7c77567ea5389f |
+
 ## Design overview
 
 | Property | Value |

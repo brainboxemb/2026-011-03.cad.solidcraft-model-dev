@@ -5,6 +5,21 @@ Start with the design overview and step-by-step construction guide. The technica
 Consult the target CAD API separately. Preserve editable history; verify the rebuilt geometry.
 Do not invent missing dimensions, constraints, body identities or design intent.
 
+## Recorded revision information
+
+Designer-maintained metadata (not a measured geometry difference).
+
+| Property | Value |
+| --- | --- |
+| Revision | 001-baseline |
+| Recorded date | 2026-11-29 |
+| Parent | None (baseline) |
+| Change / purpose | Import exact native baseline from stable CAD catalog for model development. |
+| Source repository | brainboxemb/2026-011-02.cad.solidcraft |
+| Source commit | 0d2c16932366544ad0dfc330647e9e60d170c967 |
+| Source path | main/models/hub75-frame-coupler-middle/model.sc |
+| Native Git blob | b6d4fecc12856ee974ca2333df6068b58c7dfeb4 |
+
 ## Design overview
 
 | Property | Value |

@@ -4,6 +4,21 @@ Source: model.sc
 SHA-256: bf6a012eb397cf808d6561be4a27cc2a4a6462f98ab148d40b6d5dc3b7ff673e
 Engine: solidcraft-cli 0.50.0
 
+## Recorded revision information
+
+Designer-maintained metadata (not a measured geometry difference).
+
+| Property | Value |
+| --- | --- |
+| Revision | 001-baseline |
+| Recorded date | 2026-11-29 |
+| Parent | None (baseline) |
+| Change / purpose | Import exact native baseline from stable CAD catalog for model development. |
+| Source repository | brainboxemb/2026-011-02.cad.solidcraft |
+| Source commit | 0d2c16932366544ad0dfc330647e9e60d170c967 |
+| Source path | main/models/wall-hook/model.sc |
+| Native Git blob | 72d9961eef9990259af7875d5e43245dcfa8051c |
+
 ## Design overview
 
 | Property | Value |
