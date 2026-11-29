@@ -9,3 +9,5 @@ External analyzer source is imported into ignored ext/analyzer via vcs2l and dep
 The simple Analysis workflow builds all enabled owners with native runtime v0.3.8, generates Markdown/JSON, sketch diagrams, previews and diffs. Main publishes immutable evidence under build/main and Hugo/Hextra pages to gh-pages. No SCons or separate CI engine. No generated reports on the source branch.
 
 Main plus temporary branches; no dev/exp lane initially. Transfer qualified work to the catalog deliberately, not by automatic synchronization.
+
+The workflow declares orchestration only. The executable pipeline and publication logic are in named modules/pipeline and modules/pages, propagated from template.cad.analysis-project commit b92ed4e7c2a80568d5a284736d6d253156cbd1ca. See the developer manual for responsibility boundaries. Optional timeline step views are owned by analyzer issue #16; publish their assets using the existing immutable build commit links.
