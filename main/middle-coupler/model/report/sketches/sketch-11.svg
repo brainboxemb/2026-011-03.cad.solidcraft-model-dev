@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="710" height="550" viewBox="0 0 710 550" role="img">
+<title>Sketch 11</title><desc>Displayed in world X/Z axes. Equal scale; dashed lines are construction geometry. Not drawn: a1:arc, a2:arc, a3:arc, a4:arc, a5:arc, a6:arc. See captured geometry.</desc>
+<rect width="710" height="550" fill="#ffffff"/>
+<g font-family="sans-serif" font-size="15" fill="#25364a">
+<text x="24" y="27">Sketch 11 — X/Z plane view</text>
+<g fill="none" stroke="#154568" stroke-width="2.4" stroke-linejoin="round">
+<line x1="489.343" y1="386.696" x2="390.442" y2="386.696"><title>l1</title></line>
+<line x1="251.601" y1="247.855" x2="251.601" y2="112.360"><title>l2</title></line>
+<line x1="196.065" y1="73.090" x2="196.065" y2="376.413"><title>l3</title></line>
+<line x1="261.884" y1="442.232" x2="528.613" y2="442.232"><title>l4</title></line>
+</g>
+<circle cx="528.613" cy="421.406" r="3" fill="#007c83"/>
+<text x="535.613" y="414.406" font-size="13" font-weight="bold" fill="#25364a">P1</text>
+<circle cx="528.613" cy="442.232" r="3" fill="#007c83"/>
+<text x="535.613" y="435.232" font-size="13" font-weight="bold" fill="#25364a">P2</text>
+<circle cx="541.703" cy="405.208" r="3" fill="#007c83"/>
+<text x="548.703" y="398.208" font-size="13" font-weight="bold" fill="#25364a">P3</text>
+<circle cx="489.343" cy="470.000" r="3" fill="#007c83"/>
+<text x="496.343" y="463.000" font-size="13" font-weight="bold" fill="#25364a">P4</text>
+<circle cx="541.703" cy="405.208" r="3" fill="#007c83"/>
+<text x="548.703" y="398.208" font-size="13" font-weight="bold" fill="#25364a">P5</text>
+<circle cx="489.343" cy="386.696" r="3" fill="#007c83"/>
+<text x="496.343" y="379.696" font-size="13" font-weight="bold" fill="#25364a">P6</text>
+<circle cx="489.343" cy="386.696" r="3" fill="#007c83"/>
+<text x="496.343" y="379.696" font-size="13" font-weight="bold" fill="#25364a">P7</text>
+<circle cx="390.442" cy="386.696" r="3" fill="#007c83"/>
+<text x="397.442" y="379.696" font-size="13" font-weight="bold" fill="#25364a">P8</text>
+<circle cx="390.442" cy="247.855" r="3" fill="#007c83"/>
+<text x="397.442" y="240.855" font-size="13" font-weight="bold" fill="#25364a">P9</text>
+<circle cx="390.442" cy="386.696" r="3" fill="#007c83"/>
+<text x="397.442" y="379.696" font-size="13" font-weight="bold" fill="#25364a">P10</text>
+<circle cx="251.601" cy="247.855" r="3" fill="#007c83"/>
+<text x="258.601" y="240.855" font-size="13" font-weight="bold" fill="#25364a">P11</text>
+<circle cx="251.601" cy="247.855" r="3" fill="#007c83"/>
+<text x="258.601" y="240.855" font-size="13" font-weight="bold" fill="#25364a">P12</text>
+<circle cx="251.601" cy="112.360" r="3" fill="#007c83"/>
+<text x="258.601" y="105.360" font-size="13" font-weight="bold" fill="#25364a">P13</text>
+<circle cx="168.297" cy="112.360" r="3" fill="#007c83"/>
+<text x="175.297" y="105.360" font-size="13" font-weight="bold" fill="#25364a">P14</text>
+<circle cx="251.601" cy="112.360" r="3" fill="#007c83"/>
+<text x="258.601" y="105.360" font-size="13" font-weight="bold" fill="#25364a">P15</text>
+<circle cx="233.089" cy="60.000" r="3" fill="#007c83"/>
+<text x="240.089" y="53.000" font-size="13" font-weight="bold" fill="#25364a">P16</text>
+<circle cx="216.891" cy="73.090" r="3" fill="#007c83"/>
+<text x="223.891" y="66.090" font-size="13" font-weight="bold" fill="#25364a">P17</text>
+<circle cx="233.089" cy="60.000" r="3" fill="#007c83"/>
+<text x="240.089" y="53.000" font-size="13" font-weight="bold" fill="#25364a">P18</text>
+<circle cx="196.065" cy="73.090" r="3" fill="#007c83"/>
+<text x="203.065" y="66.090" font-size="13" font-weight="bold" fill="#25364a">P19</text>
+<circle cx="196.065" cy="73.090" r="3" fill="#007c83"/>
+<text x="203.065" y="66.090" font-size="13" font-weight="bold" fill="#25364a">P20</text>
+<circle cx="196.065" cy="376.413" r="3" fill="#007c83"/>
+<text x="203.065" y="369.413" font-size="13" font-weight="bold" fill="#25364a">P21</text>
+<circle cx="261.884" cy="376.413" r="3" fill="#007c83"/>
+<text x="268.884" y="369.413" font-size="13" font-weight="bold" fill="#25364a">P22</text>
+<circle cx="196.065" cy="376.413" r="3" fill="#007c83"/>
+<text x="203.065" y="369.413" font-size="13" font-weight="bold" fill="#25364a">P23</text>
+<circle cx="261.884" cy="442.232" r="3" fill="#007c83"/>
+<text x="268.884" y="435.232" font-size="13" font-weight="bold" fill="#25364a">P24</text>
+<circle cx="261.884" cy="442.232" r="3" fill="#007c83"/>
+<text x="268.884" y="435.232" font-size="13" font-weight="bold" fill="#25364a">P25</text>
+<circle cx="528.613" cy="442.232" r="3" fill="#007c83"/>
+<text x="535.613" y="435.232" font-size="13" font-weight="bold" fill="#25364a">P26</text>
+<path d="M28 513 h35 M28 513 v-35" stroke="#25364a" fill="none" stroke-width="1.5"/>
+<text x="68" y="518">+X</text><text x="18" y="473">+Z</text>
+<text x="150" y="522" font-size="13">Visible extent: 26.8946 × 29.5303 mm (captured geometry)</text>
+</g></svg>

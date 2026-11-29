@@ -1,0 +1,156 @@
+{
+  "schema": "assembly/0.1",
+  "definitions": [
+    {
+      "id": 0,
+      "name": "model",
+      "parent": null,
+      "bodies": [],
+      "features": [],
+      "sketches": [],
+      "construction": []
+    },
+    {
+      "id": 1,
+      "name": "Hub75FrameCouplerMiddle",
+      "parent": 0,
+      "bodies": [
+        "Hub75FrameCouplerMiddle"
+      ],
+      "features": [
+        "Extrude1",
+        "Extrude2",
+        "Extrude3",
+        "Extrude4",
+        "Extrude5",
+        "Cylinder1",
+        "Cylinder2",
+        "Cylinder3",
+        "Cylinder4",
+        "Cylinder5",
+        "Cylinder6",
+        "Cylinder7",
+        "Cylinder8",
+        "Cylinder9",
+        "Cylinder10",
+        "Cylinder11",
+        "Cylinder12",
+        "Extrude6",
+        "Extrude7",
+        "Extrude8",
+        "Extrude9",
+        "Extrude10",
+        "Extrude11",
+        "Extrude12",
+        "Extrude13",
+        "Extrude14",
+        "Extrude15",
+        "Extrude16",
+        "Extrude17",
+        "Extrude18",
+        "Extrude19",
+        "Extrude20",
+        "Extrude21"
+      ],
+      "sketches": [
+        "d1_Hub75FrameCouplerMiddle__Middle base profile",
+        "d1_Hub75FrameCouplerMiddle__Middle guide profile 1",
+        "d1_Hub75FrameCouplerMiddle__Middle guide profile 2",
+        "d1_Hub75FrameCouplerMiddle__Middle guide profile 3",
+        "d1_Hub75FrameCouplerMiddle__Middle guide profile 4",
+        "d1_Hub75FrameCouplerMiddle__middle seam guide slice 1",
+        "d1_Hub75FrameCouplerMiddle__middle seam guide slice 2",
+        "d1_Hub75FrameCouplerMiddle__middle seam guide slice 3",
+        "d1_Hub75FrameCouplerMiddle__middle seam guide slice 4",
+        "d1_Hub75FrameCouplerMiddle__middle seam guide slice 5",
+        "d1_Hub75FrameCouplerMiddle__middle seam guide slice 6",
+        "d1_Hub75FrameCouplerMiddle__middle seam guide slice 7",
+        "d1_Hub75FrameCouplerMiddle__middle seam guide slice 8",
+        "d1_Hub75FrameCouplerMiddle__middle seam guide slice 9",
+        "d1_Hub75FrameCouplerMiddle__middle seam guide slice 10",
+        "d1_Hub75FrameCouplerMiddle__middle seam guide slice 11",
+        "d1_Hub75FrameCouplerMiddle__middle seam guide slice 12",
+        "d1_Hub75FrameCouplerMiddle__middle seam guide slice 13",
+        "d1_Hub75FrameCouplerMiddle__middle seam guide slice 14",
+        "d1_Hub75FrameCouplerMiddle__middle seam guide slice 15",
+        "d1_Hub75FrameCouplerMiddle__middle seam guide slice 16"
+      ],
+      "construction": []
+    }
+  ],
+  "placements": [
+    {
+      "id": 2,
+      "name": "Hub75FrameCouplerMiddle:1",
+      "parent": 0,
+      "component": 1,
+      "grounded": true,
+      "local_matrix": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    }
+  ],
+  "world_paths": [
+    {
+      "path": [
+        2
+      ],
+      "component": 1,
+      "occurrence": 2,
+      "name": "Hub75FrameCouplerMiddle:1",
+      "world_matrix": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    }
+  ],
+  "matrix_convention": "row-major, column vectors, translation in last column",
+  "evidence": [
+    3
+  ]
+}

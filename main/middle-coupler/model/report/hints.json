@@ -1,0 +1,32 @@
+[
+  {
+    "rule": "feature.warning",
+    "severity": "warning",
+    "entity": {
+      "kind": "feature",
+      "id": 21,
+      "name": "Cylinder9"
+    },
+    "message": "the joined piece doesn't touch `Hub75FrameCouplerMiddle`, so `Hub75FrameCouplerMiddle` is now in 2 separate pieces (New Body makes it a body of its own)",
+    "evidence": [
+      1,
+      22
+    ],
+    "confidence": "observed"
+  },
+  {
+    "rule": "feature.warning",
+    "severity": "warning",
+    "entity": {
+      "kind": "feature",
+      "id": 23,
+      "name": "Cylinder11"
+    },
+    "message": "the joined piece doesn't touch `Hub75FrameCouplerMiddle`, so `Hub75FrameCouplerMiddle` is now in 3 separate pieces (New Body makes it a body of its own)",
+    "evidence": [
+      1,
+      24
+    ],
+    "confidence": "observed"
+  }
+]

@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="710" height="550" viewBox="0 0 710 550" role="img">
+<title>Sketch 3</title><desc>Displayed in world X/Z axes. Equal scale; dashed lines are construction geometry. Not drawn: a1:arc, a2:arc, a3:arc, a4:arc, a5:arc, a6:arc, a7:arc, a8:arc, a9:arc, a10:arc, a11:arc, a12:arc. See captured geometry.</desc>
+<rect width="710" height="550" fill="#ffffff"/>
+<g font-family="sans-serif" font-size="15" fill="#25364a">
+<text x="24" y="27">Sketch 3 — X/Z plane view</text>
+<g fill="none" stroke="#154568" stroke-width="2.4" stroke-linejoin="round">
+<line x1="299.257" y1="60.000" x2="410.743" y2="60.000"><title>l1</title></line>
+<line x1="441.493" y1="90.750" x2="441.493" y2="140.765"><title>l2</title></line>
+<line x1="492.743" y1="192.015" x2="529.250" y2="192.015"><title>l3</title></line>
+<line x1="560.000" y1="222.765" x2="560.000" y2="307.235"><title>l4</title></line>
+<line x1="529.250" y1="337.985" x2="492.743" y2="337.985"><title>l5</title></line>
+<line x1="441.493" y1="389.235" x2="441.493" y2="439.250"><title>l6</title></line>
+<line x1="410.743" y1="470.000" x2="299.257" y2="470.000"><title>l7</title></line>
+<line x1="268.507" y1="439.250" x2="268.507" y2="389.235"><title>l8</title></line>
+<line x1="217.257" y1="337.985" x2="180.750" y2="337.985"><title>l9</title></line>
+<line x1="150.000" y1="307.235" x2="150.000" y2="222.765"><title>l10</title></line>
+<line x1="180.750" y1="192.015" x2="217.257" y2="192.015"><title>l11</title></line>
+<line x1="268.507" y1="140.765" x2="268.507" y2="90.750"><title>l12</title></line>
+</g>
+<circle cx="299.257" cy="90.750" r="3" fill="#007c83"/>
+<text x="306.257" y="83.750" font-size="13" font-weight="bold" fill="#25364a">P1</text>
+<circle cx="268.507" cy="90.750" r="3" fill="#007c83"/>
+<text x="275.507" y="83.750" font-size="13" font-weight="bold" fill="#25364a">P2</text>
+<circle cx="299.257" cy="60.000" r="3" fill="#007c83"/>
+<text x="306.257" y="53.000" font-size="13" font-weight="bold" fill="#25364a">P3</text>
+<circle cx="299.257" cy="60.000" r="3" fill="#007c83"/>
+<text x="306.257" y="53.000" font-size="13" font-weight="bold" fill="#25364a">P4</text>
+<circle cx="410.743" cy="60.000" r="3" fill="#007c83"/>
+<text x="417.743" y="53.000" font-size="13" font-weight="bold" fill="#25364a">P5</text>
+<circle cx="410.743" cy="90.750" r="3" fill="#007c83"/>
+<text x="417.743" y="83.750" font-size="13" font-weight="bold" fill="#25364a">P6</text>
+<circle cx="410.743" cy="60.000" r="3" fill="#007c83"/>
+<text x="417.743" y="53.000" font-size="13" font-weight="bold" fill="#25364a">P7</text>
+<circle cx="441.493" cy="90.750" r="3" fill="#007c83"/>
+<text x="448.493" y="83.750" font-size="13" font-weight="bold" fill="#25364a">P8</text>
+<circle cx="441.493" cy="90.750" r="3" fill="#007c83"/>
+<text x="448.493" y="83.750" font-size="13" font-weight="bold" fill="#25364a">P9</text>
+<circle cx="441.493" cy="140.765" r="3" fill="#007c83"/>
+<text x="448.493" y="133.765" font-size="13" font-weight="bold" fill="#25364a">P10</text>
+<circle cx="492.743" cy="140.765" r="3" fill="#007c83"/>
+<text x="499.743" y="133.765" font-size="13" font-weight="bold" fill="#25364a">P11</text>
+<circle cx="441.493" cy="140.765" r="3" fill="#007c83"/>
+<text x="448.493" y="133.765" font-size="13" font-weight="bold" fill="#25364a">P12</text>
+<circle cx="492.743" cy="192.015" r="3" fill="#007c83"/>
+<text x="499.743" y="185.015" font-size="13" font-weight="bold" fill="#25364a">P13</text>
+<circle cx="492.743" cy="192.015" r="3" fill="#007c83"/>
+<text x="499.743" y="185.015" font-size="13" font-weight="bold" fill="#25364a">P14</text>
+<circle cx="529.250" cy="192.015" r="3" fill="#007c83"/>
+<text x="536.250" y="185.015" font-size="13" font-weight="bold" fill="#25364a">P15</text>
+<circle cx="529.250" cy="222.765" r="3" fill="#007c83"/>
+<text x="536.250" y="215.765" font-size="13" font-weight="bold" fill="#25364a">P16</text>
+<circle cx="529.250" cy="192.015" r="3" fill="#007c83"/>
+<text x="536.250" y="185.015" font-size="13" font-weight="bold" fill="#25364a">P17</text>
+<circle cx="560.000" cy="222.765" r="3" fill="#007c83"/>
+<text x="567.000" y="215.765" font-size="13" font-weight="bold" fill="#25364a">P18</text>
+<circle cx="560.000" cy="222.765" r="3" fill="#007c83"/>
+<text x="567.000" y="215.765" font-size="13" font-weight="bold" fill="#25364a">P19</text>
+<circle cx="560.000" cy="307.235" r="3" fill="#007c83"/>
+<text x="567.000" y="300.235" font-size="13" font-weight="bold" fill="#25364a">P20</text>
+<circle cx="529.250" cy="307.235" r="3" fill="#007c83"/>
+<text x="536.250" y="300.235" font-size="13" font-weight="bold" fill="#25364a">P21</text>
+<circle cx="560.000" cy="307.235" r="3" fill="#007c83"/>
+<text x="567.000" y="300.235" font-size="13" font-weight="bold" fill="#25364a">P22</text>
+<circle cx="529.250" cy="337.985" r="3" fill="#007c83"/>
+<text x="536.250" y="330.985" font-size="13" font-weight="bold" fill="#25364a">P23</text>
+<circle cx="529.250" cy="337.985" r="3" fill="#007c83"/>
+<text x="536.250" y="330.985" font-size="13" font-weight="bold" fill="#25364a">P24</text>
+<circle cx="492.743" cy="337.985" r="3" fill="#007c83"/>
+<text x="499.743" y="330.985" font-size="13" font-weight="bold" fill="#25364a">P25</text>
+<circle cx="492.743" cy="389.235" r="3" fill="#007c83"/>
+<text x="499.743" y="382.235" font-size="13" font-weight="bold" fill="#25364a">P26</text>
+<circle cx="492.743" cy="337.985" r="3" fill="#007c83"/>
+<text x="499.743" y="330.985" font-size="13" font-weight="bold" fill="#25364a">P27</text>
+<circle cx="441.493" cy="389.235" r="3" fill="#007c83"/>
+<text x="448.493" y="382.235" font-size="13" font-weight="bold" fill="#25364a">P28</text>
+<circle cx="441.493" cy="389.235" r="3" fill="#007c83"/>
+<text x="448.493" y="382.235" font-size="13" font-weight="bold" fill="#25364a">P29</text>
+<circle cx="441.493" cy="439.250" r="3" fill="#007c83"/>
+<text x="448.493" y="432.250" font-size="13" font-weight="bold" fill="#25364a">P30</text>
+<circle cx="410.743" cy="439.250" r="3" fill="#007c83"/>
+<text x="417.743" y="432.250" font-size="13" font-weight="bold" fill="#25364a">P31</text>
+<circle cx="441.493" cy="439.250" r="3" fill="#007c83"/>
+<text x="448.493" y="432.250" font-size="13" font-weight="bold" fill="#25364a">P32</text>
+<circle cx="410.743" cy="470.000" r="3" fill="#007c83"/>
+<text x="417.743" y="463.000" font-size="13" font-weight="bold" fill="#25364a">P33</text>
+<circle cx="410.743" cy="470.000" r="3" fill="#007c83"/>
+<text x="417.743" y="463.000" font-size="13" font-weight="bold" fill="#25364a">P34</text>
+<circle cx="299.257" cy="470.000" r="3" fill="#007c83"/>
+<text x="306.257" y="463.000" font-size="13" font-weight="bold" fill="#25364a">P35</text>
+<circle cx="299.257" cy="439.250" r="3" fill="#007c83"/>
+<text x="306.257" y="432.250" font-size="13" font-weight="bold" fill="#25364a">P36</text>
+<circle cx="299.257" cy="470.000" r="3" fill="#007c83"/>
+<text x="306.257" y="463.000" font-size="13" font-weight="bold" fill="#25364a">P37</text>
+<circle cx="268.507" cy="439.250" r="3" fill="#007c83"/>
+<text x="275.507" y="432.250" font-size="13" font-weight="bold" fill="#25364a">P38</text>
+<circle cx="268.507" cy="439.250" r="3" fill="#007c83"/>
+<text x="275.507" y="432.250" font-size="13" font-weight="bold" fill="#25364a">P39</text>
+<circle cx="268.507" cy="389.235" r="3" fill="#007c83"/>
+<text x="275.507" y="382.235" font-size="13" font-weight="bold" fill="#25364a">P40</text>
+<circle cx="217.257" cy="389.235" r="3" fill="#007c83"/>
+<text x="224.257" y="382.235" font-size="13" font-weight="bold" fill="#25364a">P41</text>
+<circle cx="268.507" cy="389.235" r="3" fill="#007c83"/>
+<text x="275.507" y="382.235" font-size="13" font-weight="bold" fill="#25364a">P42</text>
+<circle cx="217.257" cy="337.985" r="3" fill="#007c83"/>
+<text x="224.257" y="330.985" font-size="13" font-weight="bold" fill="#25364a">P43</text>
+<circle cx="217.257" cy="337.985" r="3" fill="#007c83"/>
+<text x="224.257" y="330.985" font-size="13" font-weight="bold" fill="#25364a">P44</text>
+<circle cx="180.750" cy="337.985" r="3" fill="#007c83"/>
+<text x="187.750" y="330.985" font-size="13" font-weight="bold" fill="#25364a">P45</text>
+<circle cx="180.750" cy="307.235" r="3" fill="#007c83"/>
+<text x="187.750" y="300.235" font-size="13" font-weight="bold" fill="#25364a">P46</text>
+<circle cx="180.750" cy="337.985" r="3" fill="#007c83"/>
+<text x="187.750" y="330.985" font-size="13" font-weight="bold" fill="#25364a">P47</text>
+<circle cx="150.000" cy="307.235" r="3" fill="#007c83"/>
+<text x="157.000" y="300.235" font-size="13" font-weight="bold" fill="#25364a">P48</text>
+<circle cx="150.000" cy="307.235" r="3" fill="#007c83"/>
+<text x="157.000" y="300.235" font-size="13" font-weight="bold" fill="#25364a">P49</text>
+<circle cx="150.000" cy="222.765" r="3" fill="#007c83"/>
+<text x="157.000" y="215.765" font-size="13" font-weight="bold" fill="#25364a">P50</text>
+<circle cx="180.750" cy="222.765" r="3" fill="#007c83"/>
+<text x="187.750" y="215.765" font-size="13" font-weight="bold" fill="#25364a">P51</text>
+<circle cx="150.000" cy="222.765" r="3" fill="#007c83"/>
+<text x="157.000" y="215.765" font-size="13" font-weight="bold" fill="#25364a">P52</text>
+<circle cx="180.750" cy="192.015" r="3" fill="#007c83"/>
+<text x="187.750" y="185.015" font-size="13" font-weight="bold" fill="#25364a">P53</text>
+<circle cx="180.750" cy="192.015" r="3" fill="#007c83"/>
+<text x="187.750" y="185.015" font-size="13" font-weight="bold" fill="#25364a">P54</text>
+<circle cx="217.257" cy="192.015" r="3" fill="#007c83"/>
+<text x="224.257" y="185.015" font-size="13" font-weight="bold" fill="#25364a">P55</text>
+<circle cx="217.257" cy="140.765" r="3" fill="#007c83"/>
+<text x="224.257" y="133.765" font-size="13" font-weight="bold" fill="#25364a">P56</text>
+<circle cx="217.257" cy="192.015" r="3" fill="#007c83"/>
+<text x="224.257" y="185.015" font-size="13" font-weight="bold" fill="#25364a">P57</text>
+<circle cx="268.507" cy="140.765" r="3" fill="#007c83"/>
+<text x="275.507" y="133.765" font-size="13" font-weight="bold" fill="#25364a">P58</text>
+<circle cx="268.507" cy="140.765" r="3" fill="#007c83"/>
+<text x="275.507" y="133.765" font-size="13" font-weight="bold" fill="#25364a">P59</text>
+<circle cx="268.507" cy="90.750" r="3" fill="#007c83"/>
+<text x="275.507" y="83.750" font-size="13" font-weight="bold" fill="#25364a">P60</text>
+<path d="M28 513 h35 M28 513 v-35" stroke="#25364a" fill="none" stroke-width="1.5"/>
+<text x="68" y="518">+X</text><text x="18" y="473">+Z</text>
+<text x="150" y="522" font-size="13">Visible extent: 80 × 80 mm (captured geometry)</text>
+</g></svg>

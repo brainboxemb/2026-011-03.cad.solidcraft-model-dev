@@ -12,67 +12,37 @@
     },
     {
       "id": 1,
-      "name": "Module",
+      "name": "WallHook",
       "parent": 0,
-      "bodies": [],
-      "features": [],
-      "sketches": [],
-      "construction": []
-    },
-    {
-      "id": 3,
-      "name": "Block",
-      "parent": 1,
       "bodies": [
-        "Block body"
+        "WallHook"
       ],
       "features": [
-        "Block solid"
+        "Extrude1",
+        "Fillet1",
+        "Extrude2",
+        "Fillet2",
+        "Cylinder1",
+        "Chamfer1",
+        "Hole1",
+        "Hole2",
+        "Hole3",
+        "Hole4"
       ],
-      "sketches": [],
+      "sketches": [
+        "d1_WallHook__Sharp hook side profile",
+        "d1_WallHook__Sharp triangular gusset window"
+      ],
       "construction": []
     }
   ],
   "placements": [
     {
       "id": 2,
-      "name": "Module:1",
+      "name": "WallHook:1",
       "parent": 0,
       "component": 1,
-      "grounded": false,
-      "local_matrix": [
-        [
-          1.0,
-          0.0,
-          0.0,
-          0.0
-        ],
-        [
-          0.0,
-          1.0,
-          0.0,
-          0.0
-        ],
-        [
-          0.0,
-          0.0,
-          1.0,
-          0.0
-        ],
-        [
-          0.0,
-          0.0,
-          0.0,
-          1.0
-        ]
-      ]
-    },
-    {
-      "id": 4,
-      "name": "Block:1",
-      "parent": 1,
-      "component": 3,
-      "grounded": false,
+      "grounded": true,
       "local_matrix": [
         [
           1.0,
@@ -108,42 +78,7 @@
       ],
       "component": 1,
       "occurrence": 2,
-      "name": "Module:1",
-      "world_matrix": [
-        [
-          1.0,
-          0.0,
-          0.0,
-          0.0
-        ],
-        [
-          0.0,
-          1.0,
-          0.0,
-          0.0
-        ],
-        [
-          0.0,
-          0.0,
-          1.0,
-          0.0
-        ],
-        [
-          0.0,
-          0.0,
-          0.0,
-          1.0
-        ]
-      ]
-    },
-    {
-      "path": [
-        2,
-        4
-      ],
-      "component": 3,
-      "occurrence": 4,
-      "name": "Block:1",
+      "name": "WallHook:1",
       "world_matrix": [
         [
           1.0,

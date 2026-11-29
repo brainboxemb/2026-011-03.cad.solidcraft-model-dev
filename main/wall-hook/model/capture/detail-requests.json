@@ -1,0 +1,88 @@
+{
+  "commands": [
+    {
+      "command": "timeline.inspect",
+      "params": {
+        "feature": 3
+      }
+    },
+    {
+      "command": "timeline.inspect",
+      "params": {
+        "feature": 4
+      }
+    },
+    {
+      "command": "timeline.inspect",
+      "params": {
+        "feature": 5
+      }
+    },
+    {
+      "command": "timeline.inspect",
+      "params": {
+        "feature": 6
+      }
+    },
+    {
+      "command": "timeline.inspect",
+      "params": {
+        "feature": 7
+      }
+    },
+    {
+      "command": "timeline.inspect",
+      "params": {
+        "feature": 8
+      }
+    },
+    {
+      "command": "timeline.inspect",
+      "params": {
+        "feature": 9
+      }
+    },
+    {
+      "command": "timeline.inspect",
+      "params": {
+        "feature": 10
+      }
+    },
+    {
+      "command": "timeline.inspect",
+      "params": {
+        "feature": 11
+      }
+    },
+    {
+      "command": "timeline.inspect",
+      "params": {
+        "feature": 12
+      }
+    },
+    {
+      "command": "timeline.inspect",
+      "params": {
+        "feature": 13
+      }
+    },
+    {
+      "command": "timeline.inspect",
+      "params": {
+        "feature": 14
+      }
+    },
+    {
+      "command": "sketch.inspect",
+      "params": {
+        "sketch": 3
+      }
+    },
+    {
+      "command": "sketch.inspect",
+      "params": {
+        "sketch": 6
+      }
+    }
+  ]
+}

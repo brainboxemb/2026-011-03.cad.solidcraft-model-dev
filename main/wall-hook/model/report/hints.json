@@ -1,0 +1,32 @@
+[
+  {
+    "rule": "sketch.remaining_dof",
+    "severity": "suggestion",
+    "entity": {
+      "kind": "sketch",
+      "id": 3,
+      "name": "d1_WallHook__Sharp hook side profile"
+    },
+    "message": "Sketch has 16 remaining degrees of freedom; review whether intentional.",
+    "evidence": [
+      1,
+      16
+    ],
+    "confidence": "observed"
+  },
+  {
+    "rule": "sketch.remaining_dof",
+    "severity": "suggestion",
+    "entity": {
+      "kind": "sketch",
+      "id": 6,
+      "name": "d1_WallHook__Sharp triangular gusset window"
+    },
+    "message": "Sketch has 6 remaining degrees of freedom; review whether intentional.",
+    "evidence": [
+      1,
+      17
+    ],
+    "confidence": "observed"
+  }
+]

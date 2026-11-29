@@ -1,15 +1,25 @@
 {
   "schema": "project/0.1",
-  "source_ref": "9b26e26da63d2dc3f7f06c977022f0e850f85489",
+  "source_ref": "3e556a3562f060e9e199be7bdcfa271e3907844b",
   "analyses": [
     {
-      "analysis": "example",
+      "analysis": "middle-coupler",
       "revision": "model",
-      "input": "analysis/example/model.sc",
-      "sha256": "3c20774ab06c65c07a21863218268fac0113ded6a06c86264d65295808ab26d7",
-      "features": 1,
-      "sketches": 0,
-      "hints": 0,
+      "input": "analysis/middle-coupler/model.sc",
+      "sha256": "98d8b9768b8e27d8d4b4670709321a0dfa147a7ad61e5055c25eb2c657de4907",
+      "features": 54,
+      "sketches": 21,
+      "hints": 2,
+      "inspection_batches": 2
+    },
+    {
+      "analysis": "wall-hook",
+      "revision": "model",
+      "input": "analysis/wall-hook/model.sc",
+      "sha256": "bf6a012eb397cf808d6561be4a27cc2a4a6462f98ab148d40b6d5dc3b7ff673e",
+      "features": 12,
+      "sketches": 2,
+      "hints": 2,
       "inspection_batches": 2
     }
   ]
