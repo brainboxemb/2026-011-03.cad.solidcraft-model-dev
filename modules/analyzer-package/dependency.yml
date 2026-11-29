@@ -1,5 +1,4 @@
-repository: brainboxemb/tool.cad.analyzer
-commit: ec7251c2536feb20609371eaefdeda722c77c45b
+# Packaging metadata for the external checkout pinned in dependencies.repos.
 version: "0.0.1"
 subdirectory: "."
 status: candidate

@@ -7,3 +7,7 @@ Native baseline from [catalog 02 stable build](https://github.com/brainboxemb/20
 - Git blob: 72d9961eef9990259af7875d5e43245dcfa8051c
 
 Preserve the exact baseline. Use the generated analysis and versioned Forge API for independent reconstruction. No original Forge source is copied.
+
+| Revision | Parent | Purpose |
+| --- | --- | --- |
+| 001-baseline | None | Exact stable catalog native model |

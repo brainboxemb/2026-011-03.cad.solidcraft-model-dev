@@ -1,9 +1,11 @@
 # Model development boundary
 
-This repository (03) owns exploratory individual design work. Repository 02 owns qualified catalog models; tool.cad.analyzer owns analysis; Forge owns the modeling API; the corresponding verification owner owns geometry verification.
+This repository (03) owns exploratory individual design work. Repository 02 owns qualified catalog models; tool.cad.analyzer owns analysis; Forge owns the modeling API; the verification owner owns geometry verification.
 
-Retain the analysis-project template layout for the initial native design work: one physical owner under analysis/<id>/, with model.sc or explicit numbered revisions and optional analysis.yml. A native baseline is a saved state, not an inferred edit history. Record source catalog build commit and blob identity. Future reconstruction source and validation should remain under the same physical owner; qualify the workflow before extending it.
+One physical owner under models/<id>/ contains analysis.yml, owner documentation, and ordered immutable native checkpoints in revisions/NNN-name.sc. The initial checkpoint is a native saved baseline, not inferred edit chronology. Each subsequent checkpoint must belong to the same declared lineage. Record the parent, reason and provenance in README.md. Git tracks all files; numbered checkpoints expose explicit model-level revisions for analysis and comparison. Future Forge source and validation stay within the owner.
 
-The pinned public analyzer is installed as a wheel. Simple manual owner selection and a full native analysis build produce Markdown/JSON, sketch diagrams and native previews. Successful main builds publish generated data to build/main and Hugo/Hextra pages to gh-pages with immutable raw links. No SCons or separate CI engine. No generated reports on the source branch.
+External analyzer source is imported into ignored ext/analyzer via vcs2l and dependencies.repos. The wheel builder checks the exact checkout and expected package metadata. CI installs the wheel; no source-tree imports or vendoring. Software updates use one commit pin and a qualified PR. Local adapters stage owners into the public analyzer's existing analysis/ project contract; generated site routes remain analyzer-owned.
+
+The simple Analysis workflow builds all enabled owners with native runtime v0.3.8, generates Markdown/JSON, sketch diagrams, previews and diffs. Main publishes immutable evidence under build/main and Hugo/Hextra pages to gh-pages. No SCons or separate CI engine. No generated reports on the source branch.
 
 Main plus temporary branches; no dev/exp lane initially. Transfer qualified work to the catalog deliberately, not by automatic synchronization.
