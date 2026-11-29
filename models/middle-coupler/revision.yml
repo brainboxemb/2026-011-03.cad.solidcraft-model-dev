@@ -1,0 +1,10 @@
+revisions:
+  - id: 001-baseline
+    parent: null
+    date: "2026-11-29"
+    summary: Import exact native baseline from stable CAD catalog for model development.
+    source:
+      repository: brainboxemb/2026-011-02.cad.solidcraft
+      commit: 0d2c16932366544ad0dfc330647e9e60d170c967
+      path: main/models/hub75-frame-coupler-middle/model.sc
+      blob: b6d4fecc12856ee974ca2333df6068b58c7dfeb4

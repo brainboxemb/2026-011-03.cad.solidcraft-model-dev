@@ -3,6 +3,15 @@ from pathlib import Path
 import tempfile
 import unittest
 from build import select
+import yaml
+
+
+def register(owner, ids):
+    rows = []
+    for rid in ids:
+        rows.append({'id': rid, 'parent': rows[-1]['id'] if rows else None,
+                     'date': '2026-11-29', 'summary': 'Test checkpoint'})
+    (owner / 'revision.yml').write_text(yaml.safe_dump({'revisions': rows}))
 
 class SelectionTest(unittest.TestCase):
     def test_select_and_disable(self):
@@ -12,6 +21,7 @@ class SelectionTest(unittest.TestCase):
                 owner = root / "models" / name
                 (owner / "revisions").mkdir(parents=True)
                 (owner / "revisions/001-baseline.sc").write_bytes(b"fixture")
+                register(owner, ["001-baseline"])
             (root / "models/disabled/analysis.yml").write_text("enabled: false\n")
             result = select(root, root / "selected")
             self.assertEqual(list(result), ["active"])
@@ -25,5 +35,6 @@ class SelectionTest(unittest.TestCase):
             revisions.mkdir(parents=True)
             for name in ("001-base.sc", "002-cut.sc"):
                 (revisions / name).write_bytes(b"fixture")
+            register(revisions.parent, ["001-base", "002-cut"])
             select(root, root / "selected")
             self.assertEqual(len(list((root / "selected/analysis/plate/revisions").glob("*.sc"))), 2)

@@ -6,6 +6,7 @@ import shutil
 
 import yaml
 from cad_analyzer.project import build_project, page
+from revisions import load_register, history_table, publish_register, attach_manifest
 
 def select(project, target):
     root = project / "models"
@@ -27,6 +28,7 @@ def select(project, target):
             raise ValueError(f"enabled must be true or false: {config}")
         if any(not isinstance(data[k], str) for k in ("title", "description") if k in data):
             raise ValueError(f"Expected text metadata: {config}")
+        register = load_register(owner)
         if not data.get("enabled", True):
             print("SKIP", owner.name, flush=True)
             continue
@@ -45,7 +47,7 @@ def select(project, target):
             out = destination / source.relative_to(owner)
             out.parent.mkdir(parents=True, exist_ok=True)
             shutil.copyfile(source, out)
-        metadata[owner.name] = data
+        metadata[owner.name] = {**data, "revisions": register}
     return metadata
 
 
@@ -54,12 +56,15 @@ def run(project, out, ref):
     metadata = select(project, stage)
     if metadata:
         build_project(stage, out, source_ref=ref)
+        registers = {owner: config["revisions"] for owner, config in metadata.items()}
         for owner, config in metadata.items():
             index = out / "content" / "analysis" / owner / "_index.md"
             body = index.read_text(encoding="utf-8").split("---", 2)[2].strip()
             title = config.get("title", owner.replace("-", " ").capitalize())
             description = config.get("description", "")
-            page(index, title, description + "\n\n" + body)
+            page(index, title, description + "\n\n" + history_table(config["revisions"]) + body)
+            publish_register(out, owner, config["revisions"])
+        attach_manifest(out, registers)
     else:
         import cad_analyzer
         shutil.copytree(Path(cad_analyzer.__file__).parent / "site", out)
