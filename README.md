@@ -52,3 +52,9 @@ On Windows use PowerShell New-Item -ItemType Directory -Force ext instead of mkd
 Set enabled: false in an owner's analysis.yml to omit it from the next build. The local adapter stages numbered native files into the analyzer's existing public analysis/ contract; it does not duplicate its implementation. Main publishes build/main and gh-pages; PRs validate without publishing. For Pages choose Deploy from a branch, gh-pages / (root).
 
 Forge modeling/verification integration is a later step. See docs/plan.md.
+
+## Software versions
+
+- [runtime.yml](runtime.yml) — SolidCraft engine version and released Docker image.
+- [dependencies.repos](dependencies.repos) — pinned external analyzer source.
+- [modules/analyzer-package/dependency.yml](modules/analyzer-package/dependency.yml) — expected wheel metadata.
