@@ -1,0 +1,388 @@
+[
+  {
+    "display_value": 15.0,
+    "name": "f4_distance",
+    "unit": "mm",
+    "value": 15.0
+  },
+  {
+    "display_value": 2.0,
+    "name": "f5_radius",
+    "unit": "mm",
+    "value": 2.0
+  },
+  {
+    "display_value": 15.0,
+    "name": "f7_distance",
+    "unit": "mm",
+    "value": 15.0
+  },
+  {
+    "display_value": 2.0,
+    "name": "f8_radius",
+    "unit": "mm",
+    "value": 2.0
+  },
+  {
+    "display_value": 26.0,
+    "name": "f9_height",
+    "unit": "mm",
+    "value": 26.0
+  },
+  {
+    "display_value": 8.0,
+    "name": "f9_radius",
+    "unit": "mm",
+    "value": 8.0
+  },
+  {
+    "display_value": 1.5,
+    "name": "f10_distance",
+    "unit": "mm",
+    "value": 1.5
+  },
+  {
+    "display_value": 4.2,
+    "name": "f11_diameter",
+    "unit": "mm",
+    "value": 4.2
+  },
+  {
+    "display_value": 6.0,
+    "name": "f11_depth",
+    "unit": "mm",
+    "value": 6.0
+  },
+  {
+    "display_value": 6.2,
+    "name": "f11_countersink_diameter",
+    "unit": "mm",
+    "value": 6.2
+  },
+  {
+    "display_value": 90.0,
+    "name": "f11_countersink_angle",
+    "unit": "deg",
+    "value": 90.0
+  },
+  {
+    "display_value": 4.2,
+    "name": "f12_diameter",
+    "unit": "mm",
+    "value": 4.2
+  },
+  {
+    "display_value": 6.0,
+    "name": "f12_depth",
+    "unit": "mm",
+    "value": 6.0
+  },
+  {
+    "display_value": 4.8,
+    "name": "f12_countersink_diameter",
+    "unit": "mm",
+    "value": 4.8
+  },
+  {
+    "display_value": 90.0,
+    "name": "f12_countersink_angle",
+    "unit": "deg",
+    "value": 90.0
+  },
+  {
+    "display_value": 4.2,
+    "name": "f13_diameter",
+    "unit": "mm",
+    "value": 4.2
+  },
+  {
+    "display_value": 6.0,
+    "name": "f13_depth",
+    "unit": "mm",
+    "value": 6.0
+  },
+  {
+    "display_value": 6.2,
+    "name": "f13_countersink_diameter",
+    "unit": "mm",
+    "value": 6.2
+  },
+  {
+    "display_value": 90.0,
+    "name": "f13_countersink_angle",
+    "unit": "deg",
+    "value": 90.0
+  },
+  {
+    "display_value": 4.2,
+    "name": "f14_diameter",
+    "unit": "mm",
+    "value": 4.2
+  },
+  {
+    "display_value": 6.0,
+    "name": "f14_depth",
+    "unit": "mm",
+    "value": 6.0
+  },
+  {
+    "display_value": 4.8,
+    "name": "f14_countersink_diameter",
+    "unit": "mm",
+    "value": 4.8
+  },
+  {
+    "display_value": 90.0,
+    "name": "f14_countersink_angle",
+    "unit": "deg",
+    "value": 90.0
+  },
+  {
+    "attachment": "fixed",
+    "created": {
+      "constraints": [],
+      "curves": [],
+      "dimensions": [],
+      "points": []
+    },
+    "name": "d1_WallHook__Sharp hook side profile",
+    "projected": null,
+    "sketch": 1,
+    "sketching_view": 1
+  },
+  {
+    "constraints": [
+      "k1"
+    ],
+    "created": {
+      "constraints": [
+        "k1"
+      ],
+      "curves": [
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i"
+      ],
+      "dimensions": [],
+      "points": [
+        "a.start",
+        "a.end",
+        "b.end",
+        "c.end",
+        "d.end",
+        "e.end",
+        "f.end",
+        "g.end",
+        "h.end"
+      ]
+    },
+    "curves": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e",
+      "f",
+      "g",
+      "h",
+      "i"
+    ],
+    "sketch": {
+      "dof": 16,
+      "solved": true
+    }
+  },
+  {
+    "profiles": 1,
+    "sketch": 1
+  },
+  {
+    "bodies": [
+      "Reconstructed"
+    ],
+    "changed_bodies": [],
+    "created_bodies": [
+      "Reconstructed"
+    ],
+    "feature": 2,
+    "ms": 14.019066,
+    "name": "Extrude1",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Reconstructed"
+    ],
+    "changed_bodies": [
+      "Reconstructed"
+    ],
+    "created_bodies": [],
+    "feature": 3,
+    "ms": 80.02630099999999,
+    "name": "Fillet1",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "attachment": "fixed",
+    "created": {
+      "constraints": [],
+      "curves": [],
+      "dimensions": [],
+      "points": []
+    },
+    "name": "d1_WallHook__Sharp triangular gusset window",
+    "projected": null,
+    "sketch": 4,
+    "sketching_view": 1
+  },
+  {
+    "constraints": [],
+    "created": {
+      "constraints": [],
+      "curves": [
+        "a",
+        "b",
+        "c"
+      ],
+      "dimensions": [],
+      "points": [
+        "a.start",
+        "a.end",
+        "b.end"
+      ]
+    },
+    "curves": [
+      "a",
+      "b",
+      "c"
+    ],
+    "sketch": {
+      "dof": 6,
+      "solved": true
+    }
+  },
+  {
+    "profiles": 1,
+    "sketch": 4
+  },
+  {
+    "bodies": [
+      "Reconstructed"
+    ],
+    "changed_bodies": [
+      "Reconstructed"
+    ],
+    "created_bodies": [],
+    "feature": 5,
+    "ms": 14.931293,
+    "name": "Extrude2",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Reconstructed"
+    ],
+    "changed_bodies": [
+      "Reconstructed"
+    ],
+    "created_bodies": [],
+    "feature": 6,
+    "ms": 42.465421000000006,
+    "name": "Fillet2",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Reconstructed"
+    ],
+    "changed_bodies": [
+      "Reconstructed"
+    ],
+    "created_bodies": [],
+    "feature": 7,
+    "ms": 51.983202,
+    "name": "Cylinder1",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Reconstructed"
+    ],
+    "changed_bodies": [
+      "Reconstructed"
+    ],
+    "created_bodies": [],
+    "feature": 8,
+    "ms": 3249.547032,
+    "name": "Chamfer1",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Reconstructed"
+    ],
+    "changed_bodies": [
+      "Reconstructed"
+    ],
+    "created_bodies": [],
+    "feature": 9,
+    "ms": 234.966205,
+    "name": "Hole1",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Reconstructed"
+    ],
+    "changed_bodies": [
+      "Reconstructed"
+    ],
+    "created_bodies": [],
+    "feature": 10,
+    "ms": 527.7555619999999,
+    "name": "Hole2",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Reconstructed"
+    ],
+    "changed_bodies": [
+      "Reconstructed"
+    ],
+    "created_bodies": [],
+    "feature": 11,
+    "ms": 267.419184,
+    "name": "Hole3",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Reconstructed"
+    ],
+    "changed_bodies": [
+      "Reconstructed"
+    ],
+    "created_bodies": [],
+    "feature": 12,
+    "ms": 522.292006,
+    "name": "Hole4",
+    "removed_bodies": [],
+    "warning": null
+  }
+]

@@ -1,0 +1,1169 @@
+[
+  {
+    "document_id": "c4750c74db8dfb111714cf80ff788f07-2",
+    "revision": 3954325938395564
+  },
+  {
+    "active_sketch": null,
+    "bodies": [
+      {
+        "area_mm2": 4646.092650563439,
+        "bbox": {
+          "max": [
+            32.00000000000003,
+            7.50000000000001,
+            57.000000000000014
+          ],
+          "min": [
+            -2.873518416676876e-15,
+            -7.5000000000000115,
+            -6.217248937900877e-15
+          ]
+        },
+        "center_of_mass": [
+          11.85660429478154,
+          1.0285782944352041e-16,
+          25.964540672156755
+        ],
+        "closed": true,
+        "edges": 192,
+        "face_types": {
+          "cone": 28,
+          "cylinder": 16,
+          "plane": 38
+        },
+        "faces": 82,
+        "kernel": {
+          "edges": 194,
+          "faces": 82,
+          "shells": 1,
+          "vertices": 114
+        },
+        "measured_by": "smlib",
+        "name": "Reconstructed",
+        "notes": [],
+        "vertices": 112,
+        "visible": true,
+        "volume_mm3": 10142.262488640552
+      }
+    ],
+    "dirty": false,
+    "hidden_origin": [],
+    "marker": 12,
+    "metadata": {},
+    "name": "model",
+    "params": [
+      {
+        "comment": "",
+        "error": null,
+        "expression": "15",
+        "model": false,
+        "name": "f4_distance",
+        "unit": "mm",
+        "value": 15.0
+      },
+      {
+        "comment": "",
+        "error": null,
+        "expression": "2",
+        "model": false,
+        "name": "f5_radius",
+        "unit": "mm",
+        "value": 2.0
+      },
+      {
+        "comment": "",
+        "error": null,
+        "expression": "15",
+        "model": false,
+        "name": "f7_distance",
+        "unit": "mm",
+        "value": 15.0
+      },
+      {
+        "comment": "",
+        "error": null,
+        "expression": "2",
+        "model": false,
+        "name": "f8_radius",
+        "unit": "mm",
+        "value": 2.0
+      },
+      {
+        "comment": "",
+        "error": null,
+        "expression": "26",
+        "model": false,
+        "name": "f9_height",
+        "unit": "mm",
+        "value": 26.0
+      },
+      {
+        "comment": "",
+        "error": null,
+        "expression": "8",
+        "model": false,
+        "name": "f9_radius",
+        "unit": "mm",
+        "value": 8.0
+      },
+      {
+        "comment": "",
+        "error": null,
+        "expression": "1.5",
+        "model": false,
+        "name": "f10_distance",
+        "unit": "mm",
+        "value": 1.5
+      },
+      {
+        "comment": "",
+        "error": null,
+        "expression": "4.2",
+        "model": false,
+        "name": "f11_diameter",
+        "unit": "mm",
+        "value": 4.2
+      },
+      {
+        "comment": "",
+        "error": null,
+        "expression": "6",
+        "model": false,
+        "name": "f11_depth",
+        "unit": "mm",
+        "value": 6.0
+      },
+      {
+        "comment": "",
+        "error": null,
+        "expression": "6.2",
+        "model": false,
+        "name": "f11_countersink_diameter",
+        "unit": "mm",
+        "value": 6.2
+      },
+      {
+        "comment": "",
+        "error": null,
+        "expression": "90",
+        "model": false,
+        "name": "f11_countersink_angle",
+        "unit": "deg",
+        "value": 1.5707963267948966
+      },
+      {
+        "comment": "",
+        "error": null,
+        "expression": "4.2",
+        "model": false,
+        "name": "f12_diameter",
+        "unit": "mm",
+        "value": 4.2
+      },
+      {
+        "comment": "",
+        "error": null,
+        "expression": "6",
+        "model": false,
+        "name": "f12_depth",
+        "unit": "mm",
+        "value": 6.0
+      },
+      {
+        "comment": "",
+        "error": null,
+        "expression": "4.8",
+        "model": false,
+        "name": "f12_countersink_diameter",
+        "unit": "mm",
+        "value": 4.8
+      },
+      {
+        "comment": "",
+        "error": null,
+        "expression": "90",
+        "model": false,
+        "name": "f12_countersink_angle",
+        "unit": "deg",
+        "value": 1.5707963267948966
+      },
+      {
+        "comment": "",
+        "error": null,
+        "expression": "4.2",
+        "model": false,
+        "name": "f13_diameter",
+        "unit": "mm",
+        "value": 4.2
+      },
+      {
+        "comment": "",
+        "error": null,
+        "expression": "6",
+        "model": false,
+        "name": "f13_depth",
+        "unit": "mm",
+        "value": 6.0
+      },
+      {
+        "comment": "",
+        "error": null,
+        "expression": "6.2",
+        "model": false,
+        "name": "f13_countersink_diameter",
+        "unit": "mm",
+        "value": 6.2
+      },
+      {
+        "comment": "",
+        "error": null,
+        "expression": "90",
+        "model": false,
+        "name": "f13_countersink_angle",
+        "unit": "deg",
+        "value": 1.5707963267948966
+      },
+      {
+        "comment": "",
+        "error": null,
+        "expression": "4.2",
+        "model": false,
+        "name": "f14_diameter",
+        "unit": "mm",
+        "value": 4.2
+      },
+      {
+        "comment": "",
+        "error": null,
+        "expression": "6",
+        "model": false,
+        "name": "f14_depth",
+        "unit": "mm",
+        "value": 6.0
+      },
+      {
+        "comment": "",
+        "error": null,
+        "expression": "4.8",
+        "model": false,
+        "name": "f14_countersink_diameter",
+        "unit": "mm",
+        "value": 4.8
+      },
+      {
+        "comment": "",
+        "error": null,
+        "expression": "90",
+        "model": false,
+        "name": "f14_countersink_angle",
+        "unit": "deg",
+        "value": 1.5707963267948966
+      }
+    ],
+    "path": "/output/site-source/static/data/wall-hook/001-baseline/reproduction/model.sc",
+    "redo": 0,
+    "revision": 1,
+    "selection": [],
+    "sketches": [
+      {
+        "constraints": 1,
+        "curves": 9,
+        "dof": 16,
+        "id": 1,
+        "name": "d1_WallHook__Sharp hook side profile",
+        "plane": {
+          "origin": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "x_dir": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "y_dir": [
+            0.0,
+            0.0,
+            -1.0
+          ]
+        },
+        "points": 10,
+        "profiles": 1,
+        "status": "solved",
+        "visible": false,
+        "wires_ok": true
+      },
+      {
+        "constraints": 0,
+        "curves": 3,
+        "dof": 6,
+        "id": 4,
+        "name": "d1_WallHook__Sharp triangular gusset window",
+        "plane": {
+          "origin": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "x_dir": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "y_dir": [
+            0.0,
+            0.0,
+            -1.0
+          ]
+        },
+        "points": 4,
+        "profiles": 1,
+        "status": "solved",
+        "visible": false,
+        "wires_ok": true
+      }
+    ],
+    "timeline": [
+      {
+        "id": 1,
+        "name": "d1_WallHook__Sharp hook side profile",
+        "type": "Sketch"
+      },
+      {
+        "id": 2,
+        "name": "Extrude1",
+        "type": "ExtrudeFeature"
+      },
+      {
+        "id": 3,
+        "name": "Fillet1",
+        "type": "FilletFeature"
+      },
+      {
+        "id": 4,
+        "name": "d1_WallHook__Sharp triangular gusset window",
+        "type": "Sketch"
+      },
+      {
+        "id": 5,
+        "name": "Extrude2",
+        "type": "ExtrudeFeature"
+      },
+      {
+        "id": 6,
+        "name": "Fillet2",
+        "type": "FilletFeature"
+      },
+      {
+        "id": 7,
+        "name": "Cylinder1",
+        "type": "CylinderFeature"
+      },
+      {
+        "id": 8,
+        "name": "Chamfer1",
+        "type": "ChamferFeature"
+      },
+      {
+        "id": 9,
+        "name": "Hole1",
+        "type": "HoleFeature"
+      },
+      {
+        "id": 10,
+        "name": "Hole2",
+        "type": "HoleFeature"
+      },
+      {
+        "id": 11,
+        "name": "Hole3",
+        "type": "HoleFeature"
+      },
+      {
+        "id": 12,
+        "name": "Hole4",
+        "type": "HoleFeature"
+      }
+    ],
+    "undo": 0,
+    "units": "mm"
+  },
+  {
+    "count": 46,
+    "cycles": [],
+    "parameters": [
+      {
+        "comment": "",
+        "display_value": 15.0,
+        "error": null,
+        "expression": "15",
+        "favorite": false,
+        "name": "f4_distance",
+        "source": "user",
+        "unit": "mm",
+        "used_by": [
+          "d1"
+        ],
+        "uses": [],
+        "value": 15.0
+      },
+      {
+        "comment": "",
+        "display_value": 2.0,
+        "error": null,
+        "expression": "2",
+        "favorite": false,
+        "name": "f5_radius",
+        "source": "user",
+        "unit": "mm",
+        "used_by": [
+          "d2"
+        ],
+        "uses": [],
+        "value": 2.0
+      },
+      {
+        "comment": "",
+        "display_value": 15.0,
+        "error": null,
+        "expression": "15",
+        "favorite": false,
+        "name": "f7_distance",
+        "source": "user",
+        "unit": "mm",
+        "used_by": [
+          "d3"
+        ],
+        "uses": [],
+        "value": 15.0
+      },
+      {
+        "comment": "",
+        "display_value": 2.0,
+        "error": null,
+        "expression": "2",
+        "favorite": false,
+        "name": "f8_radius",
+        "source": "user",
+        "unit": "mm",
+        "used_by": [
+          "d4"
+        ],
+        "uses": [],
+        "value": 2.0
+      },
+      {
+        "comment": "",
+        "display_value": 26.0,
+        "error": null,
+        "expression": "26",
+        "favorite": false,
+        "name": "f9_height",
+        "source": "user",
+        "unit": "mm",
+        "used_by": [
+          "d6"
+        ],
+        "uses": [],
+        "value": 26.0
+      },
+      {
+        "comment": "",
+        "display_value": 8.0,
+        "error": null,
+        "expression": "8",
+        "favorite": false,
+        "name": "f9_radius",
+        "source": "user",
+        "unit": "mm",
+        "used_by": [
+          "d5"
+        ],
+        "uses": [],
+        "value": 8.0
+      },
+      {
+        "comment": "",
+        "display_value": 1.5,
+        "error": null,
+        "expression": "1.5",
+        "favorite": false,
+        "name": "f10_distance",
+        "source": "user",
+        "unit": "mm",
+        "used_by": [
+          "d7"
+        ],
+        "uses": [],
+        "value": 1.5
+      },
+      {
+        "comment": "",
+        "display_value": 4.2,
+        "error": null,
+        "expression": "4.2",
+        "favorite": false,
+        "name": "f11_diameter",
+        "source": "user",
+        "unit": "mm",
+        "used_by": [
+          "d8"
+        ],
+        "uses": [],
+        "value": 4.2
+      },
+      {
+        "comment": "",
+        "display_value": 6.0,
+        "error": null,
+        "expression": "6",
+        "favorite": false,
+        "name": "f11_depth",
+        "source": "user",
+        "unit": "mm",
+        "used_by": [
+          "d9"
+        ],
+        "uses": [],
+        "value": 6.0
+      },
+      {
+        "comment": "",
+        "display_value": 6.2,
+        "error": null,
+        "expression": "6.2",
+        "favorite": false,
+        "name": "f11_countersink_diameter",
+        "source": "user",
+        "unit": "mm",
+        "used_by": [
+          "d10"
+        ],
+        "uses": [],
+        "value": 6.2
+      },
+      {
+        "comment": "",
+        "display_value": 90.0,
+        "error": null,
+        "expression": "90",
+        "favorite": false,
+        "name": "f11_countersink_angle",
+        "source": "user",
+        "unit": "deg",
+        "used_by": [
+          "d11"
+        ],
+        "uses": [],
+        "value": 90.0
+      },
+      {
+        "comment": "",
+        "display_value": 4.2,
+        "error": null,
+        "expression": "4.2",
+        "favorite": false,
+        "name": "f12_diameter",
+        "source": "user",
+        "unit": "mm",
+        "used_by": [
+          "d12"
+        ],
+        "uses": [],
+        "value": 4.2
+      },
+      {
+        "comment": "",
+        "display_value": 6.0,
+        "error": null,
+        "expression": "6",
+        "favorite": false,
+        "name": "f12_depth",
+        "source": "user",
+        "unit": "mm",
+        "used_by": [
+          "d13"
+        ],
+        "uses": [],
+        "value": 6.0
+      },
+      {
+        "comment": "",
+        "display_value": 4.8,
+        "error": null,
+        "expression": "4.8",
+        "favorite": false,
+        "name": "f12_countersink_diameter",
+        "source": "user",
+        "unit": "mm",
+        "used_by": [
+          "d14"
+        ],
+        "uses": [],
+        "value": 4.8
+      },
+      {
+        "comment": "",
+        "display_value": 90.0,
+        "error": null,
+        "expression": "90",
+        "favorite": false,
+        "name": "f12_countersink_angle",
+        "source": "user",
+        "unit": "deg",
+        "used_by": [
+          "d15"
+        ],
+        "uses": [],
+        "value": 90.0
+      },
+      {
+        "comment": "",
+        "display_value": 4.2,
+        "error": null,
+        "expression": "4.2",
+        "favorite": false,
+        "name": "f13_diameter",
+        "source": "user",
+        "unit": "mm",
+        "used_by": [
+          "d16"
+        ],
+        "uses": [],
+        "value": 4.2
+      },
+      {
+        "comment": "",
+        "display_value": 6.0,
+        "error": null,
+        "expression": "6",
+        "favorite": false,
+        "name": "f13_depth",
+        "source": "user",
+        "unit": "mm",
+        "used_by": [
+          "d17"
+        ],
+        "uses": [],
+        "value": 6.0
+      },
+      {
+        "comment": "",
+        "display_value": 6.2,
+        "error": null,
+        "expression": "6.2",
+        "favorite": false,
+        "name": "f13_countersink_diameter",
+        "source": "user",
+        "unit": "mm",
+        "used_by": [
+          "d18"
+        ],
+        "uses": [],
+        "value": 6.2
+      },
+      {
+        "comment": "",
+        "display_value": 90.0,
+        "error": null,
+        "expression": "90",
+        "favorite": false,
+        "name": "f13_countersink_angle",
+        "source": "user",
+        "unit": "deg",
+        "used_by": [
+          "d19"
+        ],
+        "uses": [],
+        "value": 90.0
+      },
+      {
+        "comment": "",
+        "display_value": 4.2,
+        "error": null,
+        "expression": "4.2",
+        "favorite": false,
+        "name": "f14_diameter",
+        "source": "user",
+        "unit": "mm",
+        "used_by": [
+          "d20"
+        ],
+        "uses": [],
+        "value": 4.2
+      },
+      {
+        "comment": "",
+        "display_value": 6.0,
+        "error": null,
+        "expression": "6",
+        "favorite": false,
+        "name": "f14_depth",
+        "source": "user",
+        "unit": "mm",
+        "used_by": [
+          "d21"
+        ],
+        "uses": [],
+        "value": 6.0
+      },
+      {
+        "comment": "",
+        "display_value": 4.8,
+        "error": null,
+        "expression": "4.8",
+        "favorite": false,
+        "name": "f14_countersink_diameter",
+        "source": "user",
+        "unit": "mm",
+        "used_by": [
+          "d22"
+        ],
+        "uses": [],
+        "value": 4.8
+      },
+      {
+        "comment": "",
+        "display_value": 90.0,
+        "error": null,
+        "expression": "90",
+        "favorite": false,
+        "name": "f14_countersink_angle",
+        "source": "user",
+        "unit": "deg",
+        "used_by": [
+          "d23"
+        ],
+        "uses": [],
+        "value": 90.0
+      },
+      {
+        "comment": "",
+        "display_value": 15.0,
+        "error": null,
+        "expression": "f4_distance",
+        "favorite": false,
+        "feature": "Extrude1",
+        "input": "Distance",
+        "name": "d1",
+        "source": "feature",
+        "unit": "mm",
+        "used_by": [],
+        "uses": [
+          "f4_distance"
+        ],
+        "value": 15.0
+      },
+      {
+        "comment": "",
+        "display_value": 2.0,
+        "error": null,
+        "expression": "f5_radius",
+        "favorite": false,
+        "feature": "Fillet1",
+        "input": "Radius",
+        "name": "d2",
+        "source": "feature",
+        "unit": "mm",
+        "used_by": [],
+        "uses": [
+          "f5_radius"
+        ],
+        "value": 2.0
+      },
+      {
+        "comment": "",
+        "display_value": 15.0,
+        "error": null,
+        "expression": "f7_distance",
+        "favorite": false,
+        "feature": "Extrude2",
+        "input": "Distance",
+        "name": "d3",
+        "source": "feature",
+        "unit": "mm",
+        "used_by": [],
+        "uses": [
+          "f7_distance"
+        ],
+        "value": 15.0
+      },
+      {
+        "comment": "",
+        "display_value": 2.0,
+        "error": null,
+        "expression": "f8_radius",
+        "favorite": false,
+        "feature": "Fillet2",
+        "input": "Radius",
+        "name": "d4",
+        "source": "feature",
+        "unit": "mm",
+        "used_by": [],
+        "uses": [
+          "f8_radius"
+        ],
+        "value": 2.0
+      },
+      {
+        "comment": "",
+        "display_value": 4.0,
+        "error": null,
+        "expression": "(f9_radius) / 2",
+        "favorite": false,
+        "feature": "Cylinder1",
+        "input": "Radius",
+        "name": "d5",
+        "source": "feature",
+        "unit": "mm",
+        "used_by": [],
+        "uses": [
+          "f9_radius"
+        ],
+        "value": 4.0
+      },
+      {
+        "comment": "",
+        "display_value": 26.0,
+        "error": null,
+        "expression": "f9_height",
+        "favorite": false,
+        "feature": "Cylinder1",
+        "input": "Height",
+        "name": "d6",
+        "source": "feature",
+        "unit": "mm",
+        "used_by": [],
+        "uses": [
+          "f9_height"
+        ],
+        "value": 26.0
+      },
+      {
+        "comment": "",
+        "display_value": 1.5,
+        "error": null,
+        "expression": "f10_distance",
+        "favorite": false,
+        "feature": "Chamfer1",
+        "input": "Distance",
+        "name": "d7",
+        "source": "feature",
+        "unit": "mm",
+        "used_by": [],
+        "uses": [
+          "f10_distance"
+        ],
+        "value": 1.5
+      },
+      {
+        "comment": "",
+        "display_value": 4.2,
+        "error": null,
+        "expression": "f11_diameter",
+        "favorite": false,
+        "feature": "Hole1",
+        "input": "Diameter",
+        "name": "d8",
+        "source": "feature",
+        "unit": "mm",
+        "used_by": [],
+        "uses": [
+          "f11_diameter"
+        ],
+        "value": 4.2
+      },
+      {
+        "comment": "",
+        "display_value": 6.0,
+        "error": null,
+        "expression": "f11_depth",
+        "favorite": false,
+        "feature": "Hole1",
+        "input": "Depth",
+        "name": "d9",
+        "source": "feature",
+        "unit": "mm",
+        "used_by": [],
+        "uses": [
+          "f11_depth"
+        ],
+        "value": 6.0
+      },
+      {
+        "comment": "",
+        "display_value": 6.2,
+        "error": null,
+        "expression": "f11_countersink_diameter",
+        "favorite": false,
+        "feature": "Hole1",
+        "input": "Countersink diameter",
+        "name": "d10",
+        "source": "feature",
+        "unit": "mm",
+        "used_by": [],
+        "uses": [
+          "f11_countersink_diameter"
+        ],
+        "value": 6.2
+      },
+      {
+        "comment": "",
+        "display_value": 90.0,
+        "error": null,
+        "expression": "f11_countersink_angle",
+        "favorite": false,
+        "feature": "Hole1",
+        "input": "Countersink angle",
+        "name": "d11",
+        "source": "feature",
+        "unit": "deg",
+        "used_by": [],
+        "uses": [
+          "f11_countersink_angle"
+        ],
+        "value": 90.0
+      },
+      {
+        "comment": "",
+        "display_value": 4.2,
+        "error": null,
+        "expression": "f12_diameter",
+        "favorite": false,
+        "feature": "Hole2",
+        "input": "Diameter",
+        "name": "d12",
+        "source": "feature",
+        "unit": "mm",
+        "used_by": [],
+        "uses": [
+          "f12_diameter"
+        ],
+        "value": 4.2
+      },
+      {
+        "comment": "",
+        "display_value": 6.0,
+        "error": null,
+        "expression": "f12_depth",
+        "favorite": false,
+        "feature": "Hole2",
+        "input": "Depth",
+        "name": "d13",
+        "source": "feature",
+        "unit": "mm",
+        "used_by": [],
+        "uses": [
+          "f12_depth"
+        ],
+        "value": 6.0
+      },
+      {
+        "comment": "",
+        "display_value": 4.8,
+        "error": null,
+        "expression": "f12_countersink_diameter",
+        "favorite": false,
+        "feature": "Hole2",
+        "input": "Countersink diameter",
+        "name": "d14",
+        "source": "feature",
+        "unit": "mm",
+        "used_by": [],
+        "uses": [
+          "f12_countersink_diameter"
+        ],
+        "value": 4.8
+      },
+      {
+        "comment": "",
+        "display_value": 90.0,
+        "error": null,
+        "expression": "f12_countersink_angle",
+        "favorite": false,
+        "feature": "Hole2",
+        "input": "Countersink angle",
+        "name": "d15",
+        "source": "feature",
+        "unit": "deg",
+        "used_by": [],
+        "uses": [
+          "f12_countersink_angle"
+        ],
+        "value": 90.0
+      },
+      {
+        "comment": "",
+        "display_value": 4.2,
+        "error": null,
+        "expression": "f13_diameter",
+        "favorite": false,
+        "feature": "Hole3",
+        "input": "Diameter",
+        "name": "d16",
+        "source": "feature",
+        "unit": "mm",
+        "used_by": [],
+        "uses": [
+          "f13_diameter"
+        ],
+        "value": 4.2
+      },
+      {
+        "comment": "",
+        "display_value": 6.0,
+        "error": null,
+        "expression": "f13_depth",
+        "favorite": false,
+        "feature": "Hole3",
+        "input": "Depth",
+        "name": "d17",
+        "source": "feature",
+        "unit": "mm",
+        "used_by": [],
+        "uses": [
+          "f13_depth"
+        ],
+        "value": 6.0
+      },
+      {
+        "comment": "",
+        "display_value": 6.2,
+        "error": null,
+        "expression": "f13_countersink_diameter",
+        "favorite": false,
+        "feature": "Hole3",
+        "input": "Countersink diameter",
+        "name": "d18",
+        "source": "feature",
+        "unit": "mm",
+        "used_by": [],
+        "uses": [
+          "f13_countersink_diameter"
+        ],
+        "value": 6.2
+      },
+      {
+        "comment": "",
+        "display_value": 90.0,
+        "error": null,
+        "expression": "f13_countersink_angle",
+        "favorite": false,
+        "feature": "Hole3",
+        "input": "Countersink angle",
+        "name": "d19",
+        "source": "feature",
+        "unit": "deg",
+        "used_by": [],
+        "uses": [
+          "f13_countersink_angle"
+        ],
+        "value": 90.0
+      },
+      {
+        "comment": "",
+        "display_value": 4.2,
+        "error": null,
+        "expression": "f14_diameter",
+        "favorite": false,
+        "feature": "Hole4",
+        "input": "Diameter",
+        "name": "d20",
+        "source": "feature",
+        "unit": "mm",
+        "used_by": [],
+        "uses": [
+          "f14_diameter"
+        ],
+        "value": 4.2
+      },
+      {
+        "comment": "",
+        "display_value": 6.0,
+        "error": null,
+        "expression": "f14_depth",
+        "favorite": false,
+        "feature": "Hole4",
+        "input": "Depth",
+        "name": "d21",
+        "source": "feature",
+        "unit": "mm",
+        "used_by": [],
+        "uses": [
+          "f14_depth"
+        ],
+        "value": 6.0
+      },
+      {
+        "comment": "",
+        "display_value": 4.8,
+        "error": null,
+        "expression": "f14_countersink_diameter",
+        "favorite": false,
+        "feature": "Hole4",
+        "input": "Countersink diameter",
+        "name": "d22",
+        "source": "feature",
+        "unit": "mm",
+        "used_by": [],
+        "uses": [
+          "f14_countersink_diameter"
+        ],
+        "value": 4.8
+      },
+      {
+        "comment": "",
+        "display_value": 90.0,
+        "error": null,
+        "expression": "f14_countersink_angle",
+        "favorite": false,
+        "feature": "Hole4",
+        "input": "Countersink angle",
+        "name": "d23",
+        "source": "feature",
+        "unit": "deg",
+        "used_by": [],
+        "uses": [
+          "f14_countersink_angle"
+        ],
+        "value": 90.0
+      }
+    ]
+  },
+  {
+    "active": 0,
+    "active_path": [],
+    "components": [
+      {
+        "bodies": [
+          "Reconstructed"
+        ],
+        "children": [],
+        "construction": [],
+        "features": [
+          "Extrude1",
+          "Fillet1",
+          "Extrude2",
+          "Fillet2",
+          "Cylinder1",
+          "Chamfer1",
+          "Hole1",
+          "Hole2",
+          "Hole3",
+          "Hole4"
+        ],
+        "id": 0,
+        "name": "model",
+        "occurrences": [],
+        "parent": null,
+        "sketches": [
+          "d1_WallHook__Sharp hook side profile",
+          "d1_WallHook__Sharp triangular gusset window"
+        ]
+      }
+    ],
+    "pending_moves": []
+  }
+]

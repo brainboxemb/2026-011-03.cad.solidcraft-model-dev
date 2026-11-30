@@ -1,0 +1,2471 @@
+{
+  "schema": "snapshot/0.1",
+  "source": {
+    "engine": "solidcraft",
+    "version": "solidcraft-cli 0.50.0",
+    "sha256": "8e193993e7b6fa987913b5a59e0527144b9eaef506e77d82f10bbcf3651bb953",
+    "name": "model.sc"
+  },
+  "document": {
+    "identity": "c4750c74db8dfb111714cf80ff788f07-2",
+    "session_revision": 3954325938395564,
+    "units": "mm",
+    "marker": 12,
+    "evidence": [
+      0,
+      1
+    ]
+  },
+  "features": [
+    {
+      "summary": {
+        "id": 1,
+        "name": "d1_WallHook__Sharp hook side profile",
+        "type": "Sketch"
+      },
+      "evidence": [
+        1,
+        4
+      ],
+      "detail": {
+        "definition": {
+          "plane": {
+            "name": "XZ",
+            "type": "origin"
+          }
+        },
+        "error": null,
+        "id": 1,
+        "inputs": [],
+        "name": "d1_WallHook__Sharp hook side profile",
+        "omitted": [
+          {
+            "field": "sketch",
+            "what": "the sketch geometry (sketch.inspect; edit it with the sketch commands)"
+          }
+        ],
+        "rolled_back": false,
+        "suppressed": false,
+        "type": "sketch",
+        "type_name": "Sketch",
+        "warning": null
+      }
+    },
+    {
+      "summary": {
+        "id": 2,
+        "name": "Extrude1",
+        "type": "ExtrudeFeature"
+      },
+      "evidence": [
+        1,
+        5
+      ],
+      "detail": {
+        "definition": {
+          "body_names": [
+            "Reconstructed"
+          ],
+          "extent": {
+            "convention": "total_distance",
+            "direction": "symmetric",
+            "distance": "f4_distance"
+          },
+          "operation": "new_body",
+          "profiles": {
+            "type": "all"
+          },
+          "sketch": 1
+        },
+        "error": null,
+        "id": 2,
+        "inputs": [
+          {
+            "expression": "f4_distance",
+            "label": "Distance",
+            "param": "d1",
+            "unit": "mm"
+          }
+        ],
+        "name": "Extrude1",
+        "omitted": [],
+        "rolled_back": false,
+        "suppressed": false,
+        "type": "extrude",
+        "type_name": "ExtrudeFeature",
+        "warning": null
+      }
+    },
+    {
+      "summary": {
+        "id": 3,
+        "name": "Fillet1",
+        "type": "FilletFeature"
+      },
+      "evidence": [
+        1,
+        6
+      ],
+      "detail": {
+        "definition": {
+          "body": "Reconstructed",
+          "edges": [
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              6.0,
+              0.0,
+              0.0
+            ],
+            [
+              32.0,
+              0.0,
+              26.0
+            ],
+            [
+              32.0,
+              0.0,
+              42.0
+            ],
+            [
+              26.0,
+              0.0,
+              42.0
+            ],
+            [
+              26.0,
+              0.0,
+              32.0
+            ],
+            [
+              6.0,
+              0.0,
+              32.0
+            ],
+            [
+              6.0,
+              0.0,
+              57.0
+            ],
+            [
+              0.0,
+              0.0,
+              57.0
+            ]
+          ],
+          "radius": "f5_radius",
+          "turn": "auto"
+        },
+        "error": null,
+        "id": 3,
+        "inputs": [
+          {
+            "expression": "f5_radius",
+            "label": "Radius",
+            "param": "d2",
+            "unit": "mm"
+          }
+        ],
+        "name": "Fillet1",
+        "omitted": [],
+        "rolled_back": false,
+        "suppressed": false,
+        "type": "fillet",
+        "type_name": "FilletFeature",
+        "warning": null
+      }
+    },
+    {
+      "summary": {
+        "id": 4,
+        "name": "d1_WallHook__Sharp triangular gusset window",
+        "type": "Sketch"
+      },
+      "evidence": [
+        1,
+        7
+      ],
+      "detail": {
+        "definition": {
+          "plane": {
+            "name": "XZ",
+            "type": "origin"
+          }
+        },
+        "error": null,
+        "id": 4,
+        "inputs": [],
+        "name": "d1_WallHook__Sharp triangular gusset window",
+        "omitted": [
+          {
+            "field": "sketch",
+            "what": "the sketch geometry (sketch.inspect; edit it with the sketch commands)"
+          }
+        ],
+        "rolled_back": false,
+        "suppressed": false,
+        "type": "sketch",
+        "type_name": "Sketch",
+        "warning": null
+      }
+    },
+    {
+      "summary": {
+        "id": 5,
+        "name": "Extrude2",
+        "type": "ExtrudeFeature"
+      },
+      "evidence": [
+        1,
+        8
+      ],
+      "detail": {
+        "definition": {
+          "extent": {
+            "convention": "total_distance",
+            "direction": "symmetric",
+            "distance": "f7_distance"
+          },
+          "operation": "cut",
+          "profiles": {
+            "type": "all"
+          },
+          "sketch": 4,
+          "targets": [
+            "Reconstructed"
+          ]
+        },
+        "error": null,
+        "id": 5,
+        "inputs": [
+          {
+            "expression": "f7_distance",
+            "label": "Distance",
+            "param": "d3",
+            "unit": "mm"
+          }
+        ],
+        "name": "Extrude2",
+        "omitted": [],
+        "rolled_back": false,
+        "suppressed": false,
+        "type": "extrude",
+        "type_name": "ExtrudeFeature",
+        "warning": null
+      }
+    },
+    {
+      "summary": {
+        "id": 6,
+        "name": "Fillet2",
+        "type": "FilletFeature"
+      },
+      "evidence": [
+        1,
+        9
+      ],
+      "detail": {
+        "definition": {
+          "body": "Reconstructed",
+          "edges": [
+            [
+              6.0,
+              0.0,
+              8.485281374238571
+            ],
+            [
+              23.51471862576143,
+              0.0,
+              26.0
+            ],
+            [
+              6.0,
+              0.0,
+              26.0
+            ]
+          ],
+          "radius": "f8_radius",
+          "turn": "auto"
+        },
+        "error": null,
+        "id": 6,
+        "inputs": [
+          {
+            "expression": "f8_radius",
+            "label": "Radius",
+            "param": "d4",
+            "unit": "mm"
+          }
+        ],
+        "name": "Fillet2",
+        "omitted": [],
+        "rolled_back": false,
+        "suppressed": false,
+        "type": "fillet",
+        "type_name": "FilletFeature",
+        "warning": null
+      }
+    },
+    {
+      "summary": {
+        "id": 7,
+        "name": "Cylinder1",
+        "type": "CylinderFeature"
+      },
+      "evidence": [
+        1,
+        10
+      ],
+      "detail": {
+        "definition": {
+          "axis": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "base": [
+            6.0,
+            0.0,
+            17.0
+          ],
+          "height": "f9_height",
+          "operation": "cut",
+          "participants": [
+            "Reconstructed"
+          ],
+          "radius": "(f9_radius) / 2"
+        },
+        "error": null,
+        "id": 7,
+        "inputs": [
+          {
+            "expression": "(f9_radius) / 2",
+            "label": "Radius",
+            "param": "d5",
+            "unit": "mm"
+          },
+          {
+            "expression": "f9_height",
+            "label": "Height",
+            "param": "d6",
+            "unit": "mm"
+          }
+        ],
+        "name": "Cylinder1",
+        "omitted": [],
+        "rolled_back": false,
+        "suppressed": false,
+        "type": "cylinder",
+        "type_name": "CylinderFeature",
+        "warning": null
+      }
+    },
+    {
+      "summary": {
+        "id": 8,
+        "name": "Chamfer1",
+        "type": "ChamferFeature"
+      },
+      "evidence": [
+        1,
+        11
+      ],
+      "detail": {
+        "definition": {
+          "body": "Reconstructed",
+          "distance": "f10_distance",
+          "edges": [
+            [
+              20.53405056603781,
+              -7.5,
+              24.76536686473018
+            ],
+            [
+              6.585786437626903,
+              -7.5,
+              25.414213562373096
+            ],
+            [
+              7.23463313526982,
+              -7.5,
+              11.465949433962187
+            ],
+            [
+              25.414213562373096,
+              -7.5,
+              32.58578643762691
+            ],
+            [
+              6.585786437626907,
+              -7.5,
+              32.58578643762691
+            ],
+            [
+              6.0,
+              -7.5,
+              44.5
+            ],
+            [
+              5.4142135623731,
+              -7.5,
+              56.4142135623731
+            ],
+            [
+              3.0,
+              -7.5,
+              57.0
+            ],
+            [
+              0.5857864376269004,
+              -7.5,
+              56.4142135623731
+            ],
+            [
+              0.0,
+              -7.5,
+              28.5
+            ],
+            [
+              0.585786437626905,
+              -7.5,
+              0.5857864376269051
+            ],
+            [
+              3.585786437626905,
+              -7.5,
+              0.0
+            ],
+            [
+              5.936939739983989,
+              -7.500000000000001,
+              0.15224093497742663
+            ],
+            [
+              19.0,
+              -7.5,
+              13.0
+            ],
+            [
+              31.847759065022572,
+              -7.500000000000001,
+              26.063060260016012
+            ],
+            [
+              32.0,
+              -7.5,
+              33.41421356237309
+            ],
+            [
+              31.414213562373092,
+              -7.5,
+              41.41421356237309
+            ],
+            [
+              29.0,
+              -7.5,
+              42.0
+            ],
+            [
+              26.58578643762691,
+              -7.5,
+              41.41421356237309
+            ],
+            [
+              26.0,
+              -7.5,
+              37.0
+            ],
+            [
+              16.0,
+              -7.5,
+              32.0
+            ],
+            [
+              13.343145750507619,
+              -7.5,
+              26.0
+            ],
+            [
+              14.757359312880716,
+              -7.5,
+              17.242640687119287
+            ],
+            [
+              6.0,
+              -7.5,
+              18.656854249492383
+            ],
+            [
+              20.53405056603781,
+              7.5,
+              24.76536686473018
+            ],
+            [
+              6.585786437626903,
+              7.5,
+              25.414213562373096
+            ],
+            [
+              7.23463313526982,
+              7.499999999999998,
+              11.465949433962187
+            ],
+            [
+              25.414213562373096,
+              7.5,
+              32.58578643762691
+            ],
+            [
+              6.585786437626907,
+              7.5,
+              32.58578643762691
+            ],
+            [
+              16.0,
+              7.5,
+              32.0
+            ],
+            [
+              26.0,
+              7.5,
+              37.0
+            ],
+            [
+              26.58578643762691,
+              7.5,
+              41.41421356237309
+            ],
+            [
+              29.0,
+              7.5,
+              42.0
+            ],
+            [
+              31.414213562373092,
+              7.5,
+              41.41421356237309
+            ],
+            [
+              32.0,
+              7.5,
+              33.41421356237309
+            ],
+            [
+              31.847759065022572,
+              7.499999999999999,
+              26.063060260016012
+            ],
+            [
+              19.0,
+              7.5,
+              13.0
+            ],
+            [
+              5.936939739983989,
+              7.500000000000001,
+              0.15224093497742708
+            ],
+            [
+              3.585786437626905,
+              7.5,
+              0.0
+            ],
+            [
+              0.585786437626905,
+              7.5,
+              0.585786437626905
+            ],
+            [
+              0.0,
+              7.5,
+              28.5
+            ],
+            [
+              0.5857864376269004,
+              7.5,
+              56.4142135623731
+            ],
+            [
+              3.0,
+              7.5,
+              57.0
+            ],
+            [
+              5.4142135623731,
+              7.5,
+              56.4142135623731
+            ],
+            [
+              6.0,
+              7.5,
+              44.5
+            ],
+            [
+              6.0,
+              7.5,
+              18.656854249492383
+            ],
+            [
+              14.757359312880716,
+              7.5,
+              17.242640687119287
+            ],
+            [
+              13.343145750507619,
+              7.5,
+              26.0
+            ]
+          ]
+        },
+        "error": null,
+        "id": 8,
+        "inputs": [
+          {
+            "expression": "f10_distance",
+            "label": "Distance",
+            "param": "d7",
+            "unit": "mm"
+          }
+        ],
+        "name": "Chamfer1",
+        "omitted": [],
+        "rolled_back": false,
+        "suppressed": false,
+        "type": "chamfer",
+        "type_name": "ChamferFeature",
+        "warning": null
+      }
+    },
+    {
+      "summary": {
+        "id": 9,
+        "name": "Hole1",
+        "type": "HoleFeature"
+      },
+      "evidence": [
+        1,
+        12
+      ],
+      "detail": {
+        "definition": {
+          "depth": "f11_depth",
+          "diameter": "f11_diameter",
+          "direction": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "hole": {
+            "cs_angle": "f11_countersink_angle",
+            "cs_diameter": "f11_countersink_diameter",
+            "type": "countersink"
+          },
+          "participants": [
+            "Reconstructed"
+          ],
+          "position": [
+            6.0,
+            0.0,
+            47.0
+          ]
+        },
+        "error": null,
+        "id": 9,
+        "inputs": [
+          {
+            "expression": "f11_diameter",
+            "label": "Diameter",
+            "param": "d8",
+            "unit": "mm"
+          },
+          {
+            "expression": "f11_depth",
+            "label": "Depth",
+            "param": "d9",
+            "unit": "mm"
+          },
+          {
+            "expression": "f11_countersink_diameter",
+            "label": "Countersink diameter",
+            "param": "d10",
+            "unit": "mm"
+          },
+          {
+            "expression": "f11_countersink_angle",
+            "label": "Countersink angle",
+            "param": "d11",
+            "unit": "deg"
+          }
+        ],
+        "name": "Hole1",
+        "omitted": [],
+        "rolled_back": false,
+        "suppressed": false,
+        "type": "hole",
+        "type_name": "HoleFeature",
+        "warning": null
+      }
+    },
+    {
+      "summary": {
+        "id": 10,
+        "name": "Hole2",
+        "type": "HoleFeature"
+      },
+      "evidence": [
+        1,
+        13
+      ],
+      "detail": {
+        "definition": {
+          "depth": "f12_depth",
+          "diameter": "f12_diameter",
+          "direction": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "hole": {
+            "cs_angle": "f12_countersink_angle",
+            "cs_diameter": "f12_countersink_diameter",
+            "type": "countersink"
+          },
+          "participants": [
+            "Reconstructed"
+          ],
+          "position": [
+            0.0,
+            0.0,
+            47.0
+          ]
+        },
+        "error": null,
+        "id": 10,
+        "inputs": [
+          {
+            "expression": "f12_diameter",
+            "label": "Diameter",
+            "param": "d12",
+            "unit": "mm"
+          },
+          {
+            "expression": "f12_depth",
+            "label": "Depth",
+            "param": "d13",
+            "unit": "mm"
+          },
+          {
+            "expression": "f12_countersink_diameter",
+            "label": "Countersink diameter",
+            "param": "d14",
+            "unit": "mm"
+          },
+          {
+            "expression": "f12_countersink_angle",
+            "label": "Countersink angle",
+            "param": "d15",
+            "unit": "deg"
+          }
+        ],
+        "name": "Hole2",
+        "omitted": [],
+        "rolled_back": false,
+        "suppressed": false,
+        "type": "hole",
+        "type_name": "HoleFeature",
+        "warning": null
+      }
+    },
+    {
+      "summary": {
+        "id": 11,
+        "name": "Hole3",
+        "type": "HoleFeature"
+      },
+      "evidence": [
+        1,
+        14
+      ],
+      "detail": {
+        "definition": {
+          "depth": "f13_depth",
+          "diameter": "f13_diameter",
+          "direction": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "hole": {
+            "cs_angle": "f13_countersink_angle",
+            "cs_diameter": "f13_countersink_diameter",
+            "type": "countersink"
+          },
+          "participants": [
+            "Reconstructed"
+          ],
+          "position": [
+            6.0,
+            0.0,
+            17.0
+          ]
+        },
+        "error": null,
+        "id": 11,
+        "inputs": [
+          {
+            "expression": "f13_diameter",
+            "label": "Diameter",
+            "param": "d16",
+            "unit": "mm"
+          },
+          {
+            "expression": "f13_depth",
+            "label": "Depth",
+            "param": "d17",
+            "unit": "mm"
+          },
+          {
+            "expression": "f13_countersink_diameter",
+            "label": "Countersink diameter",
+            "param": "d18",
+            "unit": "mm"
+          },
+          {
+            "expression": "f13_countersink_angle",
+            "label": "Countersink angle",
+            "param": "d19",
+            "unit": "deg"
+          }
+        ],
+        "name": "Hole3",
+        "omitted": [],
+        "rolled_back": false,
+        "suppressed": false,
+        "type": "hole",
+        "type_name": "HoleFeature",
+        "warning": null
+      }
+    },
+    {
+      "summary": {
+        "id": 12,
+        "name": "Hole4",
+        "type": "HoleFeature"
+      },
+      "evidence": [
+        1,
+        15
+      ],
+      "detail": {
+        "definition": {
+          "depth": "f14_depth",
+          "diameter": "f14_diameter",
+          "direction": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "hole": {
+            "cs_angle": "f14_countersink_angle",
+            "cs_diameter": "f14_countersink_diameter",
+            "type": "countersink"
+          },
+          "participants": [
+            "Reconstructed"
+          ],
+          "position": [
+            0.0,
+            0.0,
+            17.0
+          ]
+        },
+        "error": null,
+        "id": 12,
+        "inputs": [
+          {
+            "expression": "f14_diameter",
+            "label": "Diameter",
+            "param": "d20",
+            "unit": "mm"
+          },
+          {
+            "expression": "f14_depth",
+            "label": "Depth",
+            "param": "d21",
+            "unit": "mm"
+          },
+          {
+            "expression": "f14_countersink_diameter",
+            "label": "Countersink diameter",
+            "param": "d22",
+            "unit": "mm"
+          },
+          {
+            "expression": "f14_countersink_angle",
+            "label": "Countersink angle",
+            "param": "d23",
+            "unit": "deg"
+          }
+        ],
+        "name": "Hole4",
+        "omitted": [],
+        "rolled_back": false,
+        "suppressed": false,
+        "type": "hole",
+        "type_name": "HoleFeature",
+        "warning": null
+      }
+    }
+  ],
+  "sketches": [
+    {
+      "summary": {
+        "constraints": 1,
+        "curves": 9,
+        "dof": 16,
+        "id": 1,
+        "name": "d1_WallHook__Sharp hook side profile",
+        "plane": {
+          "origin": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "x_dir": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "y_dir": [
+            0.0,
+            0.0,
+            -1.0
+          ]
+        },
+        "points": 10,
+        "profiles": 1,
+        "status": "solved",
+        "visible": false,
+        "wires_ok": true
+      },
+      "evidence": [
+        1,
+        16
+      ],
+      "detail": {
+        "constraints": [
+          {
+            "id": "k1",
+            "name": "Coincident",
+            "p": 0,
+            "q": 1,
+            "type": "coincident"
+          }
+        ],
+        "curves": [
+          {
+            "construction": false,
+            "end": "a.end",
+            "end_at": [
+              6.0,
+              0.0
+            ],
+            "fixed": false,
+            "fully_constrained": false,
+            "id": "a",
+            "start": "a.start",
+            "start_at": [
+              0.0,
+              0.0
+            ],
+            "type": "line"
+          },
+          {
+            "construction": false,
+            "end": "b.end",
+            "end_at": [
+              32.0,
+              -26.0
+            ],
+            "fixed": false,
+            "fully_constrained": false,
+            "id": "b",
+            "start": "a.end",
+            "start_at": [
+              6.0,
+              0.0
+            ],
+            "type": "line"
+          },
+          {
+            "construction": false,
+            "end": "c.end",
+            "end_at": [
+              32.0,
+              -42.0
+            ],
+            "fixed": false,
+            "fully_constrained": false,
+            "id": "c",
+            "start": "b.end",
+            "start_at": [
+              32.0,
+              -26.0
+            ],
+            "type": "line"
+          },
+          {
+            "construction": false,
+            "end": "d.end",
+            "end_at": [
+              26.0,
+              -42.0
+            ],
+            "fixed": false,
+            "fully_constrained": false,
+            "id": "d",
+            "start": "c.end",
+            "start_at": [
+              32.0,
+              -42.0
+            ],
+            "type": "line"
+          },
+          {
+            "construction": false,
+            "end": "e.end",
+            "end_at": [
+              26.0,
+              -32.0
+            ],
+            "fixed": false,
+            "fully_constrained": false,
+            "id": "e",
+            "start": "d.end",
+            "start_at": [
+              26.0,
+              -42.0
+            ],
+            "type": "line"
+          },
+          {
+            "construction": false,
+            "end": "f.end",
+            "end_at": [
+              6.0,
+              -32.0
+            ],
+            "fixed": false,
+            "fully_constrained": false,
+            "id": "f",
+            "start": "e.end",
+            "start_at": [
+              26.0,
+              -32.0
+            ],
+            "type": "line"
+          },
+          {
+            "construction": false,
+            "end": "g.end",
+            "end_at": [
+              6.0,
+              -57.0
+            ],
+            "fixed": false,
+            "fully_constrained": false,
+            "id": "g",
+            "start": "f.end",
+            "start_at": [
+              6.0,
+              -32.0
+            ],
+            "type": "line"
+          },
+          {
+            "construction": false,
+            "end": "h.end",
+            "end_at": [
+              0.0,
+              -57.0
+            ],
+            "fixed": false,
+            "fully_constrained": false,
+            "id": "h",
+            "start": "g.end",
+            "start_at": [
+              6.0,
+              -57.0
+            ],
+            "type": "line"
+          },
+          {
+            "construction": false,
+            "end": "a.start",
+            "end_at": [
+              0.0,
+              0.0
+            ],
+            "fixed": false,
+            "fully_constrained": false,
+            "id": "i",
+            "start": "h.end",
+            "start_at": [
+              0.0,
+              -57.0
+            ],
+            "type": "line"
+          }
+        ],
+        "dof": 16,
+        "failing": [],
+        "fully_constrained": false,
+        "id": 1,
+        "links": [],
+        "name": "d1_WallHook__Sharp hook side profile",
+        "planar_dof": 16,
+        "plane": {
+          "origin": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "x_dir": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "y_dir": [
+            0.0,
+            0.0,
+            -1.0
+          ]
+        },
+        "points": [
+          {
+            "at": [
+              0.0,
+              0.0
+            ],
+            "fixed": true,
+            "fully_constrained": true,
+            "id": "origin",
+            "link": null,
+            "world": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "at": [
+              0.0,
+              0.0
+            ],
+            "fixed": false,
+            "fully_constrained": true,
+            "id": "a.start",
+            "link": null,
+            "world": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "at": [
+              6.0,
+              0.0
+            ],
+            "fixed": false,
+            "fully_constrained": false,
+            "id": "a.end",
+            "link": null,
+            "world": [
+              6.0,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "at": [
+              32.0,
+              -26.0
+            ],
+            "fixed": false,
+            "fully_constrained": false,
+            "id": "b.end",
+            "link": null,
+            "world": [
+              32.0,
+              0.0,
+              26.0
+            ]
+          },
+          {
+            "at": [
+              32.0,
+              -42.0
+            ],
+            "fixed": false,
+            "fully_constrained": false,
+            "id": "c.end",
+            "link": null,
+            "world": [
+              32.0,
+              0.0,
+              42.0
+            ]
+          },
+          {
+            "at": [
+              26.0,
+              -42.0
+            ],
+            "fixed": false,
+            "fully_constrained": false,
+            "id": "d.end",
+            "link": null,
+            "world": [
+              26.0,
+              0.0,
+              42.0
+            ]
+          },
+          {
+            "at": [
+              26.0,
+              -32.0
+            ],
+            "fixed": false,
+            "fully_constrained": false,
+            "id": "e.end",
+            "link": null,
+            "world": [
+              26.0,
+              0.0,
+              32.0
+            ]
+          },
+          {
+            "at": [
+              6.0,
+              -32.0
+            ],
+            "fixed": false,
+            "fully_constrained": false,
+            "id": "f.end",
+            "link": null,
+            "world": [
+              6.0,
+              0.0,
+              32.0
+            ]
+          },
+          {
+            "at": [
+              6.0,
+              -57.0
+            ],
+            "fixed": false,
+            "fully_constrained": false,
+            "id": "g.end",
+            "link": null,
+            "world": [
+              6.0,
+              0.0,
+              57.0
+            ]
+          },
+          {
+            "at": [
+              0.0,
+              -57.0
+            ],
+            "fixed": false,
+            "fully_constrained": false,
+            "id": "h.end",
+            "link": null,
+            "world": [
+              0.0,
+              0.0,
+              57.0
+            ]
+          }
+        ],
+        "profiles": [
+          {
+            "area_mm2": 896.0,
+            "centroid_sketch": [
+              11.927827380952381,
+              -24.943824404761905
+            ],
+            "curves": [
+              "a",
+              "i",
+              "h",
+              "g",
+              "f",
+              "e",
+              "d",
+              "c",
+              "b"
+            ],
+            "holes": [],
+            "index": 0
+          }
+        ],
+        "profiles_3d": [],
+        "status": "solved",
+        "visible": false,
+        "wire_constraints": [],
+        "wires": [],
+        "wires_solve": null,
+        "world_plane": {
+          "origin": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "x_dir": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "y_dir": [
+            0.0,
+            0.0,
+            -1.0
+          ]
+        }
+      }
+    },
+    {
+      "summary": {
+        "constraints": 0,
+        "curves": 3,
+        "dof": 6,
+        "id": 4,
+        "name": "d1_WallHook__Sharp triangular gusset window",
+        "plane": {
+          "origin": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "x_dir": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "y_dir": [
+            0.0,
+            0.0,
+            -1.0
+          ]
+        },
+        "points": 4,
+        "profiles": 1,
+        "status": "solved",
+        "visible": false,
+        "wires_ok": true
+      },
+      "evidence": [
+        1,
+        17
+      ],
+      "detail": {
+        "constraints": [],
+        "curves": [
+          {
+            "construction": false,
+            "end": "a.end",
+            "end_at": [
+              23.51471862576143,
+              -26.0
+            ],
+            "fixed": false,
+            "fully_constrained": false,
+            "id": "a",
+            "start": "a.start",
+            "start_at": [
+              6.0,
+              -8.485281374238571
+            ],
+            "type": "line"
+          },
+          {
+            "construction": false,
+            "end": "b.end",
+            "end_at": [
+              6.0,
+              -26.0
+            ],
+            "fixed": false,
+            "fully_constrained": false,
+            "id": "b",
+            "start": "a.end",
+            "start_at": [
+              23.51471862576143,
+              -26.0
+            ],
+            "type": "line"
+          },
+          {
+            "construction": false,
+            "end": "a.start",
+            "end_at": [
+              6.0,
+              -8.485281374238571
+            ],
+            "fixed": false,
+            "fully_constrained": false,
+            "id": "c",
+            "start": "b.end",
+            "start_at": [
+              6.0,
+              -26.0
+            ],
+            "type": "line"
+          }
+        ],
+        "dof": 6,
+        "failing": [],
+        "fully_constrained": false,
+        "id": 4,
+        "links": [],
+        "name": "d1_WallHook__Sharp triangular gusset window",
+        "planar_dof": 6,
+        "plane": {
+          "origin": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "x_dir": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "y_dir": [
+            0.0,
+            0.0,
+            -1.0
+          ]
+        },
+        "points": [
+          {
+            "at": [
+              0.0,
+              0.0
+            ],
+            "fixed": true,
+            "fully_constrained": true,
+            "id": "origin",
+            "link": null,
+            "world": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "at": [
+              6.0,
+              -8.485281374238571
+            ],
+            "fixed": false,
+            "fully_constrained": false,
+            "id": "a.start",
+            "link": null,
+            "world": [
+              6.0,
+              0.0,
+              8.485281374238571
+            ]
+          },
+          {
+            "at": [
+              23.51471862576143,
+              -26.0
+            ],
+            "fixed": false,
+            "fully_constrained": false,
+            "id": "a.end",
+            "link": null,
+            "world": [
+              23.51471862576143,
+              0.0,
+              26.0
+            ]
+          },
+          {
+            "at": [
+              6.0,
+              -26.0
+            ],
+            "fixed": false,
+            "fully_constrained": false,
+            "id": "b.end",
+            "link": null,
+            "world": [
+              6.0,
+              0.0,
+              26.0
+            ]
+          }
+        ],
+        "profiles": [
+          {
+            "area_mm2": 153.38268426979715,
+            "centroid_sketch": [
+              11.838239541920476,
+              -20.16176045807952
+            ],
+            "curves": [
+              "a",
+              "c",
+              "b"
+            ],
+            "holes": [],
+            "index": 0
+          }
+        ],
+        "profiles_3d": [],
+        "status": "solved",
+        "visible": false,
+        "wire_constraints": [],
+        "wires": [],
+        "wires_solve": null,
+        "world_plane": {
+          "origin": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "x_dir": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "y_dir": [
+            0.0,
+            0.0,
+            -1.0
+          ]
+        }
+      }
+    }
+  ],
+  "parameters": [
+    {
+      "comment": "",
+      "display_value": 15.0,
+      "error": null,
+      "expression": "15",
+      "favorite": false,
+      "name": "f4_distance",
+      "source": "user",
+      "unit": "mm",
+      "used_by": [
+        "d1"
+      ],
+      "uses": [],
+      "value": 15.0
+    },
+    {
+      "comment": "",
+      "display_value": 2.0,
+      "error": null,
+      "expression": "2",
+      "favorite": false,
+      "name": "f5_radius",
+      "source": "user",
+      "unit": "mm",
+      "used_by": [
+        "d2"
+      ],
+      "uses": [],
+      "value": 2.0
+    },
+    {
+      "comment": "",
+      "display_value": 15.0,
+      "error": null,
+      "expression": "15",
+      "favorite": false,
+      "name": "f7_distance",
+      "source": "user",
+      "unit": "mm",
+      "used_by": [
+        "d3"
+      ],
+      "uses": [],
+      "value": 15.0
+    },
+    {
+      "comment": "",
+      "display_value": 2.0,
+      "error": null,
+      "expression": "2",
+      "favorite": false,
+      "name": "f8_radius",
+      "source": "user",
+      "unit": "mm",
+      "used_by": [
+        "d4"
+      ],
+      "uses": [],
+      "value": 2.0
+    },
+    {
+      "comment": "",
+      "display_value": 26.0,
+      "error": null,
+      "expression": "26",
+      "favorite": false,
+      "name": "f9_height",
+      "source": "user",
+      "unit": "mm",
+      "used_by": [
+        "d6"
+      ],
+      "uses": [],
+      "value": 26.0
+    },
+    {
+      "comment": "",
+      "display_value": 8.0,
+      "error": null,
+      "expression": "8",
+      "favorite": false,
+      "name": "f9_radius",
+      "source": "user",
+      "unit": "mm",
+      "used_by": [
+        "d5"
+      ],
+      "uses": [],
+      "value": 8.0
+    },
+    {
+      "comment": "",
+      "display_value": 1.5,
+      "error": null,
+      "expression": "1.5",
+      "favorite": false,
+      "name": "f10_distance",
+      "source": "user",
+      "unit": "mm",
+      "used_by": [
+        "d7"
+      ],
+      "uses": [],
+      "value": 1.5
+    },
+    {
+      "comment": "",
+      "display_value": 4.2,
+      "error": null,
+      "expression": "4.2",
+      "favorite": false,
+      "name": "f11_diameter",
+      "source": "user",
+      "unit": "mm",
+      "used_by": [
+        "d8"
+      ],
+      "uses": [],
+      "value": 4.2
+    },
+    {
+      "comment": "",
+      "display_value": 6.0,
+      "error": null,
+      "expression": "6",
+      "favorite": false,
+      "name": "f11_depth",
+      "source": "user",
+      "unit": "mm",
+      "used_by": [
+        "d9"
+      ],
+      "uses": [],
+      "value": 6.0
+    },
+    {
+      "comment": "",
+      "display_value": 6.2,
+      "error": null,
+      "expression": "6.2",
+      "favorite": false,
+      "name": "f11_countersink_diameter",
+      "source": "user",
+      "unit": "mm",
+      "used_by": [
+        "d10"
+      ],
+      "uses": [],
+      "value": 6.2
+    },
+    {
+      "comment": "",
+      "display_value": 90.0,
+      "error": null,
+      "expression": "90",
+      "favorite": false,
+      "name": "f11_countersink_angle",
+      "source": "user",
+      "unit": "deg",
+      "used_by": [
+        "d11"
+      ],
+      "uses": [],
+      "value": 90.0
+    },
+    {
+      "comment": "",
+      "display_value": 4.2,
+      "error": null,
+      "expression": "4.2",
+      "favorite": false,
+      "name": "f12_diameter",
+      "source": "user",
+      "unit": "mm",
+      "used_by": [
+        "d12"
+      ],
+      "uses": [],
+      "value": 4.2
+    },
+    {
+      "comment": "",
+      "display_value": 6.0,
+      "error": null,
+      "expression": "6",
+      "favorite": false,
+      "name": "f12_depth",
+      "source": "user",
+      "unit": "mm",
+      "used_by": [
+        "d13"
+      ],
+      "uses": [],
+      "value": 6.0
+    },
+    {
+      "comment": "",
+      "display_value": 4.8,
+      "error": null,
+      "expression": "4.8",
+      "favorite": false,
+      "name": "f12_countersink_diameter",
+      "source": "user",
+      "unit": "mm",
+      "used_by": [
+        "d14"
+      ],
+      "uses": [],
+      "value": 4.8
+    },
+    {
+      "comment": "",
+      "display_value": 90.0,
+      "error": null,
+      "expression": "90",
+      "favorite": false,
+      "name": "f12_countersink_angle",
+      "source": "user",
+      "unit": "deg",
+      "used_by": [
+        "d15"
+      ],
+      "uses": [],
+      "value": 90.0
+    },
+    {
+      "comment": "",
+      "display_value": 4.2,
+      "error": null,
+      "expression": "4.2",
+      "favorite": false,
+      "name": "f13_diameter",
+      "source": "user",
+      "unit": "mm",
+      "used_by": [
+        "d16"
+      ],
+      "uses": [],
+      "value": 4.2
+    },
+    {
+      "comment": "",
+      "display_value": 6.0,
+      "error": null,
+      "expression": "6",
+      "favorite": false,
+      "name": "f13_depth",
+      "source": "user",
+      "unit": "mm",
+      "used_by": [
+        "d17"
+      ],
+      "uses": [],
+      "value": 6.0
+    },
+    {
+      "comment": "",
+      "display_value": 6.2,
+      "error": null,
+      "expression": "6.2",
+      "favorite": false,
+      "name": "f13_countersink_diameter",
+      "source": "user",
+      "unit": "mm",
+      "used_by": [
+        "d18"
+      ],
+      "uses": [],
+      "value": 6.2
+    },
+    {
+      "comment": "",
+      "display_value": 90.0,
+      "error": null,
+      "expression": "90",
+      "favorite": false,
+      "name": "f13_countersink_angle",
+      "source": "user",
+      "unit": "deg",
+      "used_by": [
+        "d19"
+      ],
+      "uses": [],
+      "value": 90.0
+    },
+    {
+      "comment": "",
+      "display_value": 4.2,
+      "error": null,
+      "expression": "4.2",
+      "favorite": false,
+      "name": "f14_diameter",
+      "source": "user",
+      "unit": "mm",
+      "used_by": [
+        "d20"
+      ],
+      "uses": [],
+      "value": 4.2
+    },
+    {
+      "comment": "",
+      "display_value": 6.0,
+      "error": null,
+      "expression": "6",
+      "favorite": false,
+      "name": "f14_depth",
+      "source": "user",
+      "unit": "mm",
+      "used_by": [
+        "d21"
+      ],
+      "uses": [],
+      "value": 6.0
+    },
+    {
+      "comment": "",
+      "display_value": 4.8,
+      "error": null,
+      "expression": "4.8",
+      "favorite": false,
+      "name": "f14_countersink_diameter",
+      "source": "user",
+      "unit": "mm",
+      "used_by": [
+        "d22"
+      ],
+      "uses": [],
+      "value": 4.8
+    },
+    {
+      "comment": "",
+      "display_value": 90.0,
+      "error": null,
+      "expression": "90",
+      "favorite": false,
+      "name": "f14_countersink_angle",
+      "source": "user",
+      "unit": "deg",
+      "used_by": [
+        "d23"
+      ],
+      "uses": [],
+      "value": 90.0
+    },
+    {
+      "comment": "",
+      "display_value": 15.0,
+      "error": null,
+      "expression": "f4_distance",
+      "favorite": false,
+      "feature": "Extrude1",
+      "input": "Distance",
+      "name": "d1",
+      "source": "feature",
+      "unit": "mm",
+      "used_by": [],
+      "uses": [
+        "f4_distance"
+      ],
+      "value": 15.0
+    },
+    {
+      "comment": "",
+      "display_value": 2.0,
+      "error": null,
+      "expression": "f5_radius",
+      "favorite": false,
+      "feature": "Fillet1",
+      "input": "Radius",
+      "name": "d2",
+      "source": "feature",
+      "unit": "mm",
+      "used_by": [],
+      "uses": [
+        "f5_radius"
+      ],
+      "value": 2.0
+    },
+    {
+      "comment": "",
+      "display_value": 15.0,
+      "error": null,
+      "expression": "f7_distance",
+      "favorite": false,
+      "feature": "Extrude2",
+      "input": "Distance",
+      "name": "d3",
+      "source": "feature",
+      "unit": "mm",
+      "used_by": [],
+      "uses": [
+        "f7_distance"
+      ],
+      "value": 15.0
+    },
+    {
+      "comment": "",
+      "display_value": 2.0,
+      "error": null,
+      "expression": "f8_radius",
+      "favorite": false,
+      "feature": "Fillet2",
+      "input": "Radius",
+      "name": "d4",
+      "source": "feature",
+      "unit": "mm",
+      "used_by": [],
+      "uses": [
+        "f8_radius"
+      ],
+      "value": 2.0
+    },
+    {
+      "comment": "",
+      "display_value": 4.0,
+      "error": null,
+      "expression": "(f9_radius) / 2",
+      "favorite": false,
+      "feature": "Cylinder1",
+      "input": "Radius",
+      "name": "d5",
+      "source": "feature",
+      "unit": "mm",
+      "used_by": [],
+      "uses": [
+        "f9_radius"
+      ],
+      "value": 4.0
+    },
+    {
+      "comment": "",
+      "display_value": 26.0,
+      "error": null,
+      "expression": "f9_height",
+      "favorite": false,
+      "feature": "Cylinder1",
+      "input": "Height",
+      "name": "d6",
+      "source": "feature",
+      "unit": "mm",
+      "used_by": [],
+      "uses": [
+        "f9_height"
+      ],
+      "value": 26.0
+    },
+    {
+      "comment": "",
+      "display_value": 1.5,
+      "error": null,
+      "expression": "f10_distance",
+      "favorite": false,
+      "feature": "Chamfer1",
+      "input": "Distance",
+      "name": "d7",
+      "source": "feature",
+      "unit": "mm",
+      "used_by": [],
+      "uses": [
+        "f10_distance"
+      ],
+      "value": 1.5
+    },
+    {
+      "comment": "",
+      "display_value": 4.2,
+      "error": null,
+      "expression": "f11_diameter",
+      "favorite": false,
+      "feature": "Hole1",
+      "input": "Diameter",
+      "name": "d8",
+      "source": "feature",
+      "unit": "mm",
+      "used_by": [],
+      "uses": [
+        "f11_diameter"
+      ],
+      "value": 4.2
+    },
+    {
+      "comment": "",
+      "display_value": 6.0,
+      "error": null,
+      "expression": "f11_depth",
+      "favorite": false,
+      "feature": "Hole1",
+      "input": "Depth",
+      "name": "d9",
+      "source": "feature",
+      "unit": "mm",
+      "used_by": [],
+      "uses": [
+        "f11_depth"
+      ],
+      "value": 6.0
+    },
+    {
+      "comment": "",
+      "display_value": 6.2,
+      "error": null,
+      "expression": "f11_countersink_diameter",
+      "favorite": false,
+      "feature": "Hole1",
+      "input": "Countersink diameter",
+      "name": "d10",
+      "source": "feature",
+      "unit": "mm",
+      "used_by": [],
+      "uses": [
+        "f11_countersink_diameter"
+      ],
+      "value": 6.2
+    },
+    {
+      "comment": "",
+      "display_value": 90.0,
+      "error": null,
+      "expression": "f11_countersink_angle",
+      "favorite": false,
+      "feature": "Hole1",
+      "input": "Countersink angle",
+      "name": "d11",
+      "source": "feature",
+      "unit": "deg",
+      "used_by": [],
+      "uses": [
+        "f11_countersink_angle"
+      ],
+      "value": 90.0
+    },
+    {
+      "comment": "",
+      "display_value": 4.2,
+      "error": null,
+      "expression": "f12_diameter",
+      "favorite": false,
+      "feature": "Hole2",
+      "input": "Diameter",
+      "name": "d12",
+      "source": "feature",
+      "unit": "mm",
+      "used_by": [],
+      "uses": [
+        "f12_diameter"
+      ],
+      "value": 4.2
+    },
+    {
+      "comment": "",
+      "display_value": 6.0,
+      "error": null,
+      "expression": "f12_depth",
+      "favorite": false,
+      "feature": "Hole2",
+      "input": "Depth",
+      "name": "d13",
+      "source": "feature",
+      "unit": "mm",
+      "used_by": [],
+      "uses": [
+        "f12_depth"
+      ],
+      "value": 6.0
+    },
+    {
+      "comment": "",
+      "display_value": 4.8,
+      "error": null,
+      "expression": "f12_countersink_diameter",
+      "favorite": false,
+      "feature": "Hole2",
+      "input": "Countersink diameter",
+      "name": "d14",
+      "source": "feature",
+      "unit": "mm",
+      "used_by": [],
+      "uses": [
+        "f12_countersink_diameter"
+      ],
+      "value": 4.8
+    },
+    {
+      "comment": "",
+      "display_value": 90.0,
+      "error": null,
+      "expression": "f12_countersink_angle",
+      "favorite": false,
+      "feature": "Hole2",
+      "input": "Countersink angle",
+      "name": "d15",
+      "source": "feature",
+      "unit": "deg",
+      "used_by": [],
+      "uses": [
+        "f12_countersink_angle"
+      ],
+      "value": 90.0
+    },
+    {
+      "comment": "",
+      "display_value": 4.2,
+      "error": null,
+      "expression": "f13_diameter",
+      "favorite": false,
+      "feature": "Hole3",
+      "input": "Diameter",
+      "name": "d16",
+      "source": "feature",
+      "unit": "mm",
+      "used_by": [],
+      "uses": [
+        "f13_diameter"
+      ],
+      "value": 4.2
+    },
+    {
+      "comment": "",
+      "display_value": 6.0,
+      "error": null,
+      "expression": "f13_depth",
+      "favorite": false,
+      "feature": "Hole3",
+      "input": "Depth",
+      "name": "d17",
+      "source": "feature",
+      "unit": "mm",
+      "used_by": [],
+      "uses": [
+        "f13_depth"
+      ],
+      "value": 6.0
+    },
+    {
+      "comment": "",
+      "display_value": 6.2,
+      "error": null,
+      "expression": "f13_countersink_diameter",
+      "favorite": false,
+      "feature": "Hole3",
+      "input": "Countersink diameter",
+      "name": "d18",
+      "source": "feature",
+      "unit": "mm",
+      "used_by": [],
+      "uses": [
+        "f13_countersink_diameter"
+      ],
+      "value": 6.2
+    },
+    {
+      "comment": "",
+      "display_value": 90.0,
+      "error": null,
+      "expression": "f13_countersink_angle",
+      "favorite": false,
+      "feature": "Hole3",
+      "input": "Countersink angle",
+      "name": "d19",
+      "source": "feature",
+      "unit": "deg",
+      "used_by": [],
+      "uses": [
+        "f13_countersink_angle"
+      ],
+      "value": 90.0
+    },
+    {
+      "comment": "",
+      "display_value": 4.2,
+      "error": null,
+      "expression": "f14_diameter",
+      "favorite": false,
+      "feature": "Hole4",
+      "input": "Diameter",
+      "name": "d20",
+      "source": "feature",
+      "unit": "mm",
+      "used_by": [],
+      "uses": [
+        "f14_diameter"
+      ],
+      "value": 4.2
+    },
+    {
+      "comment": "",
+      "display_value": 6.0,
+      "error": null,
+      "expression": "f14_depth",
+      "favorite": false,
+      "feature": "Hole4",
+      "input": "Depth",
+      "name": "d21",
+      "source": "feature",
+      "unit": "mm",
+      "used_by": [],
+      "uses": [
+        "f14_depth"
+      ],
+      "value": 6.0
+    },
+    {
+      "comment": "",
+      "display_value": 4.8,
+      "error": null,
+      "expression": "f14_countersink_diameter",
+      "favorite": false,
+      "feature": "Hole4",
+      "input": "Countersink diameter",
+      "name": "d22",
+      "source": "feature",
+      "unit": "mm",
+      "used_by": [],
+      "uses": [
+        "f14_countersink_diameter"
+      ],
+      "value": 4.8
+    },
+    {
+      "comment": "",
+      "display_value": 90.0,
+      "error": null,
+      "expression": "f14_countersink_angle",
+      "favorite": false,
+      "feature": "Hole4",
+      "input": "Countersink angle",
+      "name": "d23",
+      "source": "feature",
+      "unit": "deg",
+      "used_by": [],
+      "uses": [
+        "f14_countersink_angle"
+      ],
+      "value": 90.0
+    }
+  ],
+  "parameter_cycles": [],
+  "bodies": [
+    {
+      "area_mm2": 4646.092650563439,
+      "bbox": {
+        "max": [
+          32.00000000000003,
+          7.50000000000001,
+          57.000000000000014
+        ],
+        "min": [
+          -2.873518416676876e-15,
+          -7.5000000000000115,
+          -6.217248937900877e-15
+        ]
+      },
+      "center_of_mass": [
+        11.85660429478154,
+        1.0285782944352041e-16,
+        25.964540672156755
+      ],
+      "closed": true,
+      "edges": 192,
+      "face_types": {
+        "cone": 28,
+        "cylinder": 16,
+        "plane": 38
+      },
+      "faces": 82,
+      "kernel": {
+        "edges": 194,
+        "faces": 82,
+        "shells": 1,
+        "vertices": 114
+      },
+      "measured_by": "smlib",
+      "name": "Reconstructed",
+      "notes": [],
+      "vertices": 112,
+      "visible": true,
+      "volume_mm3": 10142.262488640552
+    }
+  ],
+  "components": [
+    {
+      "bodies": [
+        "Reconstructed"
+      ],
+      "children": [],
+      "construction": [],
+      "features": [
+        "Extrude1",
+        "Fillet1",
+        "Extrude2",
+        "Fillet2",
+        "Cylinder1",
+        "Chamfer1",
+        "Hole1",
+        "Hole2",
+        "Hole3",
+        "Hole4"
+      ],
+      "id": 0,
+      "name": "model",
+      "occurrences": [],
+      "parent": null,
+      "sketches": [
+        "d1_WallHook__Sharp hook side profile",
+        "d1_WallHook__Sharp triangular gusset window"
+      ]
+    }
+  ],
+  "coverage": {
+    "feature_details": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "sketch_details": [
+      1,
+      4
+    ],
+    "scope": "automatic",
+    "evidence_files": [
+      {
+        "file": "responses.json",
+        "index": 0
+      },
+      {
+        "file": "responses.json",
+        "index": 1
+      },
+      {
+        "file": "responses.json",
+        "index": 2
+      },
+      {
+        "file": "responses.json",
+        "index": 3
+      },
+      {
+        "file": "detail-responses.json",
+        "index": 0
+      },
+      {
+        "file": "detail-responses.json",
+        "index": 1
+      },
+      {
+        "file": "detail-responses.json",
+        "index": 2
+      },
+      {
+        "file": "detail-responses.json",
+        "index": 3
+      },
+      {
+        "file": "detail-responses.json",
+        "index": 4
+      },
+      {
+        "file": "detail-responses.json",
+        "index": 5
+      },
+      {
+        "file": "detail-responses.json",
+        "index": 6
+      },
+      {
+        "file": "detail-responses.json",
+        "index": 7
+      },
+      {
+        "file": "detail-responses.json",
+        "index": 8
+      },
+      {
+        "file": "detail-responses.json",
+        "index": 9
+      },
+      {
+        "file": "detail-responses.json",
+        "index": 10
+      },
+      {
+        "file": "detail-responses.json",
+        "index": 11
+      },
+      {
+        "file": "detail-responses.json",
+        "index": 12
+      },
+      {
+        "file": "detail-responses.json",
+        "index": 13
+      }
+    ],
+    "parameters_evidence": 2,
+    "bodies_evidence": 1,
+    "components_evidence": 3
+  }
+}

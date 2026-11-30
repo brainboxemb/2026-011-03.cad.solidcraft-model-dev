@@ -1,0 +1,18 @@
+{
+  "schema": "forge-reproduction/1",
+  "source_sha256": "bf6a012eb397cf808d6561be4a27cc2a4a6462f98ab148d40b6d5dc3b7ff673e",
+  "status": "pass",
+  "stage": "complete",
+  "scope": "Native measurement and history screening, not exact BREP equivalence",
+  "limitations": [
+    "Original constraints, expression dependencies and semantic parameter sharing are not reconstructed.",
+    "Sketch coordinates and native edge picks are fixed; downstream edits are not qualified.",
+    "Single body only; source component name and occurrence identity are not recovered."
+  ],
+  "forge_version": "0.29.0",
+  "verification_version": "0.16.0",
+  "candidate_sha256": "8e193993e7b6fa987913b5a59e0527144b9eaef506e77d82f10bbcf3651bb953",
+  "checks_passed": 10,
+  "checks_total": 10,
+  "source_unchanged": true
+}

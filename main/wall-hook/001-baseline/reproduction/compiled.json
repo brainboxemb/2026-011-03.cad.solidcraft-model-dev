@@ -1,0 +1,745 @@
+{
+  "commands": [
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "f4_distance",
+        "expression": "15",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "f5_radius",
+        "expression": "2",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "f7_distance",
+        "expression": "15",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "f8_radius",
+        "expression": "2",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "f9_height",
+        "expression": "26",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "f9_radius",
+        "expression": "8",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "f10_distance",
+        "expression": "1.5",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "f11_diameter",
+        "expression": "4.2",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "f11_depth",
+        "expression": "6",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "f11_countersink_diameter",
+        "expression": "6.2",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "f11_countersink_angle",
+        "expression": "90",
+        "unit": "deg"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "f12_diameter",
+        "expression": "4.2",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "f12_depth",
+        "expression": "6",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "f12_countersink_diameter",
+        "expression": "4.8",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "f12_countersink_angle",
+        "expression": "90",
+        "unit": "deg"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "f13_diameter",
+        "expression": "4.2",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "f13_depth",
+        "expression": "6",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "f13_countersink_diameter",
+        "expression": "6.2",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "f13_countersink_angle",
+        "expression": "90",
+        "unit": "deg"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "f14_diameter",
+        "expression": "4.2",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "f14_depth",
+        "expression": "6",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "f14_countersink_diameter",
+        "expression": "4.8",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "f14_countersink_angle",
+        "expression": "90",
+        "unit": "deg"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "d1_WallHook__Sharp hook side profile",
+        "plane": "XZ"
+      }
+    },
+    {
+      "command": "sketch.line",
+      "params": {
+        "points": [
+          [
+            0,
+            0
+          ],
+          [
+            6.0,
+            0
+          ],
+          [
+            32.0,
+            -26.0
+          ],
+          [
+            32.0,
+            -42.0
+          ],
+          [
+            26.0,
+            -42.0
+          ],
+          [
+            26.0,
+            -32.0
+          ],
+          [
+            6.0,
+            -32.0
+          ],
+          [
+            6.0,
+            -57.0
+          ],
+          [
+            0,
+            -57.0
+          ]
+        ],
+        "closed": true,
+        "ids": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "i"
+        ]
+      }
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "direction": "symmetric",
+        "body_name": "Reconstructed",
+        "distance": "f4_distance"
+      }
+    },
+    {
+      "command": "solid.fillet",
+      "params": {
+        "edges": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            6.0,
+            0.0,
+            0.0
+          ],
+          [
+            32.0,
+            0.0,
+            26.0
+          ],
+          [
+            32.0,
+            0.0,
+            42.0
+          ],
+          [
+            26.0,
+            0.0,
+            42.0
+          ],
+          [
+            26.0,
+            0.0,
+            32.0
+          ],
+          [
+            6.0,
+            0.0,
+            32.0
+          ],
+          [
+            6.0,
+            0.0,
+            57.0
+          ],
+          [
+            0.0,
+            0.0,
+            57.0
+          ]
+        ],
+        "radius": "f5_radius",
+        "body": "Reconstructed"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "d1_WallHook__Sharp triangular gusset window",
+        "plane": "XZ"
+      }
+    },
+    {
+      "command": "sketch.line",
+      "params": {
+        "points": [
+          [
+            6.0,
+            -8.485281374238571
+          ],
+          [
+            23.51471862576143,
+            -26.0
+          ],
+          [
+            6.0,
+            -26.0
+          ]
+        ],
+        "closed": true,
+        "ids": [
+          "a",
+          "b",
+          "c"
+        ]
+      }
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "direction": "symmetric",
+        "operation": "cut",
+        "targets": [
+          "Reconstructed"
+        ],
+        "distance": "f7_distance"
+      }
+    },
+    {
+      "command": "solid.fillet",
+      "params": {
+        "edges": [
+          [
+            6.0,
+            0.0,
+            8.485281374238571
+          ],
+          [
+            23.51471862576143,
+            0.0,
+            26.0
+          ],
+          [
+            6.0,
+            0.0,
+            26.0
+          ]
+        ],
+        "radius": "f8_radius",
+        "body": "Reconstructed"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "height": "f9_height",
+        "diameter": "f9_radius",
+        "base": [
+          6.0,
+          0,
+          17.0
+        ],
+        "axis": "X",
+        "operation": "cut",
+        "targets": [
+          "Reconstructed"
+        ]
+      }
+    },
+    {
+      "command": "solid.chamfer",
+      "params": {
+        "body": "Reconstructed",
+        "distance": "f10_distance",
+        "edges": [
+          [
+            20.53405056603781,
+            -7.5,
+            24.76536686473018
+          ],
+          [
+            6.585786437626903,
+            -7.5,
+            25.414213562373096
+          ],
+          [
+            7.23463313526982,
+            -7.5,
+            11.465949433962187
+          ],
+          [
+            25.414213562373096,
+            -7.5,
+            32.58578643762691
+          ],
+          [
+            6.585786437626907,
+            -7.5,
+            32.58578643762691
+          ],
+          [
+            6.0,
+            -7.5,
+            44.5
+          ],
+          [
+            5.4142135623731,
+            -7.5,
+            56.4142135623731
+          ],
+          [
+            3.0,
+            -7.5,
+            57.0
+          ],
+          [
+            0.5857864376269004,
+            -7.5,
+            56.4142135623731
+          ],
+          [
+            0.0,
+            -7.5,
+            28.5
+          ],
+          [
+            0.585786437626905,
+            -7.5,
+            0.5857864376269051
+          ],
+          [
+            3.585786437626905,
+            -7.5,
+            0.0
+          ],
+          [
+            5.936939739983989,
+            -7.500000000000001,
+            0.15224093497742663
+          ],
+          [
+            19.0,
+            -7.5,
+            13.0
+          ],
+          [
+            31.847759065022572,
+            -7.500000000000001,
+            26.063060260016012
+          ],
+          [
+            32.0,
+            -7.5,
+            33.41421356237309
+          ],
+          [
+            31.414213562373092,
+            -7.5,
+            41.41421356237309
+          ],
+          [
+            29.0,
+            -7.5,
+            42.0
+          ],
+          [
+            26.58578643762691,
+            -7.5,
+            41.41421356237309
+          ],
+          [
+            26.0,
+            -7.5,
+            37.0
+          ],
+          [
+            16.0,
+            -7.5,
+            32.0
+          ],
+          [
+            13.343145750507619,
+            -7.5,
+            26.0
+          ],
+          [
+            14.757359312880716,
+            -7.5,
+            17.242640687119287
+          ],
+          [
+            6.0,
+            -7.5,
+            18.656854249492383
+          ],
+          [
+            20.53405056603781,
+            7.5,
+            24.76536686473018
+          ],
+          [
+            6.585786437626903,
+            7.5,
+            25.414213562373096
+          ],
+          [
+            7.23463313526982,
+            7.499999999999998,
+            11.465949433962187
+          ],
+          [
+            25.414213562373096,
+            7.5,
+            32.58578643762691
+          ],
+          [
+            6.585786437626907,
+            7.5,
+            32.58578643762691
+          ],
+          [
+            16.0,
+            7.5,
+            32.0
+          ],
+          [
+            26.0,
+            7.5,
+            37.0
+          ],
+          [
+            26.58578643762691,
+            7.5,
+            41.41421356237309
+          ],
+          [
+            29.0,
+            7.5,
+            42.0
+          ],
+          [
+            31.414213562373092,
+            7.5,
+            41.41421356237309
+          ],
+          [
+            32.0,
+            7.5,
+            33.41421356237309
+          ],
+          [
+            31.847759065022572,
+            7.499999999999999,
+            26.063060260016012
+          ],
+          [
+            19.0,
+            7.5,
+            13.0
+          ],
+          [
+            5.936939739983989,
+            7.500000000000001,
+            0.15224093497742708
+          ],
+          [
+            3.585786437626905,
+            7.5,
+            0.0
+          ],
+          [
+            0.585786437626905,
+            7.5,
+            0.585786437626905
+          ],
+          [
+            0.0,
+            7.5,
+            28.5
+          ],
+          [
+            0.5857864376269004,
+            7.5,
+            56.4142135623731
+          ],
+          [
+            3.0,
+            7.5,
+            57.0
+          ],
+          [
+            5.4142135623731,
+            7.5,
+            56.4142135623731
+          ],
+          [
+            6.0,
+            7.5,
+            44.5
+          ],
+          [
+            6.0,
+            7.5,
+            18.656854249492383
+          ],
+          [
+            14.757359312880716,
+            7.5,
+            17.242640687119287
+          ],
+          [
+            13.343145750507619,
+            7.5,
+            26.0
+          ]
+        ]
+      }
+    },
+    {
+      "command": "solid.hole",
+      "params": {
+        "position": [
+          6.0,
+          0.0,
+          47.0
+        ],
+        "targets": [
+          "Reconstructed"
+        ],
+        "diameter": "f11_diameter",
+        "depth": "f11_depth",
+        "direction": [
+          -1.0,
+          0.0,
+          0.0
+        ],
+        "type": "countersink",
+        "cs_diameter": "f11_countersink_diameter",
+        "cs_angle": "f11_countersink_angle"
+      }
+    },
+    {
+      "command": "solid.hole",
+      "params": {
+        "position": [
+          0.0,
+          0.0,
+          47.0
+        ],
+        "targets": [
+          "Reconstructed"
+        ],
+        "diameter": "f12_diameter",
+        "depth": "f12_depth",
+        "direction": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "type": "countersink",
+        "cs_diameter": "f12_countersink_diameter",
+        "cs_angle": "f12_countersink_angle"
+      }
+    },
+    {
+      "command": "solid.hole",
+      "params": {
+        "position": [
+          6.0,
+          0.0,
+          17.0
+        ],
+        "targets": [
+          "Reconstructed"
+        ],
+        "diameter": "f13_diameter",
+        "depth": "f13_depth",
+        "direction": [
+          -1.0,
+          0.0,
+          0.0
+        ],
+        "type": "countersink",
+        "cs_diameter": "f13_countersink_diameter",
+        "cs_angle": "f13_countersink_angle"
+      }
+    },
+    {
+      "command": "solid.hole",
+      "params": {
+        "position": [
+          0.0,
+          0.0,
+          17.0
+        ],
+        "targets": [
+          "Reconstructed"
+        ],
+        "diameter": "f14_diameter",
+        "depth": "f14_depth",
+        "direction": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "type": "countersink",
+        "cs_diameter": "f14_countersink_diameter",
+        "cs_angle": "f14_countersink_angle"
+      }
+    }
+  ]
+}

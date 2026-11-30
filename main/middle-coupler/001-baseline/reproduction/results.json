@@ -1,0 +1,6075 @@
+[
+  {
+    "display_value": -14.5,
+    "name": "f3_offset",
+    "unit": "mm",
+    "value": -14.5
+  },
+  {
+    "display_value": 3.0,
+    "name": "f4_distance",
+    "unit": "mm",
+    "value": 3.0
+  },
+  {
+    "display_value": -14.55,
+    "name": "f5_offset",
+    "unit": "mm",
+    "value": -14.55
+  },
+  {
+    "display_value": 6.05,
+    "name": "f6_distance",
+    "unit": "mm",
+    "value": 6.05
+  },
+  {
+    "display_value": -14.55,
+    "name": "f7_offset",
+    "unit": "mm",
+    "value": -14.55
+  },
+  {
+    "display_value": 6.05,
+    "name": "f8_distance",
+    "unit": "mm",
+    "value": 6.05
+  },
+  {
+    "display_value": -14.55,
+    "name": "f9_offset",
+    "unit": "mm",
+    "value": -14.55
+  },
+  {
+    "display_value": 6.05,
+    "name": "f10_distance",
+    "unit": "mm",
+    "value": 6.05
+  },
+  {
+    "display_value": -14.55,
+    "name": "f11_offset",
+    "unit": "mm",
+    "value": -14.55
+  },
+  {
+    "display_value": 6.05,
+    "name": "f12_distance",
+    "unit": "mm",
+    "value": 6.05
+  },
+  {
+    "display_value": 6.1,
+    "name": "f13_height",
+    "unit": "mm",
+    "value": 6.1
+  },
+  {
+    "display_value": 14.9,
+    "name": "f13_radius",
+    "unit": "mm",
+    "value": 14.9
+  },
+  {
+    "display_value": 6.1,
+    "name": "f14_height",
+    "unit": "mm",
+    "value": 6.1
+  },
+  {
+    "display_value": 14.9,
+    "name": "f14_radius",
+    "unit": "mm",
+    "value": 14.9
+  },
+  {
+    "display_value": 3.2,
+    "name": "f15_height",
+    "unit": "mm",
+    "value": 3.2
+  },
+  {
+    "display_value": 3.4,
+    "name": "f15_radius",
+    "unit": "mm",
+    "value": 3.4
+  },
+  {
+    "display_value": 0.2,
+    "name": "f16_height",
+    "unit": "mm",
+    "value": 0.2
+  },
+  {
+    "display_value": 4.2,
+    "name": "f16_radius",
+    "unit": "mm",
+    "value": 4.2
+  },
+  {
+    "display_value": 0.9,
+    "name": "f17_height",
+    "unit": "mm",
+    "value": 0.9
+  },
+  {
+    "display_value": 9.4,
+    "name": "f17_radius",
+    "unit": "mm",
+    "value": 9.4
+  },
+  {
+    "display_value": 3.2,
+    "name": "f18_height",
+    "unit": "mm",
+    "value": 3.2
+  },
+  {
+    "display_value": 3.4,
+    "name": "f18_radius",
+    "unit": "mm",
+    "value": 3.4
+  },
+  {
+    "display_value": 0.2,
+    "name": "f19_height",
+    "unit": "mm",
+    "value": 0.2
+  },
+  {
+    "display_value": 4.2,
+    "name": "f19_radius",
+    "unit": "mm",
+    "value": 4.2
+  },
+  {
+    "display_value": 0.9,
+    "name": "f20_height",
+    "unit": "mm",
+    "value": 0.9
+  },
+  {
+    "display_value": 9.4,
+    "name": "f20_radius",
+    "unit": "mm",
+    "value": 9.4
+  },
+  {
+    "display_value": 2.4,
+    "name": "f21_height",
+    "unit": "mm",
+    "value": 2.4
+  },
+  {
+    "display_value": 9.4,
+    "name": "f21_radius",
+    "unit": "mm",
+    "value": 9.4
+  },
+  {
+    "display_value": 2.0,
+    "name": "f22_height",
+    "unit": "mm",
+    "value": 2.0
+  },
+  {
+    "display_value": 2.1,
+    "name": "f22_radius",
+    "unit": "mm",
+    "value": 2.1
+  },
+  {
+    "display_value": 2.4,
+    "name": "f23_height",
+    "unit": "mm",
+    "value": 2.4
+  },
+  {
+    "display_value": 9.4,
+    "name": "f23_radius",
+    "unit": "mm",
+    "value": 9.4
+  },
+  {
+    "display_value": 2.0,
+    "name": "f24_height",
+    "unit": "mm",
+    "value": 2.0
+  },
+  {
+    "display_value": 2.1,
+    "name": "f24_radius",
+    "unit": "mm",
+    "value": 2.1
+  },
+  {
+    "display_value": -14.55,
+    "name": "f25_offset",
+    "unit": "mm",
+    "value": -14.55
+  },
+  {
+    "display_value": 0.263125,
+    "name": "f26_distance",
+    "unit": "mm",
+    "value": 0.263125
+  },
+  {
+    "display_value": -14.2969,
+    "name": "f27_offset",
+    "unit": "mm",
+    "value": -14.2969
+  },
+  {
+    "display_value": 0.263125,
+    "name": "f28_distance",
+    "unit": "mm",
+    "value": 0.263125
+  },
+  {
+    "display_value": -14.0438,
+    "name": "f29_offset",
+    "unit": "mm",
+    "value": -14.0438
+  },
+  {
+    "display_value": 0.263125,
+    "name": "f30_distance",
+    "unit": "mm",
+    "value": 0.263125
+  },
+  {
+    "display_value": -13.7906,
+    "name": "f31_offset",
+    "unit": "mm",
+    "value": -13.7906
+  },
+  {
+    "display_value": 0.263125,
+    "name": "f32_distance",
+    "unit": "mm",
+    "value": 0.263125
+  },
+  {
+    "display_value": -13.5375,
+    "name": "f33_offset",
+    "unit": "mm",
+    "value": -13.5375
+  },
+  {
+    "display_value": 0.263125,
+    "name": "f34_distance",
+    "unit": "mm",
+    "value": 0.263125
+  },
+  {
+    "display_value": -13.2844,
+    "name": "f35_offset",
+    "unit": "mm",
+    "value": -13.2844
+  },
+  {
+    "display_value": 0.263125,
+    "name": "f36_distance",
+    "unit": "mm",
+    "value": 0.263125
+  },
+  {
+    "display_value": -13.0312,
+    "name": "f37_offset",
+    "unit": "mm",
+    "value": -13.0312
+  },
+  {
+    "display_value": 0.263125,
+    "name": "f38_distance",
+    "unit": "mm",
+    "value": 0.263125
+  },
+  {
+    "display_value": -12.7781,
+    "name": "f39_offset",
+    "unit": "mm",
+    "value": -12.7781
+  },
+  {
+    "display_value": 0.263125,
+    "name": "f40_distance",
+    "unit": "mm",
+    "value": 0.263125
+  },
+  {
+    "display_value": -12.525,
+    "name": "f41_offset",
+    "unit": "mm",
+    "value": -12.525
+  },
+  {
+    "display_value": 0.263125,
+    "name": "f42_distance",
+    "unit": "mm",
+    "value": 0.263125
+  },
+  {
+    "display_value": -12.2719,
+    "name": "f43_offset",
+    "unit": "mm",
+    "value": -12.2719
+  },
+  {
+    "display_value": 0.263125,
+    "name": "f44_distance",
+    "unit": "mm",
+    "value": 0.263125
+  },
+  {
+    "display_value": -12.0188,
+    "name": "f45_offset",
+    "unit": "mm",
+    "value": -12.0188
+  },
+  {
+    "display_value": 0.263125,
+    "name": "f46_distance",
+    "unit": "mm",
+    "value": 0.263125
+  },
+  {
+    "display_value": -11.7656,
+    "name": "f47_offset",
+    "unit": "mm",
+    "value": -11.7656
+  },
+  {
+    "display_value": 0.263125,
+    "name": "f48_distance",
+    "unit": "mm",
+    "value": 0.263125
+  },
+  {
+    "display_value": -11.5125,
+    "name": "f49_offset",
+    "unit": "mm",
+    "value": -11.5125
+  },
+  {
+    "display_value": 0.263125,
+    "name": "f50_distance",
+    "unit": "mm",
+    "value": 0.263125
+  },
+  {
+    "display_value": -11.2594,
+    "name": "f51_offset",
+    "unit": "mm",
+    "value": -11.2594
+  },
+  {
+    "display_value": 0.263125,
+    "name": "f52_distance",
+    "unit": "mm",
+    "value": 0.263125
+  },
+  {
+    "display_value": -11.0063,
+    "name": "f53_offset",
+    "unit": "mm",
+    "value": -11.0063
+  },
+  {
+    "display_value": 0.263125,
+    "name": "f54_distance",
+    "unit": "mm",
+    "value": 0.263125
+  },
+  {
+    "display_value": -10.7531,
+    "name": "f55_offset",
+    "unit": "mm",
+    "value": -10.7531
+  },
+  {
+    "display_value": 0.263125,
+    "name": "f56_distance",
+    "unit": "mm",
+    "value": 0.263125
+  },
+  {
+    "attachment": "fixed",
+    "created": {
+      "constraints": [],
+      "curves": [],
+      "dimensions": [],
+      "points": []
+    },
+    "name": "d1_Hub75FrameCouplerMiddle__Middle base profile",
+    "projected": null,
+    "sketch": 1,
+    "sketching_view": 1
+  },
+  {
+    "constraints": [],
+    "created": {
+      "constraints": [],
+      "curves": [
+        "a1"
+      ],
+      "dimensions": [],
+      "points": [
+        "a1.center",
+        "a1.start",
+        "a1.end"
+      ]
+    },
+    "curves": [
+      "a1"
+    ],
+    "sketch": {
+      "dof": 5,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k1"
+    ],
+    "created": {
+      "constraints": [
+        "k1"
+      ],
+      "curves": [
+        "l1"
+      ],
+      "dimensions": [],
+      "points": [
+        "l1.start",
+        "l1.end"
+      ]
+    },
+    "curves": [
+      "l1"
+    ],
+    "sketch": {
+      "dof": 7,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k2"
+    ],
+    "created": {
+      "constraints": [
+        "k2"
+      ],
+      "curves": [
+        "a2"
+      ],
+      "dimensions": [],
+      "points": [
+        "a2.center",
+        "a2.start",
+        "a2.end"
+      ]
+    },
+    "curves": [
+      "a2"
+    ],
+    "sketch": {
+      "dof": 10,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k3"
+    ],
+    "created": {
+      "constraints": [
+        "k3"
+      ],
+      "curves": [
+        "l2"
+      ],
+      "dimensions": [],
+      "points": [
+        "l2.start",
+        "l2.end"
+      ]
+    },
+    "curves": [
+      "l2"
+    ],
+    "sketch": {
+      "dof": 12,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k4"
+    ],
+    "created": {
+      "constraints": [
+        "k4"
+      ],
+      "curves": [
+        "a3"
+      ],
+      "dimensions": [],
+      "points": [
+        "a3.start",
+        "a3.end",
+        "a3.center"
+      ]
+    },
+    "curves": [
+      "a3"
+    ],
+    "sketch": {
+      "dof": 15,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k5"
+    ],
+    "created": {
+      "constraints": [
+        "k5"
+      ],
+      "curves": [
+        "l3"
+      ],
+      "dimensions": [],
+      "points": [
+        "l3.start",
+        "l3.end"
+      ]
+    },
+    "curves": [
+      "l3"
+    ],
+    "sketch": {
+      "dof": 17,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k6"
+    ],
+    "created": {
+      "constraints": [
+        "k6"
+      ],
+      "curves": [
+        "a4"
+      ],
+      "dimensions": [],
+      "points": [
+        "a4.center",
+        "a4.start",
+        "a4.end"
+      ]
+    },
+    "curves": [
+      "a4"
+    ],
+    "sketch": {
+      "dof": 20,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k7"
+    ],
+    "created": {
+      "constraints": [
+        "k7"
+      ],
+      "curves": [
+        "l4"
+      ],
+      "dimensions": [],
+      "points": [
+        "l4.start",
+        "l4.end"
+      ]
+    },
+    "curves": [
+      "l4"
+    ],
+    "sketch": {
+      "dof": 22,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k8"
+    ],
+    "created": {
+      "constraints": [
+        "k8"
+      ],
+      "curves": [
+        "a5"
+      ],
+      "dimensions": [],
+      "points": [
+        "a5.center",
+        "a5.start",
+        "a5.end"
+      ]
+    },
+    "curves": [
+      "a5"
+    ],
+    "sketch": {
+      "dof": 25,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k9"
+    ],
+    "created": {
+      "constraints": [
+        "k9"
+      ],
+      "curves": [
+        "l5"
+      ],
+      "dimensions": [],
+      "points": [
+        "l5.start",
+        "l5.end"
+      ]
+    },
+    "curves": [
+      "l5"
+    ],
+    "sketch": {
+      "dof": 27,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k10"
+    ],
+    "created": {
+      "constraints": [
+        "k10"
+      ],
+      "curves": [
+        "a6"
+      ],
+      "dimensions": [],
+      "points": [
+        "a6.start",
+        "a6.end",
+        "a6.center"
+      ]
+    },
+    "curves": [
+      "a6"
+    ],
+    "sketch": {
+      "dof": 30,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k11"
+    ],
+    "created": {
+      "constraints": [
+        "k11"
+      ],
+      "curves": [
+        "l6"
+      ],
+      "dimensions": [],
+      "points": [
+        "l6.start",
+        "l6.end"
+      ]
+    },
+    "curves": [
+      "l6"
+    ],
+    "sketch": {
+      "dof": 32,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k12"
+    ],
+    "created": {
+      "constraints": [
+        "k12"
+      ],
+      "curves": [
+        "a7"
+      ],
+      "dimensions": [],
+      "points": [
+        "a7.center",
+        "a7.start",
+        "a7.end"
+      ]
+    },
+    "curves": [
+      "a7"
+    ],
+    "sketch": {
+      "dof": 35,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k13"
+    ],
+    "created": {
+      "constraints": [
+        "k13"
+      ],
+      "curves": [
+        "l7"
+      ],
+      "dimensions": [],
+      "points": [
+        "l7.start",
+        "l7.end"
+      ]
+    },
+    "curves": [
+      "l7"
+    ],
+    "sketch": {
+      "dof": 37,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k14"
+    ],
+    "created": {
+      "constraints": [
+        "k14"
+      ],
+      "curves": [
+        "a8"
+      ],
+      "dimensions": [],
+      "points": [
+        "a8.center",
+        "a8.start",
+        "a8.end"
+      ]
+    },
+    "curves": [
+      "a8"
+    ],
+    "sketch": {
+      "dof": 40,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k15"
+    ],
+    "created": {
+      "constraints": [
+        "k15"
+      ],
+      "curves": [
+        "l8"
+      ],
+      "dimensions": [],
+      "points": [
+        "l8.start",
+        "l8.end"
+      ]
+    },
+    "curves": [
+      "l8"
+    ],
+    "sketch": {
+      "dof": 42,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k16"
+    ],
+    "created": {
+      "constraints": [
+        "k16"
+      ],
+      "curves": [
+        "a9"
+      ],
+      "dimensions": [],
+      "points": [
+        "a9.start",
+        "a9.end",
+        "a9.center"
+      ]
+    },
+    "curves": [
+      "a9"
+    ],
+    "sketch": {
+      "dof": 45,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k17"
+    ],
+    "created": {
+      "constraints": [
+        "k17"
+      ],
+      "curves": [
+        "l9"
+      ],
+      "dimensions": [],
+      "points": [
+        "l9.start",
+        "l9.end"
+      ]
+    },
+    "curves": [
+      "l9"
+    ],
+    "sketch": {
+      "dof": 47,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k18"
+    ],
+    "created": {
+      "constraints": [
+        "k18"
+      ],
+      "curves": [
+        "a10"
+      ],
+      "dimensions": [],
+      "points": [
+        "a10.center",
+        "a10.start",
+        "a10.end"
+      ]
+    },
+    "curves": [
+      "a10"
+    ],
+    "sketch": {
+      "dof": 50,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k19"
+    ],
+    "created": {
+      "constraints": [
+        "k19"
+      ],
+      "curves": [
+        "l10"
+      ],
+      "dimensions": [],
+      "points": [
+        "l10.start",
+        "l10.end"
+      ]
+    },
+    "curves": [
+      "l10"
+    ],
+    "sketch": {
+      "dof": 52,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k20"
+    ],
+    "created": {
+      "constraints": [
+        "k20"
+      ],
+      "curves": [
+        "a11"
+      ],
+      "dimensions": [],
+      "points": [
+        "a11.center",
+        "a11.start",
+        "a11.end"
+      ]
+    },
+    "curves": [
+      "a11"
+    ],
+    "sketch": {
+      "dof": 55,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k21"
+    ],
+    "created": {
+      "constraints": [
+        "k21"
+      ],
+      "curves": [
+        "l11"
+      ],
+      "dimensions": [],
+      "points": [
+        "l11.start",
+        "l11.end"
+      ]
+    },
+    "curves": [
+      "l11"
+    ],
+    "sketch": {
+      "dof": 57,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k22"
+    ],
+    "created": {
+      "constraints": [
+        "k22"
+      ],
+      "curves": [
+        "a12"
+      ],
+      "dimensions": [],
+      "points": [
+        "a12.start",
+        "a12.end",
+        "a12.center"
+      ]
+    },
+    "curves": [
+      "a12"
+    ],
+    "sketch": {
+      "dof": 60,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k23",
+      "k24"
+    ],
+    "created": {
+      "constraints": [
+        "k23",
+        "k24"
+      ],
+      "curves": [
+        "l12"
+      ],
+      "dimensions": [],
+      "points": [
+        "l12.start",
+        "l12.end"
+      ]
+    },
+    "curves": [
+      "l12"
+    ],
+    "sketch": {
+      "dof": 60,
+      "solved": true
+    }
+  },
+  {
+    "profiles": 1,
+    "sketch": 1
+  },
+  {
+    "bodies": [
+      "Reconstructed"
+    ],
+    "changed_bodies": [],
+    "created_bodies": [
+      "Reconstructed"
+    ],
+    "feature": 2,
+    "ms": 184.029853,
+    "name": "Extrude1",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "attachment": "fixed",
+    "created": {
+      "constraints": [],
+      "curves": [],
+      "dimensions": [],
+      "points": []
+    },
+    "name": "d1_Hub75FrameCouplerMiddle__Middle guide profile 1",
+    "projected": null,
+    "sketch": 3,
+    "sketching_view": 1
+  },
+  {
+    "constraints": [],
+    "created": {
+      "constraints": [],
+      "curves": [
+        "a1"
+      ],
+      "dimensions": [],
+      "points": [
+        "a1.center",
+        "a1.start",
+        "a1.end"
+      ]
+    },
+    "curves": [
+      "a1"
+    ],
+    "sketch": {
+      "dof": 5,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k1"
+    ],
+    "created": {
+      "constraints": [
+        "k1"
+      ],
+      "curves": [
+        "l1"
+      ],
+      "dimensions": [],
+      "points": [
+        "l1.start",
+        "l1.end"
+      ]
+    },
+    "curves": [
+      "l1"
+    ],
+    "sketch": {
+      "dof": 7,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k2"
+    ],
+    "created": {
+      "constraints": [
+        "k2"
+      ],
+      "curves": [
+        "a2"
+      ],
+      "dimensions": [],
+      "points": [
+        "a2.center",
+        "a2.start",
+        "a2.end"
+      ]
+    },
+    "curves": [
+      "a2"
+    ],
+    "sketch": {
+      "dof": 10,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k3"
+    ],
+    "created": {
+      "constraints": [
+        "k3"
+      ],
+      "curves": [
+        "l2"
+      ],
+      "dimensions": [],
+      "points": [
+        "l2.start",
+        "l2.end"
+      ]
+    },
+    "curves": [
+      "l2"
+    ],
+    "sketch": {
+      "dof": 12,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k4"
+    ],
+    "created": {
+      "constraints": [
+        "k4"
+      ],
+      "curves": [
+        "a3"
+      ],
+      "dimensions": [],
+      "points": [
+        "a3.center",
+        "a3.start",
+        "a3.end"
+      ]
+    },
+    "curves": [
+      "a3"
+    ],
+    "sketch": {
+      "dof": 15,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k5"
+    ],
+    "created": {
+      "constraints": [
+        "k5"
+      ],
+      "curves": [
+        "a4"
+      ],
+      "dimensions": [],
+      "points": [
+        "a4.center",
+        "a4.start",
+        "a4.end"
+      ]
+    },
+    "curves": [
+      "a4"
+    ],
+    "sketch": {
+      "dof": 18,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k6"
+    ],
+    "created": {
+      "constraints": [
+        "k6"
+      ],
+      "curves": [
+        "l3"
+      ],
+      "dimensions": [],
+      "points": [
+        "l3.start",
+        "l3.end"
+      ]
+    },
+    "curves": [
+      "l3"
+    ],
+    "sketch": {
+      "dof": 20,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k7"
+    ],
+    "created": {
+      "constraints": [
+        "k7"
+      ],
+      "curves": [
+        "a5"
+      ],
+      "dimensions": [],
+      "points": [
+        "a5.start",
+        "a5.end",
+        "a5.center"
+      ]
+    },
+    "curves": [
+      "a5"
+    ],
+    "sketch": {
+      "dof": 23,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k8"
+    ],
+    "created": {
+      "constraints": [
+        "k8"
+      ],
+      "curves": [
+        "l4"
+      ],
+      "dimensions": [],
+      "points": [
+        "l4.start",
+        "l4.end"
+      ]
+    },
+    "curves": [
+      "l4"
+    ],
+    "sketch": {
+      "dof": 25,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k9",
+      "k10"
+    ],
+    "created": {
+      "constraints": [
+        "k9",
+        "k10"
+      ],
+      "curves": [
+        "a6"
+      ],
+      "dimensions": [],
+      "points": [
+        "a6.center",
+        "a6.start",
+        "a6.end"
+      ]
+    },
+    "curves": [
+      "a6"
+    ],
+    "sketch": {
+      "dof": 26,
+      "solved": true
+    }
+  },
+  {
+    "profiles": 1,
+    "sketch": 3
+  },
+  {
+    "bodies": [
+      "Reconstructed"
+    ],
+    "changed_bodies": [
+      "Reconstructed"
+    ],
+    "created_bodies": [],
+    "feature": 4,
+    "ms": 254.800193,
+    "name": "Extrude2",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "attachment": "fixed",
+    "created": {
+      "constraints": [],
+      "curves": [],
+      "dimensions": [],
+      "points": []
+    },
+    "name": "d1_Hub75FrameCouplerMiddle__Middle guide profile 2",
+    "projected": null,
+    "sketch": 5,
+    "sketching_view": 1
+  },
+  {
+    "constraints": [],
+    "created": {
+      "constraints": [],
+      "curves": [
+        "a1"
+      ],
+      "dimensions": [],
+      "points": [
+        "a1.center",
+        "a1.start",
+        "a1.end"
+      ]
+    },
+    "curves": [
+      "a1"
+    ],
+    "sketch": {
+      "dof": 5,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k1"
+    ],
+    "created": {
+      "constraints": [
+        "k1"
+      ],
+      "curves": [
+        "a2"
+      ],
+      "dimensions": [],
+      "points": [
+        "a2.center",
+        "a2.start",
+        "a2.end"
+      ]
+    },
+    "curves": [
+      "a2"
+    ],
+    "sketch": {
+      "dof": 8,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k2"
+    ],
+    "created": {
+      "constraints": [
+        "k2"
+      ],
+      "curves": [
+        "l1"
+      ],
+      "dimensions": [],
+      "points": [
+        "l1.start",
+        "l1.end"
+      ]
+    },
+    "curves": [
+      "l1"
+    ],
+    "sketch": {
+      "dof": 10,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k3"
+    ],
+    "created": {
+      "constraints": [
+        "k3"
+      ],
+      "curves": [
+        "a3"
+      ],
+      "dimensions": [],
+      "points": [
+        "a3.start",
+        "a3.end",
+        "a3.center"
+      ]
+    },
+    "curves": [
+      "a3"
+    ],
+    "sketch": {
+      "dof": 13,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k4"
+    ],
+    "created": {
+      "constraints": [
+        "k4"
+      ],
+      "curves": [
+        "l2"
+      ],
+      "dimensions": [],
+      "points": [
+        "l2.start",
+        "l2.end"
+      ]
+    },
+    "curves": [
+      "l2"
+    ],
+    "sketch": {
+      "dof": 15,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k5"
+    ],
+    "created": {
+      "constraints": [
+        "k5"
+      ],
+      "curves": [
+        "a4"
+      ],
+      "dimensions": [],
+      "points": [
+        "a4.center",
+        "a4.start",
+        "a4.end"
+      ]
+    },
+    "curves": [
+      "a4"
+    ],
+    "sketch": {
+      "dof": 18,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k6"
+    ],
+    "created": {
+      "constraints": [
+        "k6"
+      ],
+      "curves": [
+        "a5"
+      ],
+      "dimensions": [],
+      "points": [
+        "a5.center",
+        "a5.start",
+        "a5.end"
+      ]
+    },
+    "curves": [
+      "a5"
+    ],
+    "sketch": {
+      "dof": 21,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k7"
+    ],
+    "created": {
+      "constraints": [
+        "k7"
+      ],
+      "curves": [
+        "l3"
+      ],
+      "dimensions": [],
+      "points": [
+        "l3.start",
+        "l3.end"
+      ]
+    },
+    "curves": [
+      "l3"
+    ],
+    "sketch": {
+      "dof": 23,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k8"
+    ],
+    "created": {
+      "constraints": [
+        "k8"
+      ],
+      "curves": [
+        "a6"
+      ],
+      "dimensions": [],
+      "points": [
+        "a6.center",
+        "a6.start",
+        "a6.end"
+      ]
+    },
+    "curves": [
+      "a6"
+    ],
+    "sketch": {
+      "dof": 26,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k9",
+      "k10"
+    ],
+    "created": {
+      "constraints": [
+        "k9",
+        "k10"
+      ],
+      "curves": [
+        "l4"
+      ],
+      "dimensions": [],
+      "points": [
+        "l4.start",
+        "l4.end"
+      ]
+    },
+    "curves": [
+      "l4"
+    ],
+    "sketch": {
+      "dof": 26,
+      "solved": true
+    }
+  },
+  {
+    "profiles": 1,
+    "sketch": 5
+  },
+  {
+    "bodies": [
+      "Reconstructed"
+    ],
+    "changed_bodies": [
+      "Reconstructed"
+    ],
+    "created_bodies": [],
+    "feature": 6,
+    "ms": 239.499411,
+    "name": "Extrude3",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "attachment": "fixed",
+    "created": {
+      "constraints": [],
+      "curves": [],
+      "dimensions": [],
+      "points": []
+    },
+    "name": "d1_Hub75FrameCouplerMiddle__Middle guide profile 3",
+    "projected": null,
+    "sketch": 7,
+    "sketching_view": 1
+  },
+  {
+    "constraints": [],
+    "created": {
+      "constraints": [],
+      "curves": [
+        "a1"
+      ],
+      "dimensions": [],
+      "points": [
+        "a1.center",
+        "a1.start",
+        "a1.end"
+      ]
+    },
+    "curves": [
+      "a1"
+    ],
+    "sketch": {
+      "dof": 5,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k1"
+    ],
+    "created": {
+      "constraints": [
+        "k1"
+      ],
+      "curves": [
+        "a2"
+      ],
+      "dimensions": [],
+      "points": [
+        "a2.center",
+        "a2.start",
+        "a2.end"
+      ]
+    },
+    "curves": [
+      "a2"
+    ],
+    "sketch": {
+      "dof": 8,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k2"
+    ],
+    "created": {
+      "constraints": [
+        "k2"
+      ],
+      "curves": [
+        "l1"
+      ],
+      "dimensions": [],
+      "points": [
+        "l1.start",
+        "l1.end"
+      ]
+    },
+    "curves": [
+      "l1"
+    ],
+    "sketch": {
+      "dof": 10,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k3"
+    ],
+    "created": {
+      "constraints": [
+        "k3"
+      ],
+      "curves": [
+        "a3"
+      ],
+      "dimensions": [],
+      "points": [
+        "a3.start",
+        "a3.end",
+        "a3.center"
+      ]
+    },
+    "curves": [
+      "a3"
+    ],
+    "sketch": {
+      "dof": 13,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k4"
+    ],
+    "created": {
+      "constraints": [
+        "k4"
+      ],
+      "curves": [
+        "l2"
+      ],
+      "dimensions": [],
+      "points": [
+        "l2.start",
+        "l2.end"
+      ]
+    },
+    "curves": [
+      "l2"
+    ],
+    "sketch": {
+      "dof": 15,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k5"
+    ],
+    "created": {
+      "constraints": [
+        "k5"
+      ],
+      "curves": [
+        "a4"
+      ],
+      "dimensions": [],
+      "points": [
+        "a4.center",
+        "a4.start",
+        "a4.end"
+      ]
+    },
+    "curves": [
+      "a4"
+    ],
+    "sketch": {
+      "dof": 18,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k6"
+    ],
+    "created": {
+      "constraints": [
+        "k6"
+      ],
+      "curves": [
+        "a5"
+      ],
+      "dimensions": [],
+      "points": [
+        "a5.center",
+        "a5.start",
+        "a5.end"
+      ]
+    },
+    "curves": [
+      "a5"
+    ],
+    "sketch": {
+      "dof": 21,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k7"
+    ],
+    "created": {
+      "constraints": [
+        "k7"
+      ],
+      "curves": [
+        "l3"
+      ],
+      "dimensions": [],
+      "points": [
+        "l3.start",
+        "l3.end"
+      ]
+    },
+    "curves": [
+      "l3"
+    ],
+    "sketch": {
+      "dof": 23,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k8"
+    ],
+    "created": {
+      "constraints": [
+        "k8"
+      ],
+      "curves": [
+        "a6"
+      ],
+      "dimensions": [],
+      "points": [
+        "a6.center",
+        "a6.start",
+        "a6.end"
+      ]
+    },
+    "curves": [
+      "a6"
+    ],
+    "sketch": {
+      "dof": 26,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k9",
+      "k10"
+    ],
+    "created": {
+      "constraints": [
+        "k9",
+        "k10"
+      ],
+      "curves": [
+        "l4"
+      ],
+      "dimensions": [],
+      "points": [
+        "l4.start",
+        "l4.end"
+      ]
+    },
+    "curves": [
+      "l4"
+    ],
+    "sketch": {
+      "dof": 26,
+      "solved": true
+    }
+  },
+  {
+    "profiles": 1,
+    "sketch": 7
+  },
+  {
+    "bodies": [
+      "Reconstructed"
+    ],
+    "changed_bodies": [
+      "Reconstructed"
+    ],
+    "created_bodies": [],
+    "feature": 8,
+    "ms": 243.443684,
+    "name": "Extrude4",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "attachment": "fixed",
+    "created": {
+      "constraints": [],
+      "curves": [],
+      "dimensions": [],
+      "points": []
+    },
+    "name": "d1_Hub75FrameCouplerMiddle__Middle guide profile 4",
+    "projected": null,
+    "sketch": 9,
+    "sketching_view": 1
+  },
+  {
+    "constraints": [],
+    "created": {
+      "constraints": [],
+      "curves": [
+        "a1"
+      ],
+      "dimensions": [],
+      "points": [
+        "a1.center",
+        "a1.start",
+        "a1.end"
+      ]
+    },
+    "curves": [
+      "a1"
+    ],
+    "sketch": {
+      "dof": 5,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k1"
+    ],
+    "created": {
+      "constraints": [
+        "k1"
+      ],
+      "curves": [
+        "l1"
+      ],
+      "dimensions": [],
+      "points": [
+        "l1.start",
+        "l1.end"
+      ]
+    },
+    "curves": [
+      "l1"
+    ],
+    "sketch": {
+      "dof": 7,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k2"
+    ],
+    "created": {
+      "constraints": [
+        "k2"
+      ],
+      "curves": [
+        "a2"
+      ],
+      "dimensions": [],
+      "points": [
+        "a2.center",
+        "a2.start",
+        "a2.end"
+      ]
+    },
+    "curves": [
+      "a2"
+    ],
+    "sketch": {
+      "dof": 10,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k3"
+    ],
+    "created": {
+      "constraints": [
+        "k3"
+      ],
+      "curves": [
+        "l2"
+      ],
+      "dimensions": [],
+      "points": [
+        "l2.start",
+        "l2.end"
+      ]
+    },
+    "curves": [
+      "l2"
+    ],
+    "sketch": {
+      "dof": 12,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k4"
+    ],
+    "created": {
+      "constraints": [
+        "k4"
+      ],
+      "curves": [
+        "a3"
+      ],
+      "dimensions": [],
+      "points": [
+        "a3.center",
+        "a3.start",
+        "a3.end"
+      ]
+    },
+    "curves": [
+      "a3"
+    ],
+    "sketch": {
+      "dof": 15,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k5"
+    ],
+    "created": {
+      "constraints": [
+        "k5"
+      ],
+      "curves": [
+        "a4"
+      ],
+      "dimensions": [],
+      "points": [
+        "a4.center",
+        "a4.start",
+        "a4.end"
+      ]
+    },
+    "curves": [
+      "a4"
+    ],
+    "sketch": {
+      "dof": 18,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k6"
+    ],
+    "created": {
+      "constraints": [
+        "k6"
+      ],
+      "curves": [
+        "l3"
+      ],
+      "dimensions": [],
+      "points": [
+        "l3.start",
+        "l3.end"
+      ]
+    },
+    "curves": [
+      "l3"
+    ],
+    "sketch": {
+      "dof": 20,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k7"
+    ],
+    "created": {
+      "constraints": [
+        "k7"
+      ],
+      "curves": [
+        "a5"
+      ],
+      "dimensions": [],
+      "points": [
+        "a5.start",
+        "a5.end",
+        "a5.center"
+      ]
+    },
+    "curves": [
+      "a5"
+    ],
+    "sketch": {
+      "dof": 23,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k8"
+    ],
+    "created": {
+      "constraints": [
+        "k8"
+      ],
+      "curves": [
+        "l4"
+      ],
+      "dimensions": [],
+      "points": [
+        "l4.start",
+        "l4.end"
+      ]
+    },
+    "curves": [
+      "l4"
+    ],
+    "sketch": {
+      "dof": 25,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k9",
+      "k10"
+    ],
+    "created": {
+      "constraints": [
+        "k9",
+        "k10"
+      ],
+      "curves": [
+        "a6"
+      ],
+      "dimensions": [],
+      "points": [
+        "a6.center",
+        "a6.start",
+        "a6.end"
+      ]
+    },
+    "curves": [
+      "a6"
+    ],
+    "sketch": {
+      "dof": 26,
+      "solved": true
+    }
+  },
+  {
+    "profiles": 1,
+    "sketch": 9
+  },
+  {
+    "bodies": [
+      "Reconstructed"
+    ],
+    "changed_bodies": [
+      "Reconstructed"
+    ],
+    "created_bodies": [],
+    "feature": 10,
+    "ms": 282.825311,
+    "name": "Extrude5",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Reconstructed"
+    ],
+    "changed_bodies": [
+      "Reconstructed"
+    ],
+    "created_bodies": [],
+    "feature": 11,
+    "ms": 49.452054000000004,
+    "name": "Cylinder1",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Reconstructed"
+    ],
+    "changed_bodies": [
+      "Reconstructed"
+    ],
+    "created_bodies": [],
+    "feature": 12,
+    "ms": 50.058840000000004,
+    "name": "Cylinder2",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Reconstructed"
+    ],
+    "changed_bodies": [
+      "Reconstructed"
+    ],
+    "created_bodies": [],
+    "feature": 13,
+    "ms": 46.116769000000005,
+    "name": "Cylinder3",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Reconstructed"
+    ],
+    "changed_bodies": [
+      "Reconstructed"
+    ],
+    "created_bodies": [],
+    "feature": 14,
+    "ms": 52.707726,
+    "name": "Cylinder4",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Reconstructed"
+    ],
+    "changed_bodies": [
+      "Reconstructed"
+    ],
+    "created_bodies": [],
+    "feature": 15,
+    "ms": 59.855593999999996,
+    "name": "Cylinder5",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Reconstructed"
+    ],
+    "changed_bodies": [
+      "Reconstructed"
+    ],
+    "created_bodies": [],
+    "feature": 16,
+    "ms": 47.996886,
+    "name": "Cylinder6",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Reconstructed"
+    ],
+    "changed_bodies": [
+      "Reconstructed"
+    ],
+    "created_bodies": [],
+    "feature": 17,
+    "ms": 54.99971,
+    "name": "Cylinder7",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Reconstructed"
+    ],
+    "changed_bodies": [
+      "Reconstructed"
+    ],
+    "created_bodies": [],
+    "feature": 18,
+    "ms": 61.917829,
+    "name": "Cylinder8",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Reconstructed"
+    ],
+    "changed_bodies": [
+      "Reconstructed"
+    ],
+    "created_bodies": [],
+    "feature": 19,
+    "ms": 85.99448699999999,
+    "name": "Cylinder9",
+    "removed_bodies": [],
+    "warning": "the joined piece doesn't touch `Reconstructed`, so `Reconstructed` is now in 2 separate pieces (New Body makes it a body of its own)"
+  },
+  {
+    "bodies": [
+      "Reconstructed"
+    ],
+    "changed_bodies": [
+      "Reconstructed"
+    ],
+    "created_bodies": [],
+    "feature": 20,
+    "ms": 83.116238,
+    "name": "Cylinder10",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Reconstructed"
+    ],
+    "changed_bodies": [
+      "Reconstructed"
+    ],
+    "created_bodies": [],
+    "feature": 21,
+    "ms": 104.89891899999999,
+    "name": "Cylinder11",
+    "removed_bodies": [],
+    "warning": "the joined piece doesn't touch `Reconstructed`, so `Reconstructed` is now in 3 separate pieces (New Body makes it a body of its own)"
+  },
+  {
+    "bodies": [
+      "Reconstructed"
+    ],
+    "changed_bodies": [
+      "Reconstructed"
+    ],
+    "created_bodies": [],
+    "feature": 22,
+    "ms": 101.872351,
+    "name": "Cylinder12",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "attachment": "fixed",
+    "created": {
+      "constraints": [],
+      "curves": [],
+      "dimensions": [],
+      "points": []
+    },
+    "name": "d1_Hub75FrameCouplerMiddle__middle seam guide slice 1",
+    "projected": null,
+    "sketch": 23,
+    "sketching_view": 1
+  },
+  {
+    "constraints": [],
+    "created": {
+      "constraints": [],
+      "curves": [
+        "a1"
+      ],
+      "dimensions": [],
+      "points": [
+        "a1.center",
+        "a1.start",
+        "a1.end"
+      ]
+    },
+    "curves": [
+      "a1"
+    ],
+    "sketch": {
+      "dof": 5,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k1"
+    ],
+    "created": {
+      "constraints": [
+        "k1"
+      ],
+      "curves": [
+        "l1"
+      ],
+      "dimensions": [],
+      "points": [
+        "l1.start",
+        "l1.end"
+      ]
+    },
+    "curves": [
+      "l1"
+    ],
+    "sketch": {
+      "dof": 7,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k2"
+    ],
+    "created": {
+      "constraints": [
+        "k2"
+      ],
+      "curves": [
+        "a2"
+      ],
+      "dimensions": [],
+      "points": [
+        "a2.center",
+        "a2.start",
+        "a2.end"
+      ]
+    },
+    "curves": [
+      "a2"
+    ],
+    "sketch": {
+      "dof": 10,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k3"
+    ],
+    "created": {
+      "constraints": [
+        "k3"
+      ],
+      "curves": [
+        "l2"
+      ],
+      "dimensions": [],
+      "points": [
+        "l2.start",
+        "l2.end"
+      ]
+    },
+    "curves": [
+      "l2"
+    ],
+    "sketch": {
+      "dof": 12,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k4"
+    ],
+    "created": {
+      "constraints": [
+        "k4"
+      ],
+      "curves": [
+        "a3"
+      ],
+      "dimensions": [],
+      "points": [
+        "a3.center",
+        "a3.start",
+        "a3.end"
+      ]
+    },
+    "curves": [
+      "a3"
+    ],
+    "sketch": {
+      "dof": 15,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k5"
+    ],
+    "created": {
+      "constraints": [
+        "k5"
+      ],
+      "curves": [
+        "l3"
+      ],
+      "dimensions": [],
+      "points": [
+        "l3.start",
+        "l3.end"
+      ]
+    },
+    "curves": [
+      "l3"
+    ],
+    "sketch": {
+      "dof": 17,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k6"
+    ],
+    "created": {
+      "constraints": [
+        "k6"
+      ],
+      "curves": [
+        "a4"
+      ],
+      "dimensions": [],
+      "points": [
+        "a4.center",
+        "a4.start",
+        "a4.end"
+      ]
+    },
+    "curves": [
+      "a4"
+    ],
+    "sketch": {
+      "dof": 20,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k7",
+      "k8"
+    ],
+    "created": {
+      "constraints": [
+        "k7",
+        "k8"
+      ],
+      "curves": [
+        "l4"
+      ],
+      "dimensions": [],
+      "points": [
+        "l4.start",
+        "l4.end"
+      ]
+    },
+    "curves": [
+      "l4"
+    ],
+    "sketch": {
+      "dof": 20,
+      "solved": true
+    }
+  },
+  {
+    "profiles": 1,
+    "sketch": 23
+  },
+  {
+    "bodies": [
+      "Reconstructed"
+    ],
+    "changed_bodies": [
+      "Reconstructed"
+    ],
+    "created_bodies": [],
+    "feature": 24,
+    "ms": 248.556003,
+    "name": "Extrude6",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "attachment": "fixed",
+    "created": {
+      "constraints": [],
+      "curves": [],
+      "dimensions": [],
+      "points": []
+    },
+    "name": "d1_Hub75FrameCouplerMiddle__middle seam guide slice 2",
+    "projected": null,
+    "sketch": 25,
+    "sketching_view": 1
+  },
+  {
+    "constraints": [],
+    "created": {
+      "constraints": [],
+      "curves": [
+        "a1"
+      ],
+      "dimensions": [],
+      "points": [
+        "a1.center",
+        "a1.start",
+        "a1.end"
+      ]
+    },
+    "curves": [
+      "a1"
+    ],
+    "sketch": {
+      "dof": 5,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k1"
+    ],
+    "created": {
+      "constraints": [
+        "k1"
+      ],
+      "curves": [
+        "l1"
+      ],
+      "dimensions": [],
+      "points": [
+        "l1.start",
+        "l1.end"
+      ]
+    },
+    "curves": [
+      "l1"
+    ],
+    "sketch": {
+      "dof": 7,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k2"
+    ],
+    "created": {
+      "constraints": [
+        "k2"
+      ],
+      "curves": [
+        "a2"
+      ],
+      "dimensions": [],
+      "points": [
+        "a2.center",
+        "a2.start",
+        "a2.end"
+      ]
+    },
+    "curves": [
+      "a2"
+    ],
+    "sketch": {
+      "dof": 10,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k3"
+    ],
+    "created": {
+      "constraints": [
+        "k3"
+      ],
+      "curves": [
+        "l2"
+      ],
+      "dimensions": [],
+      "points": [
+        "l2.start",
+        "l2.end"
+      ]
+    },
+    "curves": [
+      "l2"
+    ],
+    "sketch": {
+      "dof": 12,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k4"
+    ],
+    "created": {
+      "constraints": [
+        "k4"
+      ],
+      "curves": [
+        "a3"
+      ],
+      "dimensions": [],
+      "points": [
+        "a3.center",
+        "a3.start",
+        "a3.end"
+      ]
+    },
+    "curves": [
+      "a3"
+    ],
+    "sketch": {
+      "dof": 15,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k5"
+    ],
+    "created": {
+      "constraints": [
+        "k5"
+      ],
+      "curves": [
+        "l3"
+      ],
+      "dimensions": [],
+      "points": [
+        "l3.start",
+        "l3.end"
+      ]
+    },
+    "curves": [
+      "l3"
+    ],
+    "sketch": {
+      "dof": 17,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k6"
+    ],
+    "created": {
+      "constraints": [
+        "k6"
+      ],
+      "curves": [
+        "a4"
+      ],
+      "dimensions": [],
+      "points": [
+        "a4.center",
+        "a4.start",
+        "a4.end"
+      ]
+    },
+    "curves": [
+      "a4"
+    ],
+    "sketch": {
+      "dof": 20,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k7",
+      "k8"
+    ],
+    "created": {
+      "constraints": [
+        "k7",
+        "k8"
+      ],
+      "curves": [
+        "l4"
+      ],
+      "dimensions": [],
+      "points": [
+        "l4.start",
+        "l4.end"
+      ]
+    },
+    "curves": [
+      "l4"
+    ],
+    "sketch": {
+      "dof": 20,
+      "solved": true
+    }
+  },
+  {
+    "profiles": 1,
+    "sketch": 25
+  },
+  {
+    "bodies": [
+      "Reconstructed"
+    ],
+    "changed_bodies": [
+      "Reconstructed"
+    ],
+    "created_bodies": [],
+    "feature": 26,
+    "ms": 242.766641,
+    "name": "Extrude7",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "attachment": "fixed",
+    "created": {
+      "constraints": [],
+      "curves": [],
+      "dimensions": [],
+      "points": []
+    },
+    "name": "d1_Hub75FrameCouplerMiddle__middle seam guide slice 3",
+    "projected": null,
+    "sketch": 27,
+    "sketching_view": 1
+  },
+  {
+    "constraints": [],
+    "created": {
+      "constraints": [],
+      "curves": [
+        "a1"
+      ],
+      "dimensions": [],
+      "points": [
+        "a1.center",
+        "a1.start",
+        "a1.end"
+      ]
+    },
+    "curves": [
+      "a1"
+    ],
+    "sketch": {
+      "dof": 5,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k1"
+    ],
+    "created": {
+      "constraints": [
+        "k1"
+      ],
+      "curves": [
+        "l1"
+      ],
+      "dimensions": [],
+      "points": [
+        "l1.start",
+        "l1.end"
+      ]
+    },
+    "curves": [
+      "l1"
+    ],
+    "sketch": {
+      "dof": 7,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k2"
+    ],
+    "created": {
+      "constraints": [
+        "k2"
+      ],
+      "curves": [
+        "a2"
+      ],
+      "dimensions": [],
+      "points": [
+        "a2.center",
+        "a2.start",
+        "a2.end"
+      ]
+    },
+    "curves": [
+      "a2"
+    ],
+    "sketch": {
+      "dof": 10,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k3"
+    ],
+    "created": {
+      "constraints": [
+        "k3"
+      ],
+      "curves": [
+        "l2"
+      ],
+      "dimensions": [],
+      "points": [
+        "l2.start",
+        "l2.end"
+      ]
+    },
+    "curves": [
+      "l2"
+    ],
+    "sketch": {
+      "dof": 12,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k4"
+    ],
+    "created": {
+      "constraints": [
+        "k4"
+      ],
+      "curves": [
+        "a3"
+      ],
+      "dimensions": [],
+      "points": [
+        "a3.center",
+        "a3.start",
+        "a3.end"
+      ]
+    },
+    "curves": [
+      "a3"
+    ],
+    "sketch": {
+      "dof": 15,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k5"
+    ],
+    "created": {
+      "constraints": [
+        "k5"
+      ],
+      "curves": [
+        "l3"
+      ],
+      "dimensions": [],
+      "points": [
+        "l3.start",
+        "l3.end"
+      ]
+    },
+    "curves": [
+      "l3"
+    ],
+    "sketch": {
+      "dof": 17,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k6"
+    ],
+    "created": {
+      "constraints": [
+        "k6"
+      ],
+      "curves": [
+        "a4"
+      ],
+      "dimensions": [],
+      "points": [
+        "a4.center",
+        "a4.start",
+        "a4.end"
+      ]
+    },
+    "curves": [
+      "a4"
+    ],
+    "sketch": {
+      "dof": 20,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k7",
+      "k8"
+    ],
+    "created": {
+      "constraints": [
+        "k7",
+        "k8"
+      ],
+      "curves": [
+        "l4"
+      ],
+      "dimensions": [],
+      "points": [
+        "l4.start",
+        "l4.end"
+      ]
+    },
+    "curves": [
+      "l4"
+    ],
+    "sketch": {
+      "dof": 20,
+      "solved": true
+    }
+  },
+  {
+    "profiles": 1,
+    "sketch": 27
+  },
+  {
+    "bodies": [
+      "Reconstructed"
+    ],
+    "changed_bodies": [
+      "Reconstructed"
+    ],
+    "created_bodies": [],
+    "feature": 28,
+    "ms": 243.50314600000002,
+    "name": "Extrude8",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "attachment": "fixed",
+    "created": {
+      "constraints": [],
+      "curves": [],
+      "dimensions": [],
+      "points": []
+    },
+    "name": "d1_Hub75FrameCouplerMiddle__middle seam guide slice 4",
+    "projected": null,
+    "sketch": 29,
+    "sketching_view": 1
+  },
+  {
+    "constraints": [],
+    "created": {
+      "constraints": [],
+      "curves": [
+        "a1"
+      ],
+      "dimensions": [],
+      "points": [
+        "a1.center",
+        "a1.start",
+        "a1.end"
+      ]
+    },
+    "curves": [
+      "a1"
+    ],
+    "sketch": {
+      "dof": 5,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k1"
+    ],
+    "created": {
+      "constraints": [
+        "k1"
+      ],
+      "curves": [
+        "l1"
+      ],
+      "dimensions": [],
+      "points": [
+        "l1.start",
+        "l1.end"
+      ]
+    },
+    "curves": [
+      "l1"
+    ],
+    "sketch": {
+      "dof": 7,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k2"
+    ],
+    "created": {
+      "constraints": [
+        "k2"
+      ],
+      "curves": [
+        "a2"
+      ],
+      "dimensions": [],
+      "points": [
+        "a2.center",
+        "a2.start",
+        "a2.end"
+      ]
+    },
+    "curves": [
+      "a2"
+    ],
+    "sketch": {
+      "dof": 10,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k3"
+    ],
+    "created": {
+      "constraints": [
+        "k3"
+      ],
+      "curves": [
+        "l2"
+      ],
+      "dimensions": [],
+      "points": [
+        "l2.start",
+        "l2.end"
+      ]
+    },
+    "curves": [
+      "l2"
+    ],
+    "sketch": {
+      "dof": 12,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k4"
+    ],
+    "created": {
+      "constraints": [
+        "k4"
+      ],
+      "curves": [
+        "a3"
+      ],
+      "dimensions": [],
+      "points": [
+        "a3.center",
+        "a3.start",
+        "a3.end"
+      ]
+    },
+    "curves": [
+      "a3"
+    ],
+    "sketch": {
+      "dof": 15,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k5"
+    ],
+    "created": {
+      "constraints": [
+        "k5"
+      ],
+      "curves": [
+        "l3"
+      ],
+      "dimensions": [],
+      "points": [
+        "l3.start",
+        "l3.end"
+      ]
+    },
+    "curves": [
+      "l3"
+    ],
+    "sketch": {
+      "dof": 17,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k6"
+    ],
+    "created": {
+      "constraints": [
+        "k6"
+      ],
+      "curves": [
+        "a4"
+      ],
+      "dimensions": [],
+      "points": [
+        "a4.center",
+        "a4.start",
+        "a4.end"
+      ]
+    },
+    "curves": [
+      "a4"
+    ],
+    "sketch": {
+      "dof": 20,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k7",
+      "k8"
+    ],
+    "created": {
+      "constraints": [
+        "k7",
+        "k8"
+      ],
+      "curves": [
+        "l4"
+      ],
+      "dimensions": [],
+      "points": [
+        "l4.start",
+        "l4.end"
+      ]
+    },
+    "curves": [
+      "l4"
+    ],
+    "sketch": {
+      "dof": 20,
+      "solved": true
+    }
+  },
+  {
+    "profiles": 1,
+    "sketch": 29
+  },
+  {
+    "bodies": [
+      "Reconstructed"
+    ],
+    "changed_bodies": [
+      "Reconstructed"
+    ],
+    "created_bodies": [],
+    "feature": 30,
+    "ms": 258.098996,
+    "name": "Extrude9",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "attachment": "fixed",
+    "created": {
+      "constraints": [],
+      "curves": [],
+      "dimensions": [],
+      "points": []
+    },
+    "name": "d1_Hub75FrameCouplerMiddle__middle seam guide slice 5",
+    "projected": null,
+    "sketch": 31,
+    "sketching_view": 1
+  },
+  {
+    "constraints": [],
+    "created": {
+      "constraints": [],
+      "curves": [
+        "a1"
+      ],
+      "dimensions": [],
+      "points": [
+        "a1.center",
+        "a1.start",
+        "a1.end"
+      ]
+    },
+    "curves": [
+      "a1"
+    ],
+    "sketch": {
+      "dof": 5,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k1"
+    ],
+    "created": {
+      "constraints": [
+        "k1"
+      ],
+      "curves": [
+        "l1"
+      ],
+      "dimensions": [],
+      "points": [
+        "l1.start",
+        "l1.end"
+      ]
+    },
+    "curves": [
+      "l1"
+    ],
+    "sketch": {
+      "dof": 7,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k2"
+    ],
+    "created": {
+      "constraints": [
+        "k2"
+      ],
+      "curves": [
+        "a2"
+      ],
+      "dimensions": [],
+      "points": [
+        "a2.center",
+        "a2.start",
+        "a2.end"
+      ]
+    },
+    "curves": [
+      "a2"
+    ],
+    "sketch": {
+      "dof": 10,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k3"
+    ],
+    "created": {
+      "constraints": [
+        "k3"
+      ],
+      "curves": [
+        "l2"
+      ],
+      "dimensions": [],
+      "points": [
+        "l2.start",
+        "l2.end"
+      ]
+    },
+    "curves": [
+      "l2"
+    ],
+    "sketch": {
+      "dof": 12,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k4"
+    ],
+    "created": {
+      "constraints": [
+        "k4"
+      ],
+      "curves": [
+        "a3"
+      ],
+      "dimensions": [],
+      "points": [
+        "a3.center",
+        "a3.start",
+        "a3.end"
+      ]
+    },
+    "curves": [
+      "a3"
+    ],
+    "sketch": {
+      "dof": 15,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k5"
+    ],
+    "created": {
+      "constraints": [
+        "k5"
+      ],
+      "curves": [
+        "l3"
+      ],
+      "dimensions": [],
+      "points": [
+        "l3.start",
+        "l3.end"
+      ]
+    },
+    "curves": [
+      "l3"
+    ],
+    "sketch": {
+      "dof": 17,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k6"
+    ],
+    "created": {
+      "constraints": [
+        "k6"
+      ],
+      "curves": [
+        "a4"
+      ],
+      "dimensions": [],
+      "points": [
+        "a4.center",
+        "a4.start",
+        "a4.end"
+      ]
+    },
+    "curves": [
+      "a4"
+    ],
+    "sketch": {
+      "dof": 20,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k7",
+      "k8"
+    ],
+    "created": {
+      "constraints": [
+        "k7",
+        "k8"
+      ],
+      "curves": [
+        "l4"
+      ],
+      "dimensions": [],
+      "points": [
+        "l4.start",
+        "l4.end"
+      ]
+    },
+    "curves": [
+      "l4"
+    ],
+    "sketch": {
+      "dof": 20,
+      "solved": true
+    }
+  },
+  {
+    "profiles": 1,
+    "sketch": 31
+  },
+  {
+    "bodies": [
+      "Reconstructed"
+    ],
+    "changed_bodies": [
+      "Reconstructed"
+    ],
+    "created_bodies": [],
+    "feature": 32,
+    "ms": 227.06658800000002,
+    "name": "Extrude10",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "attachment": "fixed",
+    "created": {
+      "constraints": [],
+      "curves": [],
+      "dimensions": [],
+      "points": []
+    },
+    "name": "d1_Hub75FrameCouplerMiddle__middle seam guide slice 6",
+    "projected": null,
+    "sketch": 33,
+    "sketching_view": 1
+  },
+  {
+    "constraints": [],
+    "created": {
+      "constraints": [],
+      "curves": [
+        "a1"
+      ],
+      "dimensions": [],
+      "points": [
+        "a1.center",
+        "a1.start",
+        "a1.end"
+      ]
+    },
+    "curves": [
+      "a1"
+    ],
+    "sketch": {
+      "dof": 5,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k1"
+    ],
+    "created": {
+      "constraints": [
+        "k1"
+      ],
+      "curves": [
+        "l1"
+      ],
+      "dimensions": [],
+      "points": [
+        "l1.start",
+        "l1.end"
+      ]
+    },
+    "curves": [
+      "l1"
+    ],
+    "sketch": {
+      "dof": 7,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k2"
+    ],
+    "created": {
+      "constraints": [
+        "k2"
+      ],
+      "curves": [
+        "a2"
+      ],
+      "dimensions": [],
+      "points": [
+        "a2.center",
+        "a2.start",
+        "a2.end"
+      ]
+    },
+    "curves": [
+      "a2"
+    ],
+    "sketch": {
+      "dof": 10,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k3"
+    ],
+    "created": {
+      "constraints": [
+        "k3"
+      ],
+      "curves": [
+        "l2"
+      ],
+      "dimensions": [],
+      "points": [
+        "l2.start",
+        "l2.end"
+      ]
+    },
+    "curves": [
+      "l2"
+    ],
+    "sketch": {
+      "dof": 12,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k4"
+    ],
+    "created": {
+      "constraints": [
+        "k4"
+      ],
+      "curves": [
+        "a3"
+      ],
+      "dimensions": [],
+      "points": [
+        "a3.center",
+        "a3.start",
+        "a3.end"
+      ]
+    },
+    "curves": [
+      "a3"
+    ],
+    "sketch": {
+      "dof": 15,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k5"
+    ],
+    "created": {
+      "constraints": [
+        "k5"
+      ],
+      "curves": [
+        "l3"
+      ],
+      "dimensions": [],
+      "points": [
+        "l3.start",
+        "l3.end"
+      ]
+    },
+    "curves": [
+      "l3"
+    ],
+    "sketch": {
+      "dof": 17,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k6"
+    ],
+    "created": {
+      "constraints": [
+        "k6"
+      ],
+      "curves": [
+        "a4"
+      ],
+      "dimensions": [],
+      "points": [
+        "a4.center",
+        "a4.start",
+        "a4.end"
+      ]
+    },
+    "curves": [
+      "a4"
+    ],
+    "sketch": {
+      "dof": 20,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k7",
+      "k8"
+    ],
+    "created": {
+      "constraints": [
+        "k7",
+        "k8"
+      ],
+      "curves": [
+        "l4"
+      ],
+      "dimensions": [],
+      "points": [
+        "l4.start",
+        "l4.end"
+      ]
+    },
+    "curves": [
+      "l4"
+    ],
+    "sketch": {
+      "dof": 20,
+      "solved": true
+    }
+  },
+  {
+    "profiles": 1,
+    "sketch": 33
+  },
+  {
+    "bodies": [
+      "Reconstructed"
+    ],
+    "changed_bodies": [
+      "Reconstructed"
+    ],
+    "created_bodies": [],
+    "feature": 34,
+    "ms": 264.59646,
+    "name": "Extrude11",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "attachment": "fixed",
+    "created": {
+      "constraints": [],
+      "curves": [],
+      "dimensions": [],
+      "points": []
+    },
+    "name": "d1_Hub75FrameCouplerMiddle__middle seam guide slice 7",
+    "projected": null,
+    "sketch": 35,
+    "sketching_view": 1
+  },
+  {
+    "constraints": [],
+    "created": {
+      "constraints": [],
+      "curves": [
+        "a1"
+      ],
+      "dimensions": [],
+      "points": [
+        "a1.center",
+        "a1.start",
+        "a1.end"
+      ]
+    },
+    "curves": [
+      "a1"
+    ],
+    "sketch": {
+      "dof": 5,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k1"
+    ],
+    "created": {
+      "constraints": [
+        "k1"
+      ],
+      "curves": [
+        "l1"
+      ],
+      "dimensions": [],
+      "points": [
+        "l1.start",
+        "l1.end"
+      ]
+    },
+    "curves": [
+      "l1"
+    ],
+    "sketch": {
+      "dof": 7,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k2"
+    ],
+    "created": {
+      "constraints": [
+        "k2"
+      ],
+      "curves": [
+        "a2"
+      ],
+      "dimensions": [],
+      "points": [
+        "a2.center",
+        "a2.start",
+        "a2.end"
+      ]
+    },
+    "curves": [
+      "a2"
+    ],
+    "sketch": {
+      "dof": 10,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k3"
+    ],
+    "created": {
+      "constraints": [
+        "k3"
+      ],
+      "curves": [
+        "l2"
+      ],
+      "dimensions": [],
+      "points": [
+        "l2.start",
+        "l2.end"
+      ]
+    },
+    "curves": [
+      "l2"
+    ],
+    "sketch": {
+      "dof": 12,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k4"
+    ],
+    "created": {
+      "constraints": [
+        "k4"
+      ],
+      "curves": [
+        "a3"
+      ],
+      "dimensions": [],
+      "points": [
+        "a3.center",
+        "a3.start",
+        "a3.end"
+      ]
+    },
+    "curves": [
+      "a3"
+    ],
+    "sketch": {
+      "dof": 15,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k5"
+    ],
+    "created": {
+      "constraints": [
+        "k5"
+      ],
+      "curves": [
+        "l3"
+      ],
+      "dimensions": [],
+      "points": [
+        "l3.start",
+        "l3.end"
+      ]
+    },
+    "curves": [
+      "l3"
+    ],
+    "sketch": {
+      "dof": 17,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k6"
+    ],
+    "created": {
+      "constraints": [
+        "k6"
+      ],
+      "curves": [
+        "a4"
+      ],
+      "dimensions": [],
+      "points": [
+        "a4.center",
+        "a4.start",
+        "a4.end"
+      ]
+    },
+    "curves": [
+      "a4"
+    ],
+    "sketch": {
+      "dof": 20,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k7",
+      "k8"
+    ],
+    "created": {
+      "constraints": [
+        "k7",
+        "k8"
+      ],
+      "curves": [
+        "l4"
+      ],
+      "dimensions": [],
+      "points": [
+        "l4.start",
+        "l4.end"
+      ]
+    },
+    "curves": [
+      "l4"
+    ],
+    "sketch": {
+      "dof": 20,
+      "solved": true
+    }
+  },
+  {
+    "profiles": 1,
+    "sketch": 35
+  },
+  {
+    "bodies": [
+      "Reconstructed"
+    ],
+    "changed_bodies": [
+      "Reconstructed"
+    ],
+    "created_bodies": [],
+    "feature": 36,
+    "ms": 269.360611,
+    "name": "Extrude12",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "attachment": "fixed",
+    "created": {
+      "constraints": [],
+      "curves": [],
+      "dimensions": [],
+      "points": []
+    },
+    "name": "d1_Hub75FrameCouplerMiddle__middle seam guide slice 8",
+    "projected": null,
+    "sketch": 37,
+    "sketching_view": 1
+  },
+  {
+    "constraints": [],
+    "created": {
+      "constraints": [],
+      "curves": [
+        "a1"
+      ],
+      "dimensions": [],
+      "points": [
+        "a1.center",
+        "a1.start",
+        "a1.end"
+      ]
+    },
+    "curves": [
+      "a1"
+    ],
+    "sketch": {
+      "dof": 5,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k1"
+    ],
+    "created": {
+      "constraints": [
+        "k1"
+      ],
+      "curves": [
+        "l1"
+      ],
+      "dimensions": [],
+      "points": [
+        "l1.start",
+        "l1.end"
+      ]
+    },
+    "curves": [
+      "l1"
+    ],
+    "sketch": {
+      "dof": 7,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k2"
+    ],
+    "created": {
+      "constraints": [
+        "k2"
+      ],
+      "curves": [
+        "a2"
+      ],
+      "dimensions": [],
+      "points": [
+        "a2.center",
+        "a2.start",
+        "a2.end"
+      ]
+    },
+    "curves": [
+      "a2"
+    ],
+    "sketch": {
+      "dof": 10,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k3"
+    ],
+    "created": {
+      "constraints": [
+        "k3"
+      ],
+      "curves": [
+        "l2"
+      ],
+      "dimensions": [],
+      "points": [
+        "l2.start",
+        "l2.end"
+      ]
+    },
+    "curves": [
+      "l2"
+    ],
+    "sketch": {
+      "dof": 12,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k4"
+    ],
+    "created": {
+      "constraints": [
+        "k4"
+      ],
+      "curves": [
+        "a3"
+      ],
+      "dimensions": [],
+      "points": [
+        "a3.center",
+        "a3.start",
+        "a3.end"
+      ]
+    },
+    "curves": [
+      "a3"
+    ],
+    "sketch": {
+      "dof": 15,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k5"
+    ],
+    "created": {
+      "constraints": [
+        "k5"
+      ],
+      "curves": [
+        "l3"
+      ],
+      "dimensions": [],
+      "points": [
+        "l3.start",
+        "l3.end"
+      ]
+    },
+    "curves": [
+      "l3"
+    ],
+    "sketch": {
+      "dof": 17,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k6"
+    ],
+    "created": {
+      "constraints": [
+        "k6"
+      ],
+      "curves": [
+        "a4"
+      ],
+      "dimensions": [],
+      "points": [
+        "a4.center",
+        "a4.start",
+        "a4.end"
+      ]
+    },
+    "curves": [
+      "a4"
+    ],
+    "sketch": {
+      "dof": 20,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k7",
+      "k8"
+    ],
+    "created": {
+      "constraints": [
+        "k7",
+        "k8"
+      ],
+      "curves": [
+        "l4"
+      ],
+      "dimensions": [],
+      "points": [
+        "l4.start",
+        "l4.end"
+      ]
+    },
+    "curves": [
+      "l4"
+    ],
+    "sketch": {
+      "dof": 20,
+      "solved": true
+    }
+  },
+  {
+    "profiles": 1,
+    "sketch": 37
+  },
+  {
+    "bodies": [
+      "Reconstructed"
+    ],
+    "changed_bodies": [
+      "Reconstructed"
+    ],
+    "created_bodies": [],
+    "feature": 38,
+    "ms": 261.058318,
+    "name": "Extrude13",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "attachment": "fixed",
+    "created": {
+      "constraints": [],
+      "curves": [],
+      "dimensions": [],
+      "points": []
+    },
+    "name": "d1_Hub75FrameCouplerMiddle__middle seam guide slice 9",
+    "projected": null,
+    "sketch": 39,
+    "sketching_view": 1
+  },
+  {
+    "constraints": [],
+    "created": {
+      "constraints": [],
+      "curves": [
+        "a1"
+      ],
+      "dimensions": [],
+      "points": [
+        "a1.center",
+        "a1.start",
+        "a1.end"
+      ]
+    },
+    "curves": [
+      "a1"
+    ],
+    "sketch": {
+      "dof": 5,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k1"
+    ],
+    "created": {
+      "constraints": [
+        "k1"
+      ],
+      "curves": [
+        "l1"
+      ],
+      "dimensions": [],
+      "points": [
+        "l1.start",
+        "l1.end"
+      ]
+    },
+    "curves": [
+      "l1"
+    ],
+    "sketch": {
+      "dof": 7,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k2"
+    ],
+    "created": {
+      "constraints": [
+        "k2"
+      ],
+      "curves": [
+        "a2"
+      ],
+      "dimensions": [],
+      "points": [
+        "a2.center",
+        "a2.start",
+        "a2.end"
+      ]
+    },
+    "curves": [
+      "a2"
+    ],
+    "sketch": {
+      "dof": 10,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k3"
+    ],
+    "created": {
+      "constraints": [
+        "k3"
+      ],
+      "curves": [
+        "l2"
+      ],
+      "dimensions": [],
+      "points": [
+        "l2.start",
+        "l2.end"
+      ]
+    },
+    "curves": [
+      "l2"
+    ],
+    "sketch": {
+      "dof": 12,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k4"
+    ],
+    "created": {
+      "constraints": [
+        "k4"
+      ],
+      "curves": [
+        "a3"
+      ],
+      "dimensions": [],
+      "points": [
+        "a3.center",
+        "a3.start",
+        "a3.end"
+      ]
+    },
+    "curves": [
+      "a3"
+    ],
+    "sketch": {
+      "dof": 15,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k5"
+    ],
+    "created": {
+      "constraints": [
+        "k5"
+      ],
+      "curves": [
+        "l3"
+      ],
+      "dimensions": [],
+      "points": [
+        "l3.start",
+        "l3.end"
+      ]
+    },
+    "curves": [
+      "l3"
+    ],
+    "sketch": {
+      "dof": 17,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k6"
+    ],
+    "created": {
+      "constraints": [
+        "k6"
+      ],
+      "curves": [
+        "a4"
+      ],
+      "dimensions": [],
+      "points": [
+        "a4.center",
+        "a4.start",
+        "a4.end"
+      ]
+    },
+    "curves": [
+      "a4"
+    ],
+    "sketch": {
+      "dof": 20,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k7",
+      "k8"
+    ],
+    "created": {
+      "constraints": [
+        "k7",
+        "k8"
+      ],
+      "curves": [
+        "l4"
+      ],
+      "dimensions": [],
+      "points": [
+        "l4.start",
+        "l4.end"
+      ]
+    },
+    "curves": [
+      "l4"
+    ],
+    "sketch": {
+      "dof": 20,
+      "solved": true
+    }
+  },
+  {
+    "profiles": 1,
+    "sketch": 39
+  },
+  {
+    "bodies": [
+      "Reconstructed"
+    ],
+    "changed_bodies": [
+      "Reconstructed"
+    ],
+    "created_bodies": [],
+    "feature": 40,
+    "ms": 284.785377,
+    "name": "Extrude14",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "attachment": "fixed",
+    "created": {
+      "constraints": [],
+      "curves": [],
+      "dimensions": [],
+      "points": []
+    },
+    "name": "d1_Hub75FrameCouplerMiddle__middle seam guide slice 10",
+    "projected": null,
+    "sketch": 41,
+    "sketching_view": 1
+  },
+  {
+    "constraints": [],
+    "created": {
+      "constraints": [],
+      "curves": [
+        "a1"
+      ],
+      "dimensions": [],
+      "points": [
+        "a1.center",
+        "a1.start",
+        "a1.end"
+      ]
+    },
+    "curves": [
+      "a1"
+    ],
+    "sketch": {
+      "dof": 5,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k1"
+    ],
+    "created": {
+      "constraints": [
+        "k1"
+      ],
+      "curves": [
+        "l1"
+      ],
+      "dimensions": [],
+      "points": [
+        "l1.start",
+        "l1.end"
+      ]
+    },
+    "curves": [
+      "l1"
+    ],
+    "sketch": {
+      "dof": 7,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k2"
+    ],
+    "created": {
+      "constraints": [
+        "k2"
+      ],
+      "curves": [
+        "a2"
+      ],
+      "dimensions": [],
+      "points": [
+        "a2.center",
+        "a2.start",
+        "a2.end"
+      ]
+    },
+    "curves": [
+      "a2"
+    ],
+    "sketch": {
+      "dof": 10,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k3"
+    ],
+    "created": {
+      "constraints": [
+        "k3"
+      ],
+      "curves": [
+        "l2"
+      ],
+      "dimensions": [],
+      "points": [
+        "l2.start",
+        "l2.end"
+      ]
+    },
+    "curves": [
+      "l2"
+    ],
+    "sketch": {
+      "dof": 12,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k4"
+    ],
+    "created": {
+      "constraints": [
+        "k4"
+      ],
+      "curves": [
+        "a3"
+      ],
+      "dimensions": [],
+      "points": [
+        "a3.center",
+        "a3.start",
+        "a3.end"
+      ]
+    },
+    "curves": [
+      "a3"
+    ],
+    "sketch": {
+      "dof": 15,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k5"
+    ],
+    "created": {
+      "constraints": [
+        "k5"
+      ],
+      "curves": [
+        "l3"
+      ],
+      "dimensions": [],
+      "points": [
+        "l3.start",
+        "l3.end"
+      ]
+    },
+    "curves": [
+      "l3"
+    ],
+    "sketch": {
+      "dof": 17,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k6"
+    ],
+    "created": {
+      "constraints": [
+        "k6"
+      ],
+      "curves": [
+        "a4"
+      ],
+      "dimensions": [],
+      "points": [
+        "a4.center",
+        "a4.start",
+        "a4.end"
+      ]
+    },
+    "curves": [
+      "a4"
+    ],
+    "sketch": {
+      "dof": 20,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k7",
+      "k8"
+    ],
+    "created": {
+      "constraints": [
+        "k7",
+        "k8"
+      ],
+      "curves": [
+        "l4"
+      ],
+      "dimensions": [],
+      "points": [
+        "l4.start",
+        "l4.end"
+      ]
+    },
+    "curves": [
+      "l4"
+    ],
+    "sketch": {
+      "dof": 20,
+      "solved": true
+    }
+  },
+  {
+    "profiles": 1,
+    "sketch": 41
+  },
+  {
+    "bodies": [
+      "Reconstructed"
+    ],
+    "changed_bodies": [
+      "Reconstructed"
+    ],
+    "created_bodies": [],
+    "feature": 42,
+    "ms": 262.180935,
+    "name": "Extrude15",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "attachment": "fixed",
+    "created": {
+      "constraints": [],
+      "curves": [],
+      "dimensions": [],
+      "points": []
+    },
+    "name": "d1_Hub75FrameCouplerMiddle__middle seam guide slice 11",
+    "projected": null,
+    "sketch": 43,
+    "sketching_view": 1
+  },
+  {
+    "constraints": [],
+    "created": {
+      "constraints": [],
+      "curves": [
+        "a1"
+      ],
+      "dimensions": [],
+      "points": [
+        "a1.center",
+        "a1.start",
+        "a1.end"
+      ]
+    },
+    "curves": [
+      "a1"
+    ],
+    "sketch": {
+      "dof": 5,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k1"
+    ],
+    "created": {
+      "constraints": [
+        "k1"
+      ],
+      "curves": [
+        "l1"
+      ],
+      "dimensions": [],
+      "points": [
+        "l1.start",
+        "l1.end"
+      ]
+    },
+    "curves": [
+      "l1"
+    ],
+    "sketch": {
+      "dof": 7,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k2"
+    ],
+    "created": {
+      "constraints": [
+        "k2"
+      ],
+      "curves": [
+        "a2"
+      ],
+      "dimensions": [],
+      "points": [
+        "a2.center",
+        "a2.start",
+        "a2.end"
+      ]
+    },
+    "curves": [
+      "a2"
+    ],
+    "sketch": {
+      "dof": 10,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k3"
+    ],
+    "created": {
+      "constraints": [
+        "k3"
+      ],
+      "curves": [
+        "l2"
+      ],
+      "dimensions": [],
+      "points": [
+        "l2.start",
+        "l2.end"
+      ]
+    },
+    "curves": [
+      "l2"
+    ],
+    "sketch": {
+      "dof": 12,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k4"
+    ],
+    "created": {
+      "constraints": [
+        "k4"
+      ],
+      "curves": [
+        "a3"
+      ],
+      "dimensions": [],
+      "points": [
+        "a3.center",
+        "a3.start",
+        "a3.end"
+      ]
+    },
+    "curves": [
+      "a3"
+    ],
+    "sketch": {
+      "dof": 15,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k5"
+    ],
+    "created": {
+      "constraints": [
+        "k5"
+      ],
+      "curves": [
+        "l3"
+      ],
+      "dimensions": [],
+      "points": [
+        "l3.start",
+        "l3.end"
+      ]
+    },
+    "curves": [
+      "l3"
+    ],
+    "sketch": {
+      "dof": 17,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k6"
+    ],
+    "created": {
+      "constraints": [
+        "k6"
+      ],
+      "curves": [
+        "a4"
+      ],
+      "dimensions": [],
+      "points": [
+        "a4.center",
+        "a4.start",
+        "a4.end"
+      ]
+    },
+    "curves": [
+      "a4"
+    ],
+    "sketch": {
+      "dof": 20,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k7",
+      "k8"
+    ],
+    "created": {
+      "constraints": [
+        "k7",
+        "k8"
+      ],
+      "curves": [
+        "l4"
+      ],
+      "dimensions": [],
+      "points": [
+        "l4.start",
+        "l4.end"
+      ]
+    },
+    "curves": [
+      "l4"
+    ],
+    "sketch": {
+      "dof": 20,
+      "solved": true
+    }
+  },
+  {
+    "profiles": 1,
+    "sketch": 43
+  },
+  {
+    "bodies": [
+      "Reconstructed"
+    ],
+    "changed_bodies": [
+      "Reconstructed"
+    ],
+    "created_bodies": [],
+    "feature": 44,
+    "ms": 282.83147199999996,
+    "name": "Extrude16",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "attachment": "fixed",
+    "created": {
+      "constraints": [],
+      "curves": [],
+      "dimensions": [],
+      "points": []
+    },
+    "name": "d1_Hub75FrameCouplerMiddle__middle seam guide slice 12",
+    "projected": null,
+    "sketch": 45,
+    "sketching_view": 1
+  },
+  {
+    "constraints": [],
+    "created": {
+      "constraints": [],
+      "curves": [
+        "a1"
+      ],
+      "dimensions": [],
+      "points": [
+        "a1.center",
+        "a1.start",
+        "a1.end"
+      ]
+    },
+    "curves": [
+      "a1"
+    ],
+    "sketch": {
+      "dof": 5,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k1"
+    ],
+    "created": {
+      "constraints": [
+        "k1"
+      ],
+      "curves": [
+        "l1"
+      ],
+      "dimensions": [],
+      "points": [
+        "l1.start",
+        "l1.end"
+      ]
+    },
+    "curves": [
+      "l1"
+    ],
+    "sketch": {
+      "dof": 7,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k2"
+    ],
+    "created": {
+      "constraints": [
+        "k2"
+      ],
+      "curves": [
+        "a2"
+      ],
+      "dimensions": [],
+      "points": [
+        "a2.center",
+        "a2.start",
+        "a2.end"
+      ]
+    },
+    "curves": [
+      "a2"
+    ],
+    "sketch": {
+      "dof": 10,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k3"
+    ],
+    "created": {
+      "constraints": [
+        "k3"
+      ],
+      "curves": [
+        "l2"
+      ],
+      "dimensions": [],
+      "points": [
+        "l2.start",
+        "l2.end"
+      ]
+    },
+    "curves": [
+      "l2"
+    ],
+    "sketch": {
+      "dof": 12,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k4"
+    ],
+    "created": {
+      "constraints": [
+        "k4"
+      ],
+      "curves": [
+        "a3"
+      ],
+      "dimensions": [],
+      "points": [
+        "a3.center",
+        "a3.start",
+        "a3.end"
+      ]
+    },
+    "curves": [
+      "a3"
+    ],
+    "sketch": {
+      "dof": 15,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k5"
+    ],
+    "created": {
+      "constraints": [
+        "k5"
+      ],
+      "curves": [
+        "l3"
+      ],
+      "dimensions": [],
+      "points": [
+        "l3.start",
+        "l3.end"
+      ]
+    },
+    "curves": [
+      "l3"
+    ],
+    "sketch": {
+      "dof": 17,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k6"
+    ],
+    "created": {
+      "constraints": [
+        "k6"
+      ],
+      "curves": [
+        "a4"
+      ],
+      "dimensions": [],
+      "points": [
+        "a4.center",
+        "a4.start",
+        "a4.end"
+      ]
+    },
+    "curves": [
+      "a4"
+    ],
+    "sketch": {
+      "dof": 20,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k7",
+      "k8"
+    ],
+    "created": {
+      "constraints": [
+        "k7",
+        "k8"
+      ],
+      "curves": [
+        "l4"
+      ],
+      "dimensions": [],
+      "points": [
+        "l4.start",
+        "l4.end"
+      ]
+    },
+    "curves": [
+      "l4"
+    ],
+    "sketch": {
+      "dof": 20,
+      "solved": true
+    }
+  },
+  {
+    "profiles": 1,
+    "sketch": 45
+  },
+  {
+    "bodies": [
+      "Reconstructed"
+    ],
+    "changed_bodies": [
+      "Reconstructed"
+    ],
+    "created_bodies": [],
+    "feature": 46,
+    "ms": 275.735279,
+    "name": "Extrude17",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "attachment": "fixed",
+    "created": {
+      "constraints": [],
+      "curves": [],
+      "dimensions": [],
+      "points": []
+    },
+    "name": "d1_Hub75FrameCouplerMiddle__middle seam guide slice 13",
+    "projected": null,
+    "sketch": 47,
+    "sketching_view": 1
+  },
+  {
+    "constraints": [],
+    "created": {
+      "constraints": [],
+      "curves": [
+        "a1"
+      ],
+      "dimensions": [],
+      "points": [
+        "a1.center",
+        "a1.start",
+        "a1.end"
+      ]
+    },
+    "curves": [
+      "a1"
+    ],
+    "sketch": {
+      "dof": 5,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k1"
+    ],
+    "created": {
+      "constraints": [
+        "k1"
+      ],
+      "curves": [
+        "l1"
+      ],
+      "dimensions": [],
+      "points": [
+        "l1.start",
+        "l1.end"
+      ]
+    },
+    "curves": [
+      "l1"
+    ],
+    "sketch": {
+      "dof": 7,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k2"
+    ],
+    "created": {
+      "constraints": [
+        "k2"
+      ],
+      "curves": [
+        "a2"
+      ],
+      "dimensions": [],
+      "points": [
+        "a2.center",
+        "a2.start",
+        "a2.end"
+      ]
+    },
+    "curves": [
+      "a2"
+    ],
+    "sketch": {
+      "dof": 10,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k3"
+    ],
+    "created": {
+      "constraints": [
+        "k3"
+      ],
+      "curves": [
+        "l2"
+      ],
+      "dimensions": [],
+      "points": [
+        "l2.start",
+        "l2.end"
+      ]
+    },
+    "curves": [
+      "l2"
+    ],
+    "sketch": {
+      "dof": 12,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k4"
+    ],
+    "created": {
+      "constraints": [
+        "k4"
+      ],
+      "curves": [
+        "a3"
+      ],
+      "dimensions": [],
+      "points": [
+        "a3.center",
+        "a3.start",
+        "a3.end"
+      ]
+    },
+    "curves": [
+      "a3"
+    ],
+    "sketch": {
+      "dof": 15,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k5"
+    ],
+    "created": {
+      "constraints": [
+        "k5"
+      ],
+      "curves": [
+        "l3"
+      ],
+      "dimensions": [],
+      "points": [
+        "l3.start",
+        "l3.end"
+      ]
+    },
+    "curves": [
+      "l3"
+    ],
+    "sketch": {
+      "dof": 17,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k6"
+    ],
+    "created": {
+      "constraints": [
+        "k6"
+      ],
+      "curves": [
+        "a4"
+      ],
+      "dimensions": [],
+      "points": [
+        "a4.center",
+        "a4.start",
+        "a4.end"
+      ]
+    },
+    "curves": [
+      "a4"
+    ],
+    "sketch": {
+      "dof": 20,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k7",
+      "k8"
+    ],
+    "created": {
+      "constraints": [
+        "k7",
+        "k8"
+      ],
+      "curves": [
+        "l4"
+      ],
+      "dimensions": [],
+      "points": [
+        "l4.start",
+        "l4.end"
+      ]
+    },
+    "curves": [
+      "l4"
+    ],
+    "sketch": {
+      "dof": 20,
+      "solved": true
+    }
+  },
+  {
+    "profiles": 1,
+    "sketch": 47
+  },
+  {
+    "bodies": [
+      "Reconstructed"
+    ],
+    "changed_bodies": [
+      "Reconstructed"
+    ],
+    "created_bodies": [],
+    "feature": 48,
+    "ms": 285.49935,
+    "name": "Extrude18",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "attachment": "fixed",
+    "created": {
+      "constraints": [],
+      "curves": [],
+      "dimensions": [],
+      "points": []
+    },
+    "name": "d1_Hub75FrameCouplerMiddle__middle seam guide slice 14",
+    "projected": null,
+    "sketch": 49,
+    "sketching_view": 1
+  },
+  {
+    "constraints": [],
+    "created": {
+      "constraints": [],
+      "curves": [
+        "a1"
+      ],
+      "dimensions": [],
+      "points": [
+        "a1.center",
+        "a1.start",
+        "a1.end"
+      ]
+    },
+    "curves": [
+      "a1"
+    ],
+    "sketch": {
+      "dof": 5,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k1"
+    ],
+    "created": {
+      "constraints": [
+        "k1"
+      ],
+      "curves": [
+        "l1"
+      ],
+      "dimensions": [],
+      "points": [
+        "l1.start",
+        "l1.end"
+      ]
+    },
+    "curves": [
+      "l1"
+    ],
+    "sketch": {
+      "dof": 7,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k2"
+    ],
+    "created": {
+      "constraints": [
+        "k2"
+      ],
+      "curves": [
+        "a2"
+      ],
+      "dimensions": [],
+      "points": [
+        "a2.center",
+        "a2.start",
+        "a2.end"
+      ]
+    },
+    "curves": [
+      "a2"
+    ],
+    "sketch": {
+      "dof": 10,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k3"
+    ],
+    "created": {
+      "constraints": [
+        "k3"
+      ],
+      "curves": [
+        "l2"
+      ],
+      "dimensions": [],
+      "points": [
+        "l2.start",
+        "l2.end"
+      ]
+    },
+    "curves": [
+      "l2"
+    ],
+    "sketch": {
+      "dof": 12,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k4"
+    ],
+    "created": {
+      "constraints": [
+        "k4"
+      ],
+      "curves": [
+        "a3"
+      ],
+      "dimensions": [],
+      "points": [
+        "a3.center",
+        "a3.start",
+        "a3.end"
+      ]
+    },
+    "curves": [
+      "a3"
+    ],
+    "sketch": {
+      "dof": 15,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k5"
+    ],
+    "created": {
+      "constraints": [
+        "k5"
+      ],
+      "curves": [
+        "l3"
+      ],
+      "dimensions": [],
+      "points": [
+        "l3.start",
+        "l3.end"
+      ]
+    },
+    "curves": [
+      "l3"
+    ],
+    "sketch": {
+      "dof": 17,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k6"
+    ],
+    "created": {
+      "constraints": [
+        "k6"
+      ],
+      "curves": [
+        "a4"
+      ],
+      "dimensions": [],
+      "points": [
+        "a4.center",
+        "a4.start",
+        "a4.end"
+      ]
+    },
+    "curves": [
+      "a4"
+    ],
+    "sketch": {
+      "dof": 20,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k7",
+      "k8"
+    ],
+    "created": {
+      "constraints": [
+        "k7",
+        "k8"
+      ],
+      "curves": [
+        "l4"
+      ],
+      "dimensions": [],
+      "points": [
+        "l4.start",
+        "l4.end"
+      ]
+    },
+    "curves": [
+      "l4"
+    ],
+    "sketch": {
+      "dof": 20,
+      "solved": true
+    }
+  },
+  {
+    "profiles": 1,
+    "sketch": 49
+  },
+  {
+    "bodies": [
+      "Reconstructed"
+    ],
+    "changed_bodies": [
+      "Reconstructed"
+    ],
+    "created_bodies": [],
+    "feature": 50,
+    "ms": 290.401395,
+    "name": "Extrude19",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "attachment": "fixed",
+    "created": {
+      "constraints": [],
+      "curves": [],
+      "dimensions": [],
+      "points": []
+    },
+    "name": "d1_Hub75FrameCouplerMiddle__middle seam guide slice 15",
+    "projected": null,
+    "sketch": 51,
+    "sketching_view": 1
+  },
+  {
+    "constraints": [],
+    "created": {
+      "constraints": [],
+      "curves": [
+        "a1"
+      ],
+      "dimensions": [],
+      "points": [
+        "a1.center",
+        "a1.start",
+        "a1.end"
+      ]
+    },
+    "curves": [
+      "a1"
+    ],
+    "sketch": {
+      "dof": 5,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k1"
+    ],
+    "created": {
+      "constraints": [
+        "k1"
+      ],
+      "curves": [
+        "l1"
+      ],
+      "dimensions": [],
+      "points": [
+        "l1.start",
+        "l1.end"
+      ]
+    },
+    "curves": [
+      "l1"
+    ],
+    "sketch": {
+      "dof": 7,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k2"
+    ],
+    "created": {
+      "constraints": [
+        "k2"
+      ],
+      "curves": [
+        "a2"
+      ],
+      "dimensions": [],
+      "points": [
+        "a2.center",
+        "a2.start",
+        "a2.end"
+      ]
+    },
+    "curves": [
+      "a2"
+    ],
+    "sketch": {
+      "dof": 10,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k3"
+    ],
+    "created": {
+      "constraints": [
+        "k3"
+      ],
+      "curves": [
+        "l2"
+      ],
+      "dimensions": [],
+      "points": [
+        "l2.start",
+        "l2.end"
+      ]
+    },
+    "curves": [
+      "l2"
+    ],
+    "sketch": {
+      "dof": 12,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k4"
+    ],
+    "created": {
+      "constraints": [
+        "k4"
+      ],
+      "curves": [
+        "a3"
+      ],
+      "dimensions": [],
+      "points": [
+        "a3.center",
+        "a3.start",
+        "a3.end"
+      ]
+    },
+    "curves": [
+      "a3"
+    ],
+    "sketch": {
+      "dof": 15,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k5"
+    ],
+    "created": {
+      "constraints": [
+        "k5"
+      ],
+      "curves": [
+        "l3"
+      ],
+      "dimensions": [],
+      "points": [
+        "l3.start",
+        "l3.end"
+      ]
+    },
+    "curves": [
+      "l3"
+    ],
+    "sketch": {
+      "dof": 17,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k6"
+    ],
+    "created": {
+      "constraints": [
+        "k6"
+      ],
+      "curves": [
+        "a4"
+      ],
+      "dimensions": [],
+      "points": [
+        "a4.center",
+        "a4.start",
+        "a4.end"
+      ]
+    },
+    "curves": [
+      "a4"
+    ],
+    "sketch": {
+      "dof": 20,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k7",
+      "k8"
+    ],
+    "created": {
+      "constraints": [
+        "k7",
+        "k8"
+      ],
+      "curves": [
+        "l4"
+      ],
+      "dimensions": [],
+      "points": [
+        "l4.start",
+        "l4.end"
+      ]
+    },
+    "curves": [
+      "l4"
+    ],
+    "sketch": {
+      "dof": 20,
+      "solved": true
+    }
+  },
+  {
+    "profiles": 1,
+    "sketch": 51
+  },
+  {
+    "bodies": [
+      "Reconstructed"
+    ],
+    "changed_bodies": [
+      "Reconstructed"
+    ],
+    "created_bodies": [],
+    "feature": 52,
+    "ms": 295.641889,
+    "name": "Extrude20",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "attachment": "fixed",
+    "created": {
+      "constraints": [],
+      "curves": [],
+      "dimensions": [],
+      "points": []
+    },
+    "name": "d1_Hub75FrameCouplerMiddle__middle seam guide slice 16",
+    "projected": null,
+    "sketch": 53,
+    "sketching_view": 1
+  },
+  {
+    "constraints": [],
+    "created": {
+      "constraints": [],
+      "curves": [
+        "a1"
+      ],
+      "dimensions": [],
+      "points": [
+        "a1.center",
+        "a1.start",
+        "a1.end"
+      ]
+    },
+    "curves": [
+      "a1"
+    ],
+    "sketch": {
+      "dof": 5,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k1"
+    ],
+    "created": {
+      "constraints": [
+        "k1"
+      ],
+      "curves": [
+        "l1"
+      ],
+      "dimensions": [],
+      "points": [
+        "l1.start",
+        "l1.end"
+      ]
+    },
+    "curves": [
+      "l1"
+    ],
+    "sketch": {
+      "dof": 7,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k2"
+    ],
+    "created": {
+      "constraints": [
+        "k2"
+      ],
+      "curves": [
+        "a2"
+      ],
+      "dimensions": [],
+      "points": [
+        "a2.center",
+        "a2.start",
+        "a2.end"
+      ]
+    },
+    "curves": [
+      "a2"
+    ],
+    "sketch": {
+      "dof": 10,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k3"
+    ],
+    "created": {
+      "constraints": [
+        "k3"
+      ],
+      "curves": [
+        "l2"
+      ],
+      "dimensions": [],
+      "points": [
+        "l2.start",
+        "l2.end"
+      ]
+    },
+    "curves": [
+      "l2"
+    ],
+    "sketch": {
+      "dof": 12,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k4"
+    ],
+    "created": {
+      "constraints": [
+        "k4"
+      ],
+      "curves": [
+        "a3"
+      ],
+      "dimensions": [],
+      "points": [
+        "a3.center",
+        "a3.start",
+        "a3.end"
+      ]
+    },
+    "curves": [
+      "a3"
+    ],
+    "sketch": {
+      "dof": 15,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k5"
+    ],
+    "created": {
+      "constraints": [
+        "k5"
+      ],
+      "curves": [
+        "l3"
+      ],
+      "dimensions": [],
+      "points": [
+        "l3.start",
+        "l3.end"
+      ]
+    },
+    "curves": [
+      "l3"
+    ],
+    "sketch": {
+      "dof": 17,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k6"
+    ],
+    "created": {
+      "constraints": [
+        "k6"
+      ],
+      "curves": [
+        "a4"
+      ],
+      "dimensions": [],
+      "points": [
+        "a4.center",
+        "a4.start",
+        "a4.end"
+      ]
+    },
+    "curves": [
+      "a4"
+    ],
+    "sketch": {
+      "dof": 20,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k7",
+      "k8"
+    ],
+    "created": {
+      "constraints": [
+        "k7",
+        "k8"
+      ],
+      "curves": [
+        "l4"
+      ],
+      "dimensions": [],
+      "points": [
+        "l4.start",
+        "l4.end"
+      ]
+    },
+    "curves": [
+      "l4"
+    ],
+    "sketch": {
+      "dof": 20,
+      "solved": true
+    }
+  },
+  {
+    "profiles": 1,
+    "sketch": 53
+  },
+  {
+    "bodies": [
+      "Reconstructed"
+    ],
+    "changed_bodies": [
+      "Reconstructed"
+    ],
+    "created_bodies": [],
+    "feature": 54,
+    "ms": 252.250839,
+    "name": "Extrude21",
+    "removed_bodies": [],
+    "warning": null
+  }
+]
