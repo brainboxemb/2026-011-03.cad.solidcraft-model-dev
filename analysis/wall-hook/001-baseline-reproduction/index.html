@@ -1,0 +1,816 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr"><head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="robots" content="index, follow" />
+  <link rel="icon shortcut" href="/2026-011-03.cad.solidcraft-model-dev/favicon.ico" sizes="32x32" />
+<link rel="icon" href="/2026-011-03.cad.solidcraft-model-dev/favicon.svg" type="image/svg+xml" id="favicon-svg" />
+<link rel="icon" href="/2026-011-03.cad.solidcraft-model-dev/favicon-16x16.png" type="image/png" sizes="16x16" />
+<link rel="icon" href="/2026-011-03.cad.solidcraft-model-dev/favicon-32x32.png" type="image/png" sizes="32x32" />
+<link rel="apple-touch-icon" href="/2026-011-03.cad.solidcraft-model-dev/apple-touch-icon.png" sizes="180x180" />
+<link fetchpriority="low" href="/2026-011-03.cad.solidcraft-model-dev/site.webmanifest" rel="manifest" />
+<title>Forge reproduction – CAD Analyzer</title>
+  <meta name="description" content="Back to full analysis
+Status: pass — complete
+Native measurement and history screening, not exact BREP equivalence
+Original Reconstructed Native previews are independently framed; the images are not the verification.
+model.py model.sc compiled.json mapping.json replay-log.json results.json snapshot.json comparison.json reproduction.json Native measurement and history checks Check Result body count Pass closed Pass bounds Pass volume_mm3 Pass area_mm2 Pass center_of_mass Pass face types Pass ordered feature types Pass native warning inventory Pass kernel shell count Pass Generated Forge model &#34;&#34;&#34;Generated from native evidence; independent editable feature values, not recovered design intent.&#34;&#34;&#34; from scpf import Sketch, Polygon2D, Cylinder, Cone, Anchor, Axis, Hole, CountersinkHole class Reconstructed: f4_distance = 15.0 f5_radius = 2.0 f7_distance = 15.0 f8_radius = 2.0 f9_radius = 8.0 f9_height = 26.0 f10_distance = 1.5 f11_diameter = 4.2 f11_depth = 6.0 f11_countersink_diameter = 6.2 f11_countersink_angle = 90.0 f12_diameter = 4.2 f12_depth = 6.0 f12_countersink_diameter = 4.8 f12_countersink_angle = 90.0 f13_diameter = 4.2 f13_depth = 6.0 f13_countersink_diameter = 6.2 f13_countersink_angle = 90.0 f14_diameter = 4.2 f14_depth = 6.0 f14_countersink_diameter = 4.8 f14_countersink_angle = 90.0 def build(self): # Native feature 3: Sketch with Sketch(name=&#39;d1_WallHook__Sharp hook side profile&#39;, plane=&#39;XZ&#39;) as s3: s3.add(Polygon2D([(0.0, 0.0), (6.0, -0.0), (32.0, -26.0), (32.0, -42.0), (26.0, -42.0), (26.0, -32.0), (6.0, -32.0), (6.0, -57.0), (0.0, -57.0)], plane=&#39;XZ&#39;)) # Native feature 4: ExtrudeFeature body = s3.extrude(self.f4_distance, sym=True) # Native feature 5: FilletFeature body = body.fillet(self.f5_radius, edges=[(0.0, 0.0, 0.0), (6.0, 0.0, 0.0), (32.0, 0.0, 26.0), (32.0, 0.0, 42.0), (26.0, 0.0, 42.0), (26.0, 0.0, 32.0), (6.0, 0.0, 32.0), (6.0, 0.0, 57.0), (0.0, 0.0, 57.0)]) # Native feature 6: Sketch with Sketch(name=&#39;d1_WallHook__Sharp triangular gusset window&#39;, plane=&#39;XZ&#39;) as s6: s6.add(Polygon2D([(6.0, -8.485281374238571), (23.51471862576143, -26.0), (6.0, -26.0)], plane=&#39;XZ&#39;)) # Native feature 7: ExtrudeFeature body = body - s6.extrude(self.f7_distance, sym=True) # Native feature 8: FilletFeature body = body.fillet(self.f8_radius, edges=[(6.0, 0.0, 8.485281374238571), (23.51471862576143, 0.0, 26.0), (6.0, 0.0, 26.0)]) # Native feature 9: CylinderFeature f9 = Cylinder(d=self.f9_radius, h=self.f9_height, axis=Axis.X).at(6.0, 0.0, 17.0, anchor=Anchor.LEFT) body = body - f9 # Native feature 10: ChamferFeature body = body.chamfer(self.f10_distance, edges=[(20.53405056603781, -7.5, 24.76536686473018), (6.585786437626903, -7.5, 25.414213562373096), (7.23463313526982, -7.5, 11.465949433962187), (25.414213562373096, -7.5, 32.58578643762691), (6.585786437626907, -7.5, 32.58578643762691), (6.0, -7.5, 44.5), (5.4142135623731, -7.5, 56.4142135623731), (3.0, -7.5, 57.0), (0.5857864376269004, -7.5, 56.4142135623731), (0.0, -7.5, 28.5), (0.585786437626905, -7.5, 0.5857864376269051), (3.585786437626905, -7.5, 0.0), (5.936939739983989, -7.500000000000001, 0.15224093497742663), (19.0, -7.5, 13.0), (31.847759065022572, -7.500000000000001, 26.063060260016012), (32.0, -7.5, 33.41421356237309), (31.414213562373092, -7.5, 41.41421356237309), (29.0, -7.5, 42.0), (26.58578643762691, -7.5, 41.41421356237309), (26.0, -7.5, 37.0), (16.0, -7.5, 32.0), (13.343145750507619, -7.5, 26.0), (14.757359312880716, -7.5, 17.242640687119287), (6.0, -7.5, 18.656854249492383), (20.53405056603781, 7.5, 24.76536686473018), (6.585786437626903, 7.5, 25.414213562373096), (7.23463313526982, 7.499999999999998, 11.465949433962187), (25.414213562373096, 7.5, 32.58578643762691), (6.585786437626907, 7.5, 32.58578643762691), (16.0, 7.5, 32.0), (26.0, 7.5, 37.0), (26.58578643762691, 7.5, 41.41421356237309), (29.0, 7.5, 42.0), (31.414213562373092, 7.5, 41.41421356237309), (32.0, 7.5, 33.41421356237309), (31.847759065022572, 7.499999999999999, 26.063060260016012), (19.0, 7.5, 13.0), (5.936939739983989, 7.500000000000001, 0.15224093497742708), (3.585786437626905, 7.5, 0.0), (0.585786437626905, 7.5, 0.585786437626905), (0.0, 7.5, 28.5), (0.5857864376269004, 7.5, 56.4142135623731), (3.0, 7.5, 57.0), (5.4142135623731, 7.5, 56.4142135623731), (6.0, 7.5, 44.5), (6.0, 7.5, 18.656854249492383), (14.757359312880716, 7.5, 17.242640687119287), (13.343145750507619, 7.5, 26.0)]) # Native feature 11: HoleFeature body = body - CountersinkHole(d=self.f11_diameter, depth=self.f11_depth, direction=(-1.0, 0.0, 0.0), countersink_d=self.f11_countersink_diameter, countersink_angle=self.f11_countersink_angle).at(6.0, 0.0, 47.0) # Native feature 12: HoleFeature body = body - CountersinkHole(d=self.f12_diameter, depth=self.f12_depth, direction=(1.0, 0.0, 0.0), countersink_d=self.f12_countersink_diameter, countersink_angle=self.f12_countersink_angle).at(0.0, 0.0, 47.0) # Native feature 13: HoleFeature body = body - CountersinkHole(d=self.f13_diameter, depth=self.f13_depth, direction=(-1.0, 0.0, 0.0), countersink_d=self.f13_countersink_diameter, countersink_angle=self.f13_countersink_angle).at(6.0, 0.0, 17.0) # Native feature 14: HoleFeature body = body - CountersinkHole(d=self.f14_diameter, depth=self.f14_depth, direction=(1.0, 0.0, 0.0), countersink_d=self.f14_countersink_diameter, countersink_angle=self.f14_countersink_angle).at(0.0, 0.0, 17.0) return body Reconstructed() Limits This is deterministic reproduction of supported native history, not recovery of original design intent. The sampled surface comparison from the experiment is not yet part of this integration." /><link rel="canonical" href="https://brainboxemb.github.io/2026-011-03.cad.solidcraft-model-dev/analysis/wall-hook/001-baseline-reproduction/" itemprop="url" />
+
+<meta property="og:title" content="Forge reproduction">
+<meta
+  property="og:description"
+  content="
+    
+      Back to full analysis
+Status: pass — complete
+Native measurement and history screening, not exact BREP equivalence
+
+	
+			
+					Original
+					Reconstructed
+			
+	
+	
+			
+					
+					
+			
+	
+
+Native previews are independently framed; the images are not the verification.
+
+model.py
+model.sc
+compiled.json
+mapping.json
+replay-log.json
+results.json
+snapshot.json
+comparison.json
+reproduction.json
+
+Native measurement and history checks
+    
+	
+			
+					Check
+					Result
+			
+	
+	
+			
+					body count
+					Pass
+			
+			
+					closed
+					Pass
+			
+			
+					bounds
+					Pass
+			
+			
+					volume_mm3
+					Pass
+			
+			
+					area_mm2
+					Pass
+			
+			
+					center_of_mass
+					Pass
+			
+			
+					face types
+					Pass
+			
+			
+					ordered feature types
+					Pass
+			
+			
+					native warning inventory
+					Pass
+			
+			
+					kernel shell count
+					Pass
+			
+	
+
+Generated Forge model
+    
+
+&#34;&#34;&#34;Generated from native evidence; independent editable feature values, not recovered design intent.&#34;&#34;&#34;
+from scpf import Sketch, Polygon2D, Cylinder, Cone, Anchor, Axis, Hole, CountersinkHole
+
+class Reconstructed:
+    f4_distance = 15.0
+    f5_radius = 2.0
+    f7_distance = 15.0
+    f8_radius = 2.0
+    f9_radius = 8.0
+    f9_height = 26.0
+    f10_distance = 1.5
+    f11_diameter = 4.2
+    f11_depth = 6.0
+    f11_countersink_diameter = 6.2
+    f11_countersink_angle = 90.0
+    f12_diameter = 4.2
+    f12_depth = 6.0
+    f12_countersink_diameter = 4.8
+    f12_countersink_angle = 90.0
+    f13_diameter = 4.2
+    f13_depth = 6.0
+    f13_countersink_diameter = 6.2
+    f13_countersink_angle = 90.0
+    f14_diameter = 4.2
+    f14_depth = 6.0
+    f14_countersink_diameter = 4.8
+    f14_countersink_angle = 90.0
+
+    def build(self):
+        # Native feature 3: Sketch
+        with Sketch(name=&#39;d1_WallHook__Sharp hook side profile&#39;, plane=&#39;XZ&#39;) as s3:
+            s3.add(Polygon2D([(0.0, 0.0), (6.0, -0.0), (32.0, -26.0), (32.0, -42.0), (26.0, -42.0), (26.0, -32.0), (6.0, -32.0), (6.0, -57.0), (0.0, -57.0)], plane=&#39;XZ&#39;))
+        # Native feature 4: ExtrudeFeature
+        body = s3.extrude(self.f4_distance, sym=True)
+        # Native feature 5: FilletFeature
+        body = body.fillet(self.f5_radius, edges=[(0.0, 0.0, 0.0), (6.0, 0.0, 0.0), (32.0, 0.0, 26.0), (32.0, 0.0, 42.0), (26.0, 0.0, 42.0), (26.0, 0.0, 32.0), (6.0, 0.0, 32.0), (6.0, 0.0, 57.0), (0.0, 0.0, 57.0)])
+        # Native feature 6: Sketch
+        with Sketch(name=&#39;d1_WallHook__Sharp triangular gusset window&#39;, plane=&#39;XZ&#39;) as s6:
+            s6.add(Polygon2D([(6.0, -8.485281374238571), (23.51471862576143, -26.0), (6.0, -26.0)], plane=&#39;XZ&#39;))
+        # Native feature 7: ExtrudeFeature
+        body = body - s6.extrude(self.f7_distance, sym=True)
+        # Native feature 8: FilletFeature
+        body = body.fillet(self.f8_radius, edges=[(6.0, 0.0, 8.485281374238571), (23.51471862576143, 0.0, 26.0), (6.0, 0.0, 26.0)])
+        # Native feature 9: CylinderFeature
+        f9 = Cylinder(d=self.f9_radius, h=self.f9_height, axis=Axis.X).at(6.0, 0.0, 17.0, anchor=Anchor.LEFT)
+        body = body - f9
+        # Native feature 10: ChamferFeature
+        body = body.chamfer(self.f10_distance, edges=[(20.53405056603781, -7.5, 24.76536686473018), (6.585786437626903, -7.5, 25.414213562373096), (7.23463313526982, -7.5, 11.465949433962187), (25.414213562373096, -7.5, 32.58578643762691), (6.585786437626907, -7.5, 32.58578643762691), (6.0, -7.5, 44.5), (5.4142135623731, -7.5, 56.4142135623731), (3.0, -7.5, 57.0), (0.5857864376269004, -7.5, 56.4142135623731), (0.0, -7.5, 28.5), (0.585786437626905, -7.5, 0.5857864376269051), (3.585786437626905, -7.5, 0.0), (5.936939739983989, -7.500000000000001, 0.15224093497742663), (19.0, -7.5, 13.0), (31.847759065022572, -7.500000000000001, 26.063060260016012), (32.0, -7.5, 33.41421356237309), (31.414213562373092, -7.5, 41.41421356237309), (29.0, -7.5, 42.0), (26.58578643762691, -7.5, 41.41421356237309), (26.0, -7.5, 37.0), (16.0, -7.5, 32.0), (13.343145750507619, -7.5, 26.0), (14.757359312880716, -7.5, 17.242640687119287), (6.0, -7.5, 18.656854249492383), (20.53405056603781, 7.5, 24.76536686473018), (6.585786437626903, 7.5, 25.414213562373096), (7.23463313526982, 7.499999999999998, 11.465949433962187), (25.414213562373096, 7.5, 32.58578643762691), (6.585786437626907, 7.5, 32.58578643762691), (16.0, 7.5, 32.0), (26.0, 7.5, 37.0), (26.58578643762691, 7.5, 41.41421356237309), (29.0, 7.5, 42.0), (31.414213562373092, 7.5, 41.41421356237309), (32.0, 7.5, 33.41421356237309), (31.847759065022572, 7.499999999999999, 26.063060260016012), (19.0, 7.5, 13.0), (5.936939739983989, 7.500000000000001, 0.15224093497742708), (3.585786437626905, 7.5, 0.0), (0.585786437626905, 7.5, 0.585786437626905), (0.0, 7.5, 28.5), (0.5857864376269004, 7.5, 56.4142135623731), (3.0, 7.5, 57.0), (5.4142135623731, 7.5, 56.4142135623731), (6.0, 7.5, 44.5), (6.0, 7.5, 18.656854249492383), (14.757359312880716, 7.5, 17.242640687119287), (13.343145750507619, 7.5, 26.0)])
+        # Native feature 11: HoleFeature
+        body = body - CountersinkHole(d=self.f11_diameter, depth=self.f11_depth, direction=(-1.0, 0.0, 0.0), countersink_d=self.f11_countersink_diameter, countersink_angle=self.f11_countersink_angle).at(6.0, 0.0, 47.0)
+        # Native feature 12: HoleFeature
+        body = body - CountersinkHole(d=self.f12_diameter, depth=self.f12_depth, direction=(1.0, 0.0, 0.0), countersink_d=self.f12_countersink_diameter, countersink_angle=self.f12_countersink_angle).at(0.0, 0.0, 47.0)
+        # Native feature 13: HoleFeature
+        body = body - CountersinkHole(d=self.f13_diameter, depth=self.f13_depth, direction=(-1.0, 0.0, 0.0), countersink_d=self.f13_countersink_diameter, countersink_angle=self.f13_countersink_angle).at(6.0, 0.0, 17.0)
+        # Native feature 14: HoleFeature
+        body = body - CountersinkHole(d=self.f14_diameter, depth=self.f14_depth, direction=(1.0, 0.0, 0.0), countersink_d=self.f14_countersink_diameter, countersink_angle=self.f14_countersink_angle).at(0.0, 0.0, 17.0)
+        return body
+
+Reconstructed()
+  
+    
+
+  
+
+
+Limits
+    This is deterministic reproduction of supported native history, not recovery of original design intent.
+The sampled surface comparison from the experiment is not yet part of this integration.
+    
+  ">
+<meta
+  property="og:type"
+  content="
+    article
+  ">
+<meta property="og:url" content="https://brainboxemb.github.io/2026-011-03.cad.solidcraft-model-dev/analysis/wall-hook/001-baseline-reproduction/"><meta property="article:section" content="analysis">
+
+
+
+
+	<meta itemprop="name" content="Forge reproduction">
+	<meta itemprop="description" content="Back to full analysis
+Status: pass — complete
+Native measurement and history screening, not exact BREP equivalence
+Original Reconstructed Native previews are independently framed; the images are not the verification.
+model.py model.sc compiled.json mapping.json replay-log.json results.json snapshot.json comparison.json reproduction.json Native measurement and history checks Check Result body count Pass closed Pass bounds Pass volume_mm3 Pass area_mm2 Pass center_of_mass Pass face types Pass ordered feature types Pass native warning inventory Pass kernel shell count Pass Generated Forge model &#34;&#34;&#34;Generated from native evidence; independent editable feature values, not recovered design intent.&#34;&#34;&#34; from scpf import Sketch, Polygon2D, Cylinder, Cone, Anchor, Axis, Hole, CountersinkHole class Reconstructed: f4_distance = 15.0 f5_radius = 2.0 f7_distance = 15.0 f8_radius = 2.0 f9_radius = 8.0 f9_height = 26.0 f10_distance = 1.5 f11_diameter = 4.2 f11_depth = 6.0 f11_countersink_diameter = 6.2 f11_countersink_angle = 90.0 f12_diameter = 4.2 f12_depth = 6.0 f12_countersink_diameter = 4.8 f12_countersink_angle = 90.0 f13_diameter = 4.2 f13_depth = 6.0 f13_countersink_diameter = 6.2 f13_countersink_angle = 90.0 f14_diameter = 4.2 f14_depth = 6.0 f14_countersink_diameter = 4.8 f14_countersink_angle = 90.0 def build(self): # Native feature 3: Sketch with Sketch(name=&#39;d1_WallHook__Sharp hook side profile&#39;, plane=&#39;XZ&#39;) as s3: s3.add(Polygon2D([(0.0, 0.0), (6.0, -0.0), (32.0, -26.0), (32.0, -42.0), (26.0, -42.0), (26.0, -32.0), (6.0, -32.0), (6.0, -57.0), (0.0, -57.0)], plane=&#39;XZ&#39;)) # Native feature 4: ExtrudeFeature body = s3.extrude(self.f4_distance, sym=True) # Native feature 5: FilletFeature body = body.fillet(self.f5_radius, edges=[(0.0, 0.0, 0.0), (6.0, 0.0, 0.0), (32.0, 0.0, 26.0), (32.0, 0.0, 42.0), (26.0, 0.0, 42.0), (26.0, 0.0, 32.0), (6.0, 0.0, 32.0), (6.0, 0.0, 57.0), (0.0, 0.0, 57.0)]) # Native feature 6: Sketch with Sketch(name=&#39;d1_WallHook__Sharp triangular gusset window&#39;, plane=&#39;XZ&#39;) as s6: s6.add(Polygon2D([(6.0, -8.485281374238571), (23.51471862576143, -26.0), (6.0, -26.0)], plane=&#39;XZ&#39;)) # Native feature 7: ExtrudeFeature body = body - s6.extrude(self.f7_distance, sym=True) # Native feature 8: FilletFeature body = body.fillet(self.f8_radius, edges=[(6.0, 0.0, 8.485281374238571), (23.51471862576143, 0.0, 26.0), (6.0, 0.0, 26.0)]) # Native feature 9: CylinderFeature f9 = Cylinder(d=self.f9_radius, h=self.f9_height, axis=Axis.X).at(6.0, 0.0, 17.0, anchor=Anchor.LEFT) body = body - f9 # Native feature 10: ChamferFeature body = body.chamfer(self.f10_distance, edges=[(20.53405056603781, -7.5, 24.76536686473018), (6.585786437626903, -7.5, 25.414213562373096), (7.23463313526982, -7.5, 11.465949433962187), (25.414213562373096, -7.5, 32.58578643762691), (6.585786437626907, -7.5, 32.58578643762691), (6.0, -7.5, 44.5), (5.4142135623731, -7.5, 56.4142135623731), (3.0, -7.5, 57.0), (0.5857864376269004, -7.5, 56.4142135623731), (0.0, -7.5, 28.5), (0.585786437626905, -7.5, 0.5857864376269051), (3.585786437626905, -7.5, 0.0), (5.936939739983989, -7.500000000000001, 0.15224093497742663), (19.0, -7.5, 13.0), (31.847759065022572, -7.500000000000001, 26.063060260016012), (32.0, -7.5, 33.41421356237309), (31.414213562373092, -7.5, 41.41421356237309), (29.0, -7.5, 42.0), (26.58578643762691, -7.5, 41.41421356237309), (26.0, -7.5, 37.0), (16.0, -7.5, 32.0), (13.343145750507619, -7.5, 26.0), (14.757359312880716, -7.5, 17.242640687119287), (6.0, -7.5, 18.656854249492383), (20.53405056603781, 7.5, 24.76536686473018), (6.585786437626903, 7.5, 25.414213562373096), (7.23463313526982, 7.499999999999998, 11.465949433962187), (25.414213562373096, 7.5, 32.58578643762691), (6.585786437626907, 7.5, 32.58578643762691), (16.0, 7.5, 32.0), (26.0, 7.5, 37.0), (26.58578643762691, 7.5, 41.41421356237309), (29.0, 7.5, 42.0), (31.414213562373092, 7.5, 41.41421356237309), (32.0, 7.5, 33.41421356237309), (31.847759065022572, 7.499999999999999, 26.063060260016012), (19.0, 7.5, 13.0), (5.936939739983989, 7.500000000000001, 0.15224093497742708), (3.585786437626905, 7.5, 0.0), (0.585786437626905, 7.5, 0.585786437626905), (0.0, 7.5, 28.5), (0.5857864376269004, 7.5, 56.4142135623731), (3.0, 7.5, 57.0), (5.4142135623731, 7.5, 56.4142135623731), (6.0, 7.5, 44.5), (6.0, 7.5, 18.656854249492383), (14.757359312880716, 7.5, 17.242640687119287), (13.343145750507619, 7.5, 26.0)]) # Native feature 11: HoleFeature body = body - CountersinkHole(d=self.f11_diameter, depth=self.f11_depth, direction=(-1.0, 0.0, 0.0), countersink_d=self.f11_countersink_diameter, countersink_angle=self.f11_countersink_angle).at(6.0, 0.0, 47.0) # Native feature 12: HoleFeature body = body - CountersinkHole(d=self.f12_diameter, depth=self.f12_depth, direction=(1.0, 0.0, 0.0), countersink_d=self.f12_countersink_diameter, countersink_angle=self.f12_countersink_angle).at(0.0, 0.0, 47.0) # Native feature 13: HoleFeature body = body - CountersinkHole(d=self.f13_diameter, depth=self.f13_depth, direction=(-1.0, 0.0, 0.0), countersink_d=self.f13_countersink_diameter, countersink_angle=self.f13_countersink_angle).at(6.0, 0.0, 17.0) # Native feature 14: HoleFeature body = body - CountersinkHole(d=self.f14_diameter, depth=self.f14_depth, direction=(1.0, 0.0, 0.0), countersink_d=self.f14_countersink_diameter, countersink_angle=self.f14_countersink_angle).at(0.0, 0.0, 17.0) return body Reconstructed() Limits This is deterministic reproduction of supported native history, not recovery of original design intent. The sampled surface comparison from the experiment is not yet part of this integration.">
+	<meta itemprop="wordCount" content="607">
+	<meta name="twitter:card" content="summary">
+	<meta name="twitter:title" content="Forge reproduction">
+	<meta name="twitter:description" content="Back to full analysis
+Status: pass — complete
+Native measurement and history screening, not exact BREP equivalence
+Original Reconstructed Native previews are independently framed; the images are not the verification.
+model.py model.sc compiled.json mapping.json replay-log.json results.json snapshot.json comparison.json reproduction.json Native measurement and history checks Check Result body count Pass closed Pass bounds Pass volume_mm3 Pass area_mm2 Pass center_of_mass Pass face types Pass ordered feature types Pass native warning inventory Pass kernel shell count Pass Generated Forge model &#34;&#34;&#34;Generated from native evidence; independent editable feature values, not recovered design intent.&#34;&#34;&#34; from scpf import Sketch, Polygon2D, Cylinder, Cone, Anchor, Axis, Hole, CountersinkHole class Reconstructed: f4_distance = 15.0 f5_radius = 2.0 f7_distance = 15.0 f8_radius = 2.0 f9_radius = 8.0 f9_height = 26.0 f10_distance = 1.5 f11_diameter = 4.2 f11_depth = 6.0 f11_countersink_diameter = 6.2 f11_countersink_angle = 90.0 f12_diameter = 4.2 f12_depth = 6.0 f12_countersink_diameter = 4.8 f12_countersink_angle = 90.0 f13_diameter = 4.2 f13_depth = 6.0 f13_countersink_diameter = 6.2 f13_countersink_angle = 90.0 f14_diameter = 4.2 f14_depth = 6.0 f14_countersink_diameter = 4.8 f14_countersink_angle = 90.0 def build(self): # Native feature 3: Sketch with Sketch(name=&#39;d1_WallHook__Sharp hook side profile&#39;, plane=&#39;XZ&#39;) as s3: s3.add(Polygon2D([(0.0, 0.0), (6.0, -0.0), (32.0, -26.0), (32.0, -42.0), (26.0, -42.0), (26.0, -32.0), (6.0, -32.0), (6.0, -57.0), (0.0, -57.0)], plane=&#39;XZ&#39;)) # Native feature 4: ExtrudeFeature body = s3.extrude(self.f4_distance, sym=True) # Native feature 5: FilletFeature body = body.fillet(self.f5_radius, edges=[(0.0, 0.0, 0.0), (6.0, 0.0, 0.0), (32.0, 0.0, 26.0), (32.0, 0.0, 42.0), (26.0, 0.0, 42.0), (26.0, 0.0, 32.0), (6.0, 0.0, 32.0), (6.0, 0.0, 57.0), (0.0, 0.0, 57.0)]) # Native feature 6: Sketch with Sketch(name=&#39;d1_WallHook__Sharp triangular gusset window&#39;, plane=&#39;XZ&#39;) as s6: s6.add(Polygon2D([(6.0, -8.485281374238571), (23.51471862576143, -26.0), (6.0, -26.0)], plane=&#39;XZ&#39;)) # Native feature 7: ExtrudeFeature body = body - s6.extrude(self.f7_distance, sym=True) # Native feature 8: FilletFeature body = body.fillet(self.f8_radius, edges=[(6.0, 0.0, 8.485281374238571), (23.51471862576143, 0.0, 26.0), (6.0, 0.0, 26.0)]) # Native feature 9: CylinderFeature f9 = Cylinder(d=self.f9_radius, h=self.f9_height, axis=Axis.X).at(6.0, 0.0, 17.0, anchor=Anchor.LEFT) body = body - f9 # Native feature 10: ChamferFeature body = body.chamfer(self.f10_distance, edges=[(20.53405056603781, -7.5, 24.76536686473018), (6.585786437626903, -7.5, 25.414213562373096), (7.23463313526982, -7.5, 11.465949433962187), (25.414213562373096, -7.5, 32.58578643762691), (6.585786437626907, -7.5, 32.58578643762691), (6.0, -7.5, 44.5), (5.4142135623731, -7.5, 56.4142135623731), (3.0, -7.5, 57.0), (0.5857864376269004, -7.5, 56.4142135623731), (0.0, -7.5, 28.5), (0.585786437626905, -7.5, 0.5857864376269051), (3.585786437626905, -7.5, 0.0), (5.936939739983989, -7.500000000000001, 0.15224093497742663), (19.0, -7.5, 13.0), (31.847759065022572, -7.500000000000001, 26.063060260016012), (32.0, -7.5, 33.41421356237309), (31.414213562373092, -7.5, 41.41421356237309), (29.0, -7.5, 42.0), (26.58578643762691, -7.5, 41.41421356237309), (26.0, -7.5, 37.0), (16.0, -7.5, 32.0), (13.343145750507619, -7.5, 26.0), (14.757359312880716, -7.5, 17.242640687119287), (6.0, -7.5, 18.656854249492383), (20.53405056603781, 7.5, 24.76536686473018), (6.585786437626903, 7.5, 25.414213562373096), (7.23463313526982, 7.499999999999998, 11.465949433962187), (25.414213562373096, 7.5, 32.58578643762691), (6.585786437626907, 7.5, 32.58578643762691), (16.0, 7.5, 32.0), (26.0, 7.5, 37.0), (26.58578643762691, 7.5, 41.41421356237309), (29.0, 7.5, 42.0), (31.414213562373092, 7.5, 41.41421356237309), (32.0, 7.5, 33.41421356237309), (31.847759065022572, 7.499999999999999, 26.063060260016012), (19.0, 7.5, 13.0), (5.936939739983989, 7.500000000000001, 0.15224093497742708), (3.585786437626905, 7.5, 0.0), (0.585786437626905, 7.5, 0.585786437626905), (0.0, 7.5, 28.5), (0.5857864376269004, 7.5, 56.4142135623731), (3.0, 7.5, 57.0), (5.4142135623731, 7.5, 56.4142135623731), (6.0, 7.5, 44.5), (6.0, 7.5, 18.656854249492383), (14.757359312880716, 7.5, 17.242640687119287), (13.343145750507619, 7.5, 26.0)]) # Native feature 11: HoleFeature body = body - CountersinkHole(d=self.f11_diameter, depth=self.f11_depth, direction=(-1.0, 0.0, 0.0), countersink_d=self.f11_countersink_diameter, countersink_angle=self.f11_countersink_angle).at(6.0, 0.0, 47.0) # Native feature 12: HoleFeature body = body - CountersinkHole(d=self.f12_diameter, depth=self.f12_depth, direction=(1.0, 0.0, 0.0), countersink_d=self.f12_countersink_diameter, countersink_angle=self.f12_countersink_angle).at(0.0, 0.0, 47.0) # Native feature 13: HoleFeature body = body - CountersinkHole(d=self.f13_diameter, depth=self.f13_depth, direction=(-1.0, 0.0, 0.0), countersink_d=self.f13_countersink_diameter, countersink_angle=self.f13_countersink_angle).at(6.0, 0.0, 17.0) # Native feature 14: HoleFeature body = body - CountersinkHole(d=self.f14_diameter, depth=self.f14_depth, direction=(1.0, 0.0, 0.0), countersink_d=self.f14_countersink_diameter, countersink_angle=self.f14_countersink_angle).at(0.0, 0.0, 17.0) return body Reconstructed() Limits This is deterministic reproduction of supported native history, not recovery of original design intent. The sampled surface comparison from the experiment is not yet part of this integration.">
+
+    <link rel="preload" href="/2026-011-03.cad.solidcraft-model-dev/css/compiled/main.min.060a50af8a0160156c26d7e96c51003e37cbb4dd80be5324cee22c66502dde9b.css" as="style" integrity="sha256-BgpQr4oBYBVsJtfpbFEAPjfLtN2AvlMkzuIsZlAt3ps=" />
+    <link href="/2026-011-03.cad.solidcraft-model-dev/css/compiled/main.min.060a50af8a0160156c26d7e96c51003e37cbb4dd80be5324cee22c66502dde9b.css" rel="stylesheet" integrity="sha256-BgpQr4oBYBVsJtfpbFEAPjfLtN2AvlMkzuIsZlAt3ps=" />
+
+  
+
+
+
+
+
+
+<script src="/2026-011-03.cad.solidcraft-model-dev/js/main-head.min.2af169268bdbd71475da0b4c30f443604e43a5b3abd3fa24691aada97fab46cf.js" integrity="sha256-KvFpJovb1xR12gtMMPRDYE5DpbOr0/okaRqtqX&#43;rRs8="></script>
+
+  
+  
+  </head>
+<body>
+    <a href="#content" class="hx:sr-only hx:focus-visible:not-sr-only hx:focus-visible:fixed hx:focus-visible:z-50 hx:focus-visible:top-2 hx:focus-visible:left-2 hx:focus-visible:bg-primary-500 hx:focus-visible:text-white hx:focus-visible:px-4 hx:focus-visible:py-2 hx:focus-visible:rounded-md hx:focus-visible:text-sm hx:focus-visible:font-medium">Skip to content</a><div class="hextra-nav-container hx:sticky hx:top-0 hx:z-20 hx:w-full hx:bg-transparent hx:print:hidden">
+  <div
+    class="hextra-nav-container-blur hx:pointer-events-none hx:absolute hx:z-[-1] hx:h-full hx:w-full hx:bg-white hx:dark:bg-dark hx:shadow-[0_2px_4px_rgba(0,0,0,.02),0_1px_0_rgba(0,0,0,.06)] hx:contrast-more:shadow-[0_0_0_1px_#000] hx:dark:shadow-[0_-1px_0_rgba(255,255,255,.1)_inset] hx:contrast-more:dark:shadow-[0_0_0_1px_#fff]"
+  ></div>
+
+  <nav class="hextra-max-navbar-width hx:mx-auto hx:flex hx:items-center hx:justify-end hx:gap-1 hx:md:gap-2 hx:h-[var(--hextra-navbar-height)] hx:px-6">
+    <a class="hx:flex hx:items-center hx:hover:opacity-75 hx:ltr:mr-auto hx:rtl:ml-auto" href="/2026-011-03.cad.solidcraft-model-dev/">
+    <span class="hx:mr-2 hx:font-extrabold hx:inline hx:select-none">CAD Analyzer</span>
+</a>
+<a
+  title=""
+  href="/2026-011-03.cad.solidcraft-model-dev/analysis"
+  
+  class="hx:text-sm hx:contrast-more:text-gray-700 hx:contrast-more:dark:text-gray-100 hx:relative hx:-ml-2 hx:hidden hx:whitespace-nowrap hx:p-2 hx:md:inline-flex hx:items-center hx:gap-1 hx:font-medium"
+><span class="hx:text-center">Analyses</span>
+</a><div class="hx:flex hx:justify-items-start hx:group" data-theme="light">
+  <button
+    title="Change theme"
+    data-state="closed"
+    data-location="top"
+    class="hextra-theme-toggle hx:cursor-pointer hx:rounded-md hx:text-left hx:font-medium hx:p-1 hx:md:p-2 hx:grow"
+    type="button"
+    aria-label="Change theme"
+    aria-expanded="false"
+    aria-haspopup="menu"
+  >
+    <div class="hx:flex hx:items-center hx:gap-2 hx:capitalize"><svg height=24 class="hx:group-data-[theme=dark]:hidden hx:group-data-[theme=system]:hidden" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"/></svg><svg height=24 class="hx:group-data-[theme=light]:hidden hx:group-data-[theme=system]:hidden" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"/></svg><svg height=24 class="hx:group-data-[theme=dark]:hidden hx:group-data-[theme=light]:hidden" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"  fill="currentColor">
+  <path d="M 11.996094,2 C 6.4986225,2.0192368 2.03125,6.5024993 2.03125,12 c 0,5.497501 4.4673725,9.980763 9.964844,10 H 12 12.0039 c 5.497471,-0.01924 9.964844,-4.502499 9.964844,-10 0,-5.4975007 -4.467373,-9.9807632 -9.964844,-10 H 12 Z M 12,4 c 4.417218,0.017598 7.96875,3.5822356 7.96875,8 0,4.417764 -3.551532,7.982402 -7.96875,8 z" />
+</svg>
+</div>
+  </button>
+  <ul
+    class="hextra-theme-toggle-options hx:hidden hx:z-20 hx:max-h-64 hx:overflow-auto hx:rounded-lg hx:border hx:border-gray-200 hx:bg-white hx:p-1 hx:text-sm hx:shadow-lg hx:dark:border-neutral-700 hx:dark:bg-neutral-900"
+    style="position: fixed; inset: auto auto 0px 0px; margin: 0px; min-width: 100px;"
+    data-theme="light"
+    role="menu"
+  >
+    <li role="none" class="hx:flex hx:flex-col">
+      <button
+        type="button"
+        role="menuitemradio"
+        aria-checked="true"
+        tabindex="-1"
+        data-item="light"
+        class="hx:text-gray-700 hx:dark:text-gray-300 hx:hover:bg-gray-100 hx:hover:text-gray-900 hx:dark:hover:bg-neutral-800 hx:dark:hover:text-gray-100 hx:relative hx:cursor-pointer hx:whitespace-nowrap hx:rounded-sm hx:py-1.5 hx:transition-colors hx:ltr:pl-3 hx:ltr:pr-9 hx:rtl:pr-3 hx:rtl:pl-9 hx:text-left hx:w-full hx:bg-transparent hx:border-0"
+      >
+        Light
+         <span class="hx:absolute hx:inset-y-0 hx:flex hx:items-center hx:ltr:right-3 hx:rtl:left-3 hx:group-data-[theme=dark]:hidden hx:group-data-[theme=system]:hidden"><svg height=1em width=1em xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg></span>
+      </button>
+    </li>
+    <li role="none" class="hx:flex hx:flex-col">
+      <button
+        type="button"
+        role="menuitemradio"
+        aria-checked="false"
+        tabindex="-1"
+        data-item="dark"
+        class="hx:text-gray-700 hx:dark:text-gray-300 hx:hover:bg-gray-100 hx:hover:text-gray-900 hx:dark:hover:bg-neutral-800 hx:dark:hover:text-gray-100 hx:relative hx:cursor-pointer hx:whitespace-nowrap hx:rounded-sm hx:py-1.5 hx:transition-colors hx:ltr:pl-3 hx:ltr:pr-9 hx:rtl:pr-3 hx:rtl:pl-9 hx:text-left hx:w-full hx:bg-transparent hx:border-0"
+      >
+        Dark
+         <span class="hx:absolute hx:inset-y-0 hx:flex hx:items-center hx:ltr:right-3 hx:rtl:left-3 hx:group-data-[theme=light]:hidden hx:group-data-[theme=system]:hidden"><svg height=1em width=1em xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg></span>
+      </button>
+    </li>
+    <li role="none" class="hx:flex hx:flex-col">
+      <button
+        type="button"
+        role="menuitemradio"
+        aria-checked="false"
+        tabindex="-1"
+        data-item="system"
+        class="hx:text-gray-700 hx:dark:text-gray-300 hx:hover:bg-gray-100 hx:hover:text-gray-900 hx:dark:hover:bg-neutral-800 hx:dark:hover:text-gray-100 hx:relative hx:cursor-pointer hx:whitespace-nowrap hx:rounded-sm hx:py-1.5 hx:transition-colors hx:ltr:pl-3 hx:ltr:pr-9 hx:rtl:pr-3 hx:rtl:pl-9 hx:text-left hx:w-full hx:bg-transparent hx:border-0"
+      >
+        System
+         <span class="hx:absolute hx:inset-y-0 hx:flex hx:items-center hx:ltr:right-3 hx:rtl:left-3 hx:group-data-[theme=dark]:hidden hx:group-data-[theme=light]:hidden"><svg height=1em width=1em xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg></span>
+      </button>
+    </li>
+  </ul>
+</div>
+<button type="button" aria-label="Menu" aria-expanded="false" class="hextra-hamburger-menu hx:cursor-pointer hx:-mr-1 hx:rounded-sm hx:p-1 hx:active:bg-gray-400/20 hx:md:hidden hx:hextra-focus-visible-inset"><svg height=24 fill="none" viewBox="0 0 24 24" stroke="currentColor"><g><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 8H20"></path></g><g><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16H20"></path></g></svg></button>
+  </nav>
+</div>
+
+  <div class="hx:mx-auto hx:flex hextra-max-page-width">
+    <aside class="hextra-sidebar-container hx:flex hx:flex-col hx:print:hidden hx:md:top-[var(--hextra-navbar-height)] hx:md:shrink-0 hx:md:w-64 hx:md:self-start hx:max-md:[transform:translate3d(0,-100%,0)] hx:md:hidden hx:xl:block">
+  <div class="hextra-scrollbar hx:overflow-y-auto hx:overflow-x-hidden hx:p-4 hx:grow hx:md:h-[calc(100vh-var(--hextra-navbar-height)-var(--menu-height))]">
+    <ul class="hx:flex hx:flex-col hx:gap-1 hx:md:hidden">
+      
+      
+              <li class="open"><div class="hextra-sidebar-item hx:group hx:relative hx:flex hx:items-center" data-active="false">
+    <a
+      class="hx:flex hx:items-center hx:justify-between hx:gap-2 hx:grow hx:cursor-pointer hx:rounded-sm hx:px-2 hx:py-1.5 hx:text-sm hx:transition-colors [-webkit-tap-highlight-color:transparent] [-webkit-touch-callout:none] hx:hextra-focus-visible-inset hx:ltr:pr-8 hx:rtl:pl-8 hx:text-gray-500 hx:hover:bg-gray-100 hx:hover:text-gray-900 hx:contrast-more:border hx:contrast-more:border-transparent hx:contrast-more:text-gray-900 hx:contrast-more:hover:border-gray-900 hx:dark:text-neutral-400 hx:dark:hover:bg-primary-100/5 hx:dark:hover:text-gray-50 hx:contrast-more:dark:text-gray-50 hx:contrast-more:dark:hover:border-gray-50"
+      href="/2026-011-03.cad.solidcraft-model-dev/analysis/"
+      
+    >
+      <span class="hx:min-w-0 [word-break:break-word]">Analyses</span>
+    </a>
+      <button type="button" class="hextra-sidebar-collapsible-button hx:absolute hx:top-1/2 hx:-translate-y-1/2 hx:ltr:right-2 hx:rtl:left-2 hx:shrink-0 hx:cursor-pointer hx:p-0 hx:text-gray-500 hx:dark:text-neutral-400 hx:group-hover:text-gray-900 hx:dark:group-hover:text-gray-50 hx:group-data-[active=true]:text-primary-800 hx:group-data-[active=true]:dark:text-primary-600 hx:hextra-focus-visible-inset" aria-label="Toggle section" aria-expanded="true"><svg fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true" focusable="false" class="hx:h-[18px] hx:min-w-[18px] hx:rounded-xs hx:p-0.5 hx:hover:bg-gray-800/5 hx:dark:hover:bg-gray-100/5"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" class="hx:origin-center hx:transition-transform hx:rtl:-rotate-180"></path></svg></button>
+  </div><div class="hextra-sidebar-children hx:ltr:pr-0 hx:rtl:pl-0 hx:overflow-hidden">
+        <ul class='hx:relative hx:flex hx:flex-col hx:gap-1 hx:before:absolute hx:before:inset-y-1 hx:before:w-px hx:before:bg-gray-200 hx:before:content-[""] hx:ltr:ml-3 hx:ltr:pl-3 hx:ltr:before:left-0 hx:rtl:mr-3 hx:rtl:pr-3 hx:rtl:before:right-0 hx:dark:before:bg-neutral-800'><li class="hx:flex hx:flex-col "><div class="hextra-sidebar-item hx:group hx:relative hx:flex hx:items-center" data-active="false">
+    <a
+      class="hx:flex hx:items-center hx:justify-between hx:gap-2 hx:grow hx:cursor-pointer hx:rounded-sm hx:px-2 hx:py-1.5 hx:text-sm hx:transition-colors [-webkit-tap-highlight-color:transparent] [-webkit-touch-callout:none] hx:hextra-focus-visible-inset hx:ltr:pr-8 hx:rtl:pl-8 hx:text-gray-500 hx:hover:bg-gray-100 hx:hover:text-gray-900 hx:contrast-more:border hx:contrast-more:border-transparent hx:contrast-more:text-gray-900 hx:contrast-more:hover:border-gray-900 hx:dark:text-neutral-400 hx:dark:hover:bg-primary-100/5 hx:dark:hover:text-gray-50 hx:contrast-more:dark:text-gray-50 hx:contrast-more:dark:hover:border-gray-50"
+      href="/2026-011-03.cad.solidcraft-model-dev/analysis/middle-coupler/"
+      
+    >
+      <span class="hx:min-w-0 [word-break:break-word]">HUB75 Center Coupler</span>
+    </a>
+      <button type="button" class="hextra-sidebar-collapsible-button hx:absolute hx:top-1/2 hx:-translate-y-1/2 hx:ltr:right-2 hx:rtl:left-2 hx:shrink-0 hx:cursor-pointer hx:p-0 hx:text-gray-500 hx:dark:text-neutral-400 hx:group-hover:text-gray-900 hx:dark:group-hover:text-gray-50 hx:group-data-[active=true]:text-primary-800 hx:group-data-[active=true]:dark:text-primary-600 hx:hextra-focus-visible-inset" aria-label="Toggle section" aria-expanded="false"><svg fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true" focusable="false" class="hx:h-[18px] hx:min-w-[18px] hx:rounded-xs hx:p-0.5 hx:hover:bg-gray-800/5 hx:dark:hover:bg-gray-100/5"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" class="hx:origin-center hx:transition-transform hx:rtl:-rotate-180"></path></svg></button>
+  </div>
+              <div class="hextra-sidebar-children hx:ltr:pr-0 hx:rtl:pl-0 hx:overflow-hidden">
+        <ul class='hx:relative hx:flex hx:flex-col hx:gap-1 hx:before:absolute hx:before:inset-y-1 hx:before:w-px hx:before:bg-gray-200 hx:before:content-[""] hx:ltr:ml-3 hx:ltr:pl-3 hx:ltr:before:left-0 hx:rtl:mr-3 hx:rtl:pr-3 hx:rtl:before:right-0 hx:dark:before:bg-neutral-800'><li class="hx:flex hx:flex-col "><div class="hextra-sidebar-item hx:group hx:relative hx:flex hx:items-center" data-active="false">
+    <a
+      class="hx:flex hx:items-center hx:justify-between hx:gap-2 hx:grow hx:cursor-pointer hx:rounded-sm hx:px-2 hx:py-1.5 hx:text-sm hx:transition-colors [-webkit-tap-highlight-color:transparent] [-webkit-touch-callout:none] hx:hextra-focus-visible-inset hx:text-gray-500 hx:hover:bg-gray-100 hx:hover:text-gray-900 hx:contrast-more:border hx:contrast-more:border-transparent hx:contrast-more:text-gray-900 hx:contrast-more:hover:border-gray-900 hx:dark:text-neutral-400 hx:dark:hover:bg-primary-100/5 hx:dark:hover:text-gray-50 hx:contrast-more:dark:text-gray-50 hx:contrast-more:dark:hover:border-gray-50"
+      href="/2026-011-03.cad.solidcraft-model-dev/analysis/middle-coupler/001-baseline-context/"
+      
+    >
+      <span class="hx:min-w-0 [word-break:break-word]">Design reconstruction context</span>
+    </a>
+  </div>
+              
+            </li><li class="hx:flex hx:flex-col "><div class="hextra-sidebar-item hx:group hx:relative hx:flex hx:items-center" data-active="false">
+    <a
+      class="hx:flex hx:items-center hx:justify-between hx:gap-2 hx:grow hx:cursor-pointer hx:rounded-sm hx:px-2 hx:py-1.5 hx:text-sm hx:transition-colors [-webkit-tap-highlight-color:transparent] [-webkit-touch-callout:none] hx:hextra-focus-visible-inset hx:text-gray-500 hx:hover:bg-gray-100 hx:hover:text-gray-900 hx:contrast-more:border hx:contrast-more:border-transparent hx:contrast-more:text-gray-900 hx:contrast-more:hover:border-gray-900 hx:dark:text-neutral-400 hx:dark:hover:bg-primary-100/5 hx:dark:hover:text-gray-50 hx:contrast-more:dark:text-gray-50 hx:contrast-more:dark:hover:border-gray-50"
+      href="/2026-011-03.cad.solidcraft-model-dev/analysis/middle-coupler/001-baseline-reproduction/"
+      
+    >
+      <span class="hx:min-w-0 [word-break:break-word]">Forge reproduction</span>
+    </a>
+  </div>
+              
+            </li><li class="hx:flex hx:flex-col "><div class="hextra-sidebar-item hx:group hx:relative hx:flex hx:items-center" data-active="false">
+    <a
+      class="hx:flex hx:items-center hx:justify-between hx:gap-2 hx:grow hx:cursor-pointer hx:rounded-sm hx:px-2 hx:py-1.5 hx:text-sm hx:transition-colors [-webkit-tap-highlight-color:transparent] [-webkit-touch-callout:none] hx:hextra-focus-visible-inset hx:text-gray-500 hx:hover:bg-gray-100 hx:hover:text-gray-900 hx:contrast-more:border hx:contrast-more:border-transparent hx:contrast-more:text-gray-900 hx:contrast-more:hover:border-gray-900 hx:dark:text-neutral-400 hx:dark:hover:bg-primary-100/5 hx:dark:hover:text-gray-50 hx:contrast-more:dark:text-gray-50 hx:contrast-more:dark:hover:border-gray-50"
+      href="/2026-011-03.cad.solidcraft-model-dev/analysis/middle-coupler/001-baseline/"
+      
+    >
+      <span class="hx:min-w-0 [word-break:break-word]">Middle coupler — 001 baseline</span>
+    </a>
+  </div>
+              
+            </li></ul>
+      </div>
+            </li><li class="hx:flex hx:flex-col "><div class="hextra-sidebar-item hx:group hx:relative hx:flex hx:items-center" data-active="false">
+    <a
+      class="hx:flex hx:items-center hx:justify-between hx:gap-2 hx:grow hx:cursor-pointer hx:rounded-sm hx:px-2 hx:py-1.5 hx:text-sm hx:transition-colors [-webkit-tap-highlight-color:transparent] [-webkit-touch-callout:none] hx:hextra-focus-visible-inset hx:ltr:pr-8 hx:rtl:pl-8 hx:text-gray-500 hx:hover:bg-gray-100 hx:hover:text-gray-900 hx:contrast-more:border hx:contrast-more:border-transparent hx:contrast-more:text-gray-900 hx:contrast-more:hover:border-gray-900 hx:dark:text-neutral-400 hx:dark:hover:bg-primary-100/5 hx:dark:hover:text-gray-50 hx:contrast-more:dark:text-gray-50 hx:contrast-more:dark:hover:border-gray-50"
+      href="/2026-011-03.cad.solidcraft-model-dev/analysis/hub75-wood-frame/"
+      
+    >
+      <span class="hx:min-w-0 [word-break:break-word]">HUB75 wooden display case</span>
+    </a>
+      <button type="button" class="hextra-sidebar-collapsible-button hx:absolute hx:top-1/2 hx:-translate-y-1/2 hx:ltr:right-2 hx:rtl:left-2 hx:shrink-0 hx:cursor-pointer hx:p-0 hx:text-gray-500 hx:dark:text-neutral-400 hx:group-hover:text-gray-900 hx:dark:group-hover:text-gray-50 hx:group-data-[active=true]:text-primary-800 hx:group-data-[active=true]:dark:text-primary-600 hx:hextra-focus-visible-inset" aria-label="Toggle section" aria-expanded="false"><svg fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true" focusable="false" class="hx:h-[18px] hx:min-w-[18px] hx:rounded-xs hx:p-0.5 hx:hover:bg-gray-800/5 hx:dark:hover:bg-gray-100/5"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" class="hx:origin-center hx:transition-transform hx:rtl:-rotate-180"></path></svg></button>
+  </div>
+              <div class="hextra-sidebar-children hx:ltr:pr-0 hx:rtl:pl-0 hx:overflow-hidden">
+        <ul class='hx:relative hx:flex hx:flex-col hx:gap-1 hx:before:absolute hx:before:inset-y-1 hx:before:w-px hx:before:bg-gray-200 hx:before:content-[""] hx:ltr:ml-3 hx:ltr:pl-3 hx:ltr:before:left-0 hx:rtl:mr-3 hx:rtl:pr-3 hx:rtl:before:right-0 hx:dark:before:bg-neutral-800'><li class="hx:flex hx:flex-col "><div class="hextra-sidebar-item hx:group hx:relative hx:flex hx:items-center" data-active="false">
+    <a
+      class="hx:flex hx:items-center hx:justify-between hx:gap-2 hx:grow hx:cursor-pointer hx:rounded-sm hx:px-2 hx:py-1.5 hx:text-sm hx:transition-colors [-webkit-tap-highlight-color:transparent] [-webkit-touch-callout:none] hx:hextra-focus-visible-inset hx:text-gray-500 hx:hover:bg-gray-100 hx:hover:text-gray-900 hx:contrast-more:border hx:contrast-more:border-transparent hx:contrast-more:text-gray-900 hx:contrast-more:hover:border-gray-900 hx:dark:text-neutral-400 hx:dark:hover:bg-primary-100/5 hx:dark:hover:text-gray-50 hx:contrast-more:dark:text-gray-50 hx:contrast-more:dark:hover:border-gray-50"
+      href="/2026-011-03.cad.solidcraft-model-dev/analysis/hub75-wood-frame/001-baseline-context/"
+      
+    >
+      <span class="hx:min-w-0 [word-break:break-word]">Design reconstruction context</span>
+    </a>
+  </div>
+              
+            </li><li class="hx:flex hx:flex-col "><div class="hextra-sidebar-item hx:group hx:relative hx:flex hx:items-center" data-active="false">
+    <a
+      class="hx:flex hx:items-center hx:justify-between hx:gap-2 hx:grow hx:cursor-pointer hx:rounded-sm hx:px-2 hx:py-1.5 hx:text-sm hx:transition-colors [-webkit-tap-highlight-color:transparent] [-webkit-touch-callout:none] hx:hextra-focus-visible-inset hx:text-gray-500 hx:hover:bg-gray-100 hx:hover:text-gray-900 hx:contrast-more:border hx:contrast-more:border-transparent hx:contrast-more:text-gray-900 hx:contrast-more:hover:border-gray-900 hx:dark:text-neutral-400 hx:dark:hover:bg-primary-100/5 hx:dark:hover:text-gray-50 hx:contrast-more:dark:text-gray-50 hx:contrast-more:dark:hover:border-gray-50"
+      href="/2026-011-03.cad.solidcraft-model-dev/analysis/hub75-wood-frame/001-baseline/"
+      
+    >
+      <span class="hx:min-w-0 [word-break:break-word]">Hub75 wood frame — 001 baseline</span>
+    </a>
+  </div>
+              
+            </li></ul>
+      </div>
+            </li><li class="hx:flex hx:flex-col open"><div class="hextra-sidebar-item hx:group hx:relative hx:flex hx:items-center" data-active="false">
+    <a
+      class="hx:flex hx:items-center hx:justify-between hx:gap-2 hx:grow hx:cursor-pointer hx:rounded-sm hx:px-2 hx:py-1.5 hx:text-sm hx:transition-colors [-webkit-tap-highlight-color:transparent] [-webkit-touch-callout:none] hx:hextra-focus-visible-inset hx:ltr:pr-8 hx:rtl:pl-8 hx:text-gray-500 hx:hover:bg-gray-100 hx:hover:text-gray-900 hx:contrast-more:border hx:contrast-more:border-transparent hx:contrast-more:text-gray-900 hx:contrast-more:hover:border-gray-900 hx:dark:text-neutral-400 hx:dark:hover:bg-primary-100/5 hx:dark:hover:text-gray-50 hx:contrast-more:dark:text-gray-50 hx:contrast-more:dark:hover:border-gray-50"
+      href="/2026-011-03.cad.solidcraft-model-dev/analysis/wall-hook/"
+      
+    >
+      <span class="hx:min-w-0 [word-break:break-word]">Wall Hook</span>
+    </a>
+      <button type="button" class="hextra-sidebar-collapsible-button hx:absolute hx:top-1/2 hx:-translate-y-1/2 hx:ltr:right-2 hx:rtl:left-2 hx:shrink-0 hx:cursor-pointer hx:p-0 hx:text-gray-500 hx:dark:text-neutral-400 hx:group-hover:text-gray-900 hx:dark:group-hover:text-gray-50 hx:group-data-[active=true]:text-primary-800 hx:group-data-[active=true]:dark:text-primary-600 hx:hextra-focus-visible-inset" aria-label="Toggle section" aria-expanded="true"><svg fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true" focusable="false" class="hx:h-[18px] hx:min-w-[18px] hx:rounded-xs hx:p-0.5 hx:hover:bg-gray-800/5 hx:dark:hover:bg-gray-100/5"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" class="hx:origin-center hx:transition-transform hx:rtl:-rotate-180"></path></svg></button>
+  </div>
+              <div class="hextra-sidebar-children hx:ltr:pr-0 hx:rtl:pl-0 hx:overflow-hidden">
+        <ul class='hx:relative hx:flex hx:flex-col hx:gap-1 hx:before:absolute hx:before:inset-y-1 hx:before:w-px hx:before:bg-gray-200 hx:before:content-[""] hx:ltr:ml-3 hx:ltr:pl-3 hx:ltr:before:left-0 hx:rtl:mr-3 hx:rtl:pr-3 hx:rtl:before:right-0 hx:dark:before:bg-neutral-800'><li class="hx:flex hx:flex-col "><div class="hextra-sidebar-item hx:group hx:relative hx:flex hx:items-center" data-active="false">
+    <a
+      class="hx:flex hx:items-center hx:justify-between hx:gap-2 hx:grow hx:cursor-pointer hx:rounded-sm hx:px-2 hx:py-1.5 hx:text-sm hx:transition-colors [-webkit-tap-highlight-color:transparent] [-webkit-touch-callout:none] hx:hextra-focus-visible-inset hx:text-gray-500 hx:hover:bg-gray-100 hx:hover:text-gray-900 hx:contrast-more:border hx:contrast-more:border-transparent hx:contrast-more:text-gray-900 hx:contrast-more:hover:border-gray-900 hx:dark:text-neutral-400 hx:dark:hover:bg-primary-100/5 hx:dark:hover:text-gray-50 hx:contrast-more:dark:text-gray-50 hx:contrast-more:dark:hover:border-gray-50"
+      href="/2026-011-03.cad.solidcraft-model-dev/analysis/wall-hook/001-baseline-context/"
+      
+    >
+      <span class="hx:min-w-0 [word-break:break-word]">Design reconstruction context</span>
+    </a>
+  </div>
+              
+            </li><li class="hx:flex hx:flex-col open"><div class="hextra-sidebar-item hx:group hx:relative hx:flex hx:items-center" data-active="true">
+    <a
+      class="hx:flex hx:items-center hx:justify-between hx:gap-2 hx:grow hx:cursor-pointer hx:rounded-sm hx:px-2 hx:py-1.5 hx:text-sm hx:transition-colors [-webkit-tap-highlight-color:transparent] [-webkit-touch-callout:none] hx:hextra-focus-visible-inset hextra-sidebar-active-item hx:bg-primary-100 hx:font-semibold hx:text-primary-800 hx:contrast-more:border hx:contrast-more:border-primary-500 hx:dark:bg-primary-400/10 hx:dark:text-primary-600 hx:contrast-more:dark:border-primary-500"
+      href="/2026-011-03.cad.solidcraft-model-dev/analysis/wall-hook/001-baseline-reproduction/"
+      
+    >
+      <span class="hx:min-w-0 [word-break:break-word]">Forge reproduction</span>
+    </a>
+  </div>
+  
+  
+  
+    <ul
+      class='hx:flex hx:flex-col hx:gap-1 hx:relative hx:before:absolute hx:before:inset-y-1 hx:before:w-px hx:before:bg-gray-200 hx:before:content-[""] hx:dark:before:bg-neutral-800 hx:ltr:pl-3 hx:ltr:before:left-0 hx:rtl:pr-3 hx:rtl:before:right-0 hx:ltr:ml-3 hx:rtl:mr-3'
+    ><li>
+              <a
+                href="#native-measurement-and-history-checks"
+                class="hx:flex hx:rounded-sm hx:px-2 hx:py-1.5 hx:text-sm hx:transition-colors [word-break:break-word] hx:cursor-pointer [-webkit-tap-highlight-color:transparent] [-webkit-touch-callout:none] hx:contrast-more:border hx:gap-2 hx:before:opacity-25 hx:before:content-['#'] hx:text-gray-500 hx:hover:bg-gray-100 hx:hover:text-gray-900 hx:dark:text-neutral-400 hx:dark:hover:bg-primary-100/5 hx:dark:hover:text-gray-50 hx:contrast-more:text-gray-900 hx:contrast-more:dark:text-gray-50 hx:contrast-more:border-transparent hx:contrast-more:hover:border-gray-900 hx:contrast-more:dark:hover:border-gray-50"
+              >Native measurement and history checks</a>
+            </li>
+          <li>
+              <a
+                href="#generated-forge-model"
+                class="hx:flex hx:rounded-sm hx:px-2 hx:py-1.5 hx:text-sm hx:transition-colors [word-break:break-word] hx:cursor-pointer [-webkit-tap-highlight-color:transparent] [-webkit-touch-callout:none] hx:contrast-more:border hx:gap-2 hx:before:opacity-25 hx:before:content-['#'] hx:text-gray-500 hx:hover:bg-gray-100 hx:hover:text-gray-900 hx:dark:text-neutral-400 hx:dark:hover:bg-primary-100/5 hx:dark:hover:text-gray-50 hx:contrast-more:text-gray-900 hx:contrast-more:dark:text-gray-50 hx:contrast-more:border-transparent hx:contrast-more:hover:border-gray-900 hx:contrast-more:dark:hover:border-gray-50"
+              >Generated Forge model</a>
+            </li>
+          <li>
+              <a
+                href="#limits"
+                class="hx:flex hx:rounded-sm hx:px-2 hx:py-1.5 hx:text-sm hx:transition-colors [word-break:break-word] hx:cursor-pointer [-webkit-tap-highlight-color:transparent] [-webkit-touch-callout:none] hx:contrast-more:border hx:gap-2 hx:before:opacity-25 hx:before:content-['#'] hx:text-gray-500 hx:hover:bg-gray-100 hx:hover:text-gray-900 hx:dark:text-neutral-400 hx:dark:hover:bg-primary-100/5 hx:dark:hover:text-gray-50 hx:contrast-more:text-gray-900 hx:contrast-more:dark:text-gray-50 hx:contrast-more:border-transparent hx:contrast-more:hover:border-gray-900 hx:contrast-more:dark:hover:border-gray-50"
+              >Limits</a>
+            </li>
+          </ul>
+  
+              
+            </li><li class="hx:flex hx:flex-col "><div class="hextra-sidebar-item hx:group hx:relative hx:flex hx:items-center" data-active="false">
+    <a
+      class="hx:flex hx:items-center hx:justify-between hx:gap-2 hx:grow hx:cursor-pointer hx:rounded-sm hx:px-2 hx:py-1.5 hx:text-sm hx:transition-colors [-webkit-tap-highlight-color:transparent] [-webkit-touch-callout:none] hx:hextra-focus-visible-inset hx:text-gray-500 hx:hover:bg-gray-100 hx:hover:text-gray-900 hx:contrast-more:border hx:contrast-more:border-transparent hx:contrast-more:text-gray-900 hx:contrast-more:hover:border-gray-900 hx:dark:text-neutral-400 hx:dark:hover:bg-primary-100/5 hx:dark:hover:text-gray-50 hx:contrast-more:dark:text-gray-50 hx:contrast-more:dark:hover:border-gray-50"
+      href="/2026-011-03.cad.solidcraft-model-dev/analysis/wall-hook/001-baseline/"
+      
+    >
+      <span class="hx:min-w-0 [word-break:break-word]">Wall hook — 001 baseline</span>
+    </a>
+  </div>
+              
+            </li><li class="hx:flex hx:flex-col "><div class="hextra-sidebar-item hx:group hx:relative hx:flex hx:items-center" data-active="false">
+    <a
+      class="hx:flex hx:items-center hx:justify-between hx:gap-2 hx:grow hx:cursor-pointer hx:rounded-sm hx:px-2 hx:py-1.5 hx:text-sm hx:transition-colors [-webkit-tap-highlight-color:transparent] [-webkit-touch-callout:none] hx:hextra-focus-visible-inset hx:text-gray-500 hx:hover:bg-gray-100 hx:hover:text-gray-900 hx:contrast-more:border hx:contrast-more:border-transparent hx:contrast-more:text-gray-900 hx:contrast-more:hover:border-gray-900 hx:dark:text-neutral-400 hx:dark:hover:bg-primary-100/5 hx:dark:hover:text-gray-50 hx:contrast-more:dark:text-gray-50 hx:contrast-more:dark:hover:border-gray-50"
+      href="/2026-011-03.cad.solidcraft-model-dev/analysis/wall-hook/001-baseline-steps/"
+      
+    >
+      <span class="hx:min-w-0 [word-break:break-word]">Wall hook — construction steps</span>
+    </a>
+  </div>
+              
+            </li></ul>
+      </div>
+            </li></ul>
+      </div></li>
+    </ul>
+
+    <div class="hx:max-xl:hidden hx:h-0 hx:w-64 hx:shrink-0"></div></div>
+  
+  
+    <div class="hx:md:hidden  hx:sticky hx:bottom-0 hx:max-h-(--menu-height) hx:bg-white hx:dark:bg-dark hx:mx-4 hx:py-4 hx:shadow-[0_-12px_16px_#fff] hx:flex hx:items-center hx:gap-2 hx:border-gray-200 hx:dark:border-neutral-800 hx:dark:shadow-[0_-12px_16px_#111] hx:contrast-more:border-neutral-400 hx:contrast-more:shadow-none hx:contrast-more:dark:shadow-none hx:border-t" data-toggle-animation="show"><div class="hx:flex hx:grow hx:flex-col"><div class="hx:flex hx:justify-items-start hx:group" data-theme="light">
+  <button
+    title="Change theme"
+    data-state="closed"
+    data-location="bottom"
+    class="hextra-theme-toggle hx:cursor-pointer hx:rounded-md hx:text-left hx:font-medium hx:h-7 hx:px-2 hx:text-xs hx:hover:bg-gray-100 hx:hover:text-gray-900 hx:dark:hover:bg-primary-100/5 hx:dark:hover:text-gray-50 hx:font-medium hx:text-gray-600 hx:transition-colors hx:dark:text-gray-400 hx:grow"
+    type="button"
+    aria-label="Change theme"
+    aria-expanded="false"
+    aria-haspopup="menu"
+  >
+    <div class="hx:flex hx:items-center hx:gap-2 hx:capitalize"><svg height=12 class="hx:group-data-[theme=dark]:hidden hx:group-data-[theme=system]:hidden" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"/></svg><span class="hx:group-data-[theme=dark]:hidden hx:group-data-[theme=system]:hidden">Light</span><svg height=12 class="hx:group-data-[theme=light]:hidden hx:group-data-[theme=system]:hidden" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"/></svg><span class="hx:group-data-[theme=light]:hidden hx:group-data-[theme=system]:hidden">Dark</span><svg height=12 class="hx:group-data-[theme=dark]:hidden hx:group-data-[theme=light]:hidden" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"  fill="currentColor">
+  <path d="M 11.996094,2 C 6.4986225,2.0192368 2.03125,6.5024993 2.03125,12 c 0,5.497501 4.4673725,9.980763 9.964844,10 H 12 12.0039 c 5.497471,-0.01924 9.964844,-4.502499 9.964844,-10 0,-5.4975007 -4.467373,-9.9807632 -9.964844,-10 H 12 Z M 12,4 c 4.417218,0.017598 7.96875,3.5822356 7.96875,8 0,4.417764 -3.551532,7.982402 -7.96875,8 z" />
+</svg>
+<span class="hx:group-data-[theme=dark]:hidden hx:group-data-[theme=light]:hidden">System</span></div>
+  </button>
+  <ul
+    class="hextra-theme-toggle-options hx:hidden hx:z-20 hx:max-h-64 hx:overflow-auto hx:rounded-lg hx:border hx:border-gray-200 hx:bg-white hx:p-1 hx:text-sm hx:shadow-lg hx:dark:border-neutral-700 hx:dark:bg-neutral-900"
+    style="position: fixed; inset: auto auto 0px 0px; margin: 0px; min-width: 100px;"
+    data-theme="light"
+    role="menu"
+  >
+    <li role="none" class="hx:flex hx:flex-col">
+      <button
+        type="button"
+        role="menuitemradio"
+        aria-checked="true"
+        tabindex="-1"
+        data-item="light"
+        class="hx:text-gray-700 hx:dark:text-gray-300 hx:hover:bg-gray-100 hx:hover:text-gray-900 hx:dark:hover:bg-neutral-800 hx:dark:hover:text-gray-100 hx:relative hx:cursor-pointer hx:whitespace-nowrap hx:rounded-sm hx:py-1.5 hx:transition-colors hx:ltr:pl-3 hx:ltr:pr-9 hx:rtl:pr-3 hx:rtl:pl-9 hx:text-left hx:w-full hx:bg-transparent hx:border-0"
+      >
+        Light
+         <span class="hx:absolute hx:inset-y-0 hx:flex hx:items-center hx:ltr:right-3 hx:rtl:left-3 hx:group-data-[theme=dark]:hidden hx:group-data-[theme=system]:hidden"><svg height=1em width=1em xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg></span>
+      </button>
+    </li>
+    <li role="none" class="hx:flex hx:flex-col">
+      <button
+        type="button"
+        role="menuitemradio"
+        aria-checked="false"
+        tabindex="-1"
+        data-item="dark"
+        class="hx:text-gray-700 hx:dark:text-gray-300 hx:hover:bg-gray-100 hx:hover:text-gray-900 hx:dark:hover:bg-neutral-800 hx:dark:hover:text-gray-100 hx:relative hx:cursor-pointer hx:whitespace-nowrap hx:rounded-sm hx:py-1.5 hx:transition-colors hx:ltr:pl-3 hx:ltr:pr-9 hx:rtl:pr-3 hx:rtl:pl-9 hx:text-left hx:w-full hx:bg-transparent hx:border-0"
+      >
+        Dark
+         <span class="hx:absolute hx:inset-y-0 hx:flex hx:items-center hx:ltr:right-3 hx:rtl:left-3 hx:group-data-[theme=light]:hidden hx:group-data-[theme=system]:hidden"><svg height=1em width=1em xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg></span>
+      </button>
+    </li>
+    <li role="none" class="hx:flex hx:flex-col">
+      <button
+        type="button"
+        role="menuitemradio"
+        aria-checked="false"
+        tabindex="-1"
+        data-item="system"
+        class="hx:text-gray-700 hx:dark:text-gray-300 hx:hover:bg-gray-100 hx:hover:text-gray-900 hx:dark:hover:bg-neutral-800 hx:dark:hover:text-gray-100 hx:relative hx:cursor-pointer hx:whitespace-nowrap hx:rounded-sm hx:py-1.5 hx:transition-colors hx:ltr:pl-3 hx:ltr:pr-9 hx:rtl:pr-3 hx:rtl:pl-9 hx:text-left hx:w-full hx:bg-transparent hx:border-0"
+      >
+        System
+         <span class="hx:absolute hx:inset-y-0 hx:flex hx:items-center hx:ltr:right-3 hx:rtl:left-3 hx:group-data-[theme=dark]:hidden hx:group-data-[theme=light]:hidden"><svg height=1em width=1em xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg></span>
+      </button>
+    </li>
+  </ul>
+</div>
+</div></div></aside>
+    
+<nav class="hextra-toc hx:order-last hx:hidden hx:w-64 hx:shrink-0 hx:xl:block hx:print:hidden hx:px-4" aria-label="Table of contents">
+    <div class="hextra-scrollbar hx:sticky hx:top-[var(--hextra-navbar-height)] hx:overflow-y-auto hx:pr-4 hx:pt-6 hx:text-sm [hyphens:auto] hx:max-h-[calc(100vh-var(--hextra-navbar-height)-env(safe-area-inset-bottom))] hx:ltr:-mr-4 hx:rtl:-ml-4"><p class="hx:mb-4 hx:font-semibold hx:tracking-tight">On this page</p><ul>
+      <li class="hx:my-2 hx:scroll-my-6 hx:scroll-py-6">
+        <a class="hx:font-medium hx:inline-block hx:rounded-sm hx:text-gray-500 hx:hover:text-gray-900 hx:dark:text-gray-400 hx:dark:hover:text-gray-300 hx:contrast-more:text-gray-900 hx:contrast-more:underline hx:contrast-more:dark:text-gray-50 hx:w-full hx:wrap-break-word hx:hextra-focus-visible-inset" href="#native-measurement-and-history-checks">Native measurement and history checks
+        </a>
+      </li>
+      <li class="hx:my-2 hx:scroll-my-6 hx:scroll-py-6">
+        <a class="hx:font-medium hx:inline-block hx:rounded-sm hx:text-gray-500 hx:hover:text-gray-900 hx:dark:text-gray-400 hx:dark:hover:text-gray-300 hx:contrast-more:text-gray-900 hx:contrast-more:underline hx:contrast-more:dark:text-gray-50 hx:w-full hx:wrap-break-word hx:hextra-focus-visible-inset" href="#generated-forge-model">Generated Forge model
+        </a>
+      </li>
+      <li class="hx:my-2 hx:scroll-my-6 hx:scroll-py-6">
+        <a class="hx:font-medium hx:inline-block hx:rounded-sm hx:text-gray-500 hx:hover:text-gray-900 hx:dark:text-gray-400 hx:dark:hover:text-gray-300 hx:contrast-more:text-gray-900 hx:contrast-more:underline hx:contrast-more:dark:text-gray-50 hx:w-full hx:wrap-break-word hx:hextra-focus-visible-inset" href="#limits">Limits
+        </a>
+      </li></ul>
+      <div class="hx:mt-8 hx:border-t hx:bg-white hx:pt-8 hx:shadow-[0_-12px_16px_white] hx:dark:bg-dark hx:dark:shadow-[0_-12px_16px_#111] hx:sticky hx:bottom-0 hx:flex hx:flex-col hx:items-start hx:gap-2 hx:pb-8 hx:border-gray-200 hx:dark:border-neutral-800 hx:contrast-more:border-t hx:contrast-more:border-neutral-400 hx:contrast-more:shadow-none hx:contrast-more:dark:border-neutral-400">
+        <button id="backToTop" tabindex="-1" class="hx:cursor-pointer hx:transition-all hx:duration-75 hx:opacity-0 hx:text-xs hx:font-medium hx:text-gray-500 hx:hover:text-gray-900 hx:dark:text-gray-400 hx:dark:hover:text-gray-100 hx:contrast-more:text-gray-800 hx:contrast-more:dark:text-gray-50">
+          <span>Scroll to top</span>
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true" focusable="false" class="hx:inline hx:ltr:ml-1 hx:rtl:mr-1 hx:h-3.5 hx:w-3.5 hx:rounded-full hx:border hx:border-gray-500 hx:hover:border-gray-900 hx:dark:border-gray-400 hx:dark:hover:border-gray-100 hx:contrast-more:border-gray-800 hx:contrast-more:dark:border-gray-50">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 15.75l7.5-7.5 7.5 7.5" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+
+    <article class="hx:w-full hx:break-words hx:flex hx:min-h-[calc(100vh-var(--hextra-navbar-height))] hx:min-w-0 hx:justify-center hx:pb-8 hx:pr-[calc(env(safe-area-inset-right)-1.5rem)]">
+      <main id="content" class="hx:w-full hx:min-w-0 hextra-max-content-width hx:px-6 hx:pt-4 hx:md:px-12">
+        
+        
+        <br class="hx:mt-1.5 hx:text-sm" />
+        <h1 class="hx:text-center hx:mt-2 hx:text-4xl hx:font-bold hx:tracking-tight hx:text-slate-900 hx:dark:text-slate-100">Forge reproduction</h1>
+        <div class="hx:mb-16"></div>
+        <div class="content">
+          
+          <p><a href="../001-baseline/">Back to full analysis</a></p>
+<p><strong>Status: pass</strong> — complete</p>
+<p>Native measurement and history screening, not exact BREP equivalence</p>
+<table>
+	<thead>
+			<tr>
+					<th>Original</th>
+					<th>Reconstructed</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td><img src="https://raw.githubusercontent.com/brainboxemb/2026-011-03.cad.solidcraft-model-dev/4d84786d41ffefb483a763f77f268473d034730d/main/wall-hook/001-baseline/preview.png" alt="Original"  loading="lazy" /></td>
+					<td><img src="https://raw.githubusercontent.com/brainboxemb/2026-011-03.cad.solidcraft-model-dev/4d84786d41ffefb483a763f77f268473d034730d/main/wall-hook/001-baseline/reproduction/preview.png" alt="Reconstructed"  loading="lazy" /></td>
+			</tr>
+	</tbody>
+</table>
+<p>Native previews are independently framed; the images are not the verification.</p>
+<ul>
+<li><a href="https://raw.githubusercontent.com/brainboxemb/2026-011-03.cad.solidcraft-model-dev/4d84786d41ffefb483a763f77f268473d034730d/main/wall-hook/001-baseline/reproduction/model.py" target="_blank" rel="noopener">model.py</a></li>
+<li><a href="https://raw.githubusercontent.com/brainboxemb/2026-011-03.cad.solidcraft-model-dev/4d84786d41ffefb483a763f77f268473d034730d/main/wall-hook/001-baseline/reproduction/model.sc" target="_blank" rel="noopener">model.sc</a></li>
+<li><a href="https://raw.githubusercontent.com/brainboxemb/2026-011-03.cad.solidcraft-model-dev/4d84786d41ffefb483a763f77f268473d034730d/main/wall-hook/001-baseline/reproduction/compiled.json" target="_blank" rel="noopener">compiled.json</a></li>
+<li><a href="https://raw.githubusercontent.com/brainboxemb/2026-011-03.cad.solidcraft-model-dev/4d84786d41ffefb483a763f77f268473d034730d/main/wall-hook/001-baseline/reproduction/mapping.json" target="_blank" rel="noopener">mapping.json</a></li>
+<li><a href="https://raw.githubusercontent.com/brainboxemb/2026-011-03.cad.solidcraft-model-dev/4d84786d41ffefb483a763f77f268473d034730d/main/wall-hook/001-baseline/reproduction/replay-log.json" target="_blank" rel="noopener">replay-log.json</a></li>
+<li><a href="https://raw.githubusercontent.com/brainboxemb/2026-011-03.cad.solidcraft-model-dev/4d84786d41ffefb483a763f77f268473d034730d/main/wall-hook/001-baseline/reproduction/results.json" target="_blank" rel="noopener">results.json</a></li>
+<li><a href="https://raw.githubusercontent.com/brainboxemb/2026-011-03.cad.solidcraft-model-dev/4d84786d41ffefb483a763f77f268473d034730d/main/wall-hook/001-baseline/reproduction/snapshot.json" target="_blank" rel="noopener">snapshot.json</a></li>
+<li><a href="https://raw.githubusercontent.com/brainboxemb/2026-011-03.cad.solidcraft-model-dev/4d84786d41ffefb483a763f77f268473d034730d/main/wall-hook/001-baseline/reproduction/comparison.json" target="_blank" rel="noopener">comparison.json</a></li>
+<li><a href="https://raw.githubusercontent.com/brainboxemb/2026-011-03.cad.solidcraft-model-dev/4d84786d41ffefb483a763f77f268473d034730d/main/wall-hook/001-baseline/reproduction/reproduction.json" target="_blank" rel="noopener">reproduction.json</a></li>
+</ul>
+<h2 data-hextra-search-id="native-measurement-and-history-checks">Native measurement and history checks<span class="hx:absolute hx:-mt-20" id="native-measurement-and-history-checks"></span>
+    <a href="#native-measurement-and-history-checks" class="subheading-anchor" aria-label="Permalink for this section"></a></h2><table>
+	<thead>
+			<tr>
+					<th>Check</th>
+					<th>Result</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>body count</td>
+					<td>Pass</td>
+			</tr>
+			<tr>
+					<td>closed</td>
+					<td>Pass</td>
+			</tr>
+			<tr>
+					<td>bounds</td>
+					<td>Pass</td>
+			</tr>
+			<tr>
+					<td>volume_mm3</td>
+					<td>Pass</td>
+			</tr>
+			<tr>
+					<td>area_mm2</td>
+					<td>Pass</td>
+			</tr>
+			<tr>
+					<td>center_of_mass</td>
+					<td>Pass</td>
+			</tr>
+			<tr>
+					<td>face types</td>
+					<td>Pass</td>
+			</tr>
+			<tr>
+					<td>ordered feature types</td>
+					<td>Pass</td>
+			</tr>
+			<tr>
+					<td>native warning inventory</td>
+					<td>Pass</td>
+			</tr>
+			<tr>
+					<td>kernel shell count</td>
+					<td>Pass</td>
+			</tr>
+	</tbody>
+</table>
+<h2 data-hextra-search-id="generated-forge-model">Generated Forge model<span class="hx:absolute hx:-mt-20" id="generated-forge-model"></span>
+    <a href="#generated-forge-model" class="subheading-anchor" aria-label="Permalink for this section"></a></h2><div class="hextra-code-block hx:relative hx:mt-6 hx:first:mt-0 hx:group/code">
+
+<div><div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-python" data-lang="python"><span style="display:flex;"><span><span style="color:#e6db74">&#34;&#34;&#34;Generated from native evidence; independent editable feature values, not recovered design intent.&#34;&#34;&#34;</span>
+</span></span><span style="display:flex;"><span><span style="color:#f92672">from</span> scpf <span style="color:#f92672">import</span> Sketch, Polygon2D, Cylinder, Cone, Anchor, Axis, Hole, CountersinkHole
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">class</span> <span style="color:#a6e22e">Reconstructed</span>:
+</span></span><span style="display:flex;"><span>    f4_distance <span style="color:#f92672">=</span> <span style="color:#ae81ff">15.0</span>
+</span></span><span style="display:flex;"><span>    f5_radius <span style="color:#f92672">=</span> <span style="color:#ae81ff">2.0</span>
+</span></span><span style="display:flex;"><span>    f7_distance <span style="color:#f92672">=</span> <span style="color:#ae81ff">15.0</span>
+</span></span><span style="display:flex;"><span>    f8_radius <span style="color:#f92672">=</span> <span style="color:#ae81ff">2.0</span>
+</span></span><span style="display:flex;"><span>    f9_radius <span style="color:#f92672">=</span> <span style="color:#ae81ff">8.0</span>
+</span></span><span style="display:flex;"><span>    f9_height <span style="color:#f92672">=</span> <span style="color:#ae81ff">26.0</span>
+</span></span><span style="display:flex;"><span>    f10_distance <span style="color:#f92672">=</span> <span style="color:#ae81ff">1.5</span>
+</span></span><span style="display:flex;"><span>    f11_diameter <span style="color:#f92672">=</span> <span style="color:#ae81ff">4.2</span>
+</span></span><span style="display:flex;"><span>    f11_depth <span style="color:#f92672">=</span> <span style="color:#ae81ff">6.0</span>
+</span></span><span style="display:flex;"><span>    f11_countersink_diameter <span style="color:#f92672">=</span> <span style="color:#ae81ff">6.2</span>
+</span></span><span style="display:flex;"><span>    f11_countersink_angle <span style="color:#f92672">=</span> <span style="color:#ae81ff">90.0</span>
+</span></span><span style="display:flex;"><span>    f12_diameter <span style="color:#f92672">=</span> <span style="color:#ae81ff">4.2</span>
+</span></span><span style="display:flex;"><span>    f12_depth <span style="color:#f92672">=</span> <span style="color:#ae81ff">6.0</span>
+</span></span><span style="display:flex;"><span>    f12_countersink_diameter <span style="color:#f92672">=</span> <span style="color:#ae81ff">4.8</span>
+</span></span><span style="display:flex;"><span>    f12_countersink_angle <span style="color:#f92672">=</span> <span style="color:#ae81ff">90.0</span>
+</span></span><span style="display:flex;"><span>    f13_diameter <span style="color:#f92672">=</span> <span style="color:#ae81ff">4.2</span>
+</span></span><span style="display:flex;"><span>    f13_depth <span style="color:#f92672">=</span> <span style="color:#ae81ff">6.0</span>
+</span></span><span style="display:flex;"><span>    f13_countersink_diameter <span style="color:#f92672">=</span> <span style="color:#ae81ff">6.2</span>
+</span></span><span style="display:flex;"><span>    f13_countersink_angle <span style="color:#f92672">=</span> <span style="color:#ae81ff">90.0</span>
+</span></span><span style="display:flex;"><span>    f14_diameter <span style="color:#f92672">=</span> <span style="color:#ae81ff">4.2</span>
+</span></span><span style="display:flex;"><span>    f14_depth <span style="color:#f92672">=</span> <span style="color:#ae81ff">6.0</span>
+</span></span><span style="display:flex;"><span>    f14_countersink_diameter <span style="color:#f92672">=</span> <span style="color:#ae81ff">4.8</span>
+</span></span><span style="display:flex;"><span>    f14_countersink_angle <span style="color:#f92672">=</span> <span style="color:#ae81ff">90.0</span>
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">def</span> <span style="color:#a6e22e">build</span>(self):
+</span></span><span style="display:flex;"><span>        <span style="color:#75715e"># Native feature 3: Sketch</span>
+</span></span><span style="display:flex;"><span>        <span style="color:#66d9ef">with</span> Sketch(name<span style="color:#f92672">=</span><span style="color:#e6db74">&#39;d1_WallHook__Sharp hook side profile&#39;</span>, plane<span style="color:#f92672">=</span><span style="color:#e6db74">&#39;XZ&#39;</span>) <span style="color:#66d9ef">as</span> s3:
+</span></span><span style="display:flex;"><span>            s3<span style="color:#f92672">.</span>add(Polygon2D([(<span style="color:#ae81ff">0.0</span>, <span style="color:#ae81ff">0.0</span>), (<span style="color:#ae81ff">6.0</span>, <span style="color:#f92672">-</span><span style="color:#ae81ff">0.0</span>), (<span style="color:#ae81ff">32.0</span>, <span style="color:#f92672">-</span><span style="color:#ae81ff">26.0</span>), (<span style="color:#ae81ff">32.0</span>, <span style="color:#f92672">-</span><span style="color:#ae81ff">42.0</span>), (<span style="color:#ae81ff">26.0</span>, <span style="color:#f92672">-</span><span style="color:#ae81ff">42.0</span>), (<span style="color:#ae81ff">26.0</span>, <span style="color:#f92672">-</span><span style="color:#ae81ff">32.0</span>), (<span style="color:#ae81ff">6.0</span>, <span style="color:#f92672">-</span><span style="color:#ae81ff">32.0</span>), (<span style="color:#ae81ff">6.0</span>, <span style="color:#f92672">-</span><span style="color:#ae81ff">57.0</span>), (<span style="color:#ae81ff">0.0</span>, <span style="color:#f92672">-</span><span style="color:#ae81ff">57.0</span>)], plane<span style="color:#f92672">=</span><span style="color:#e6db74">&#39;XZ&#39;</span>))
+</span></span><span style="display:flex;"><span>        <span style="color:#75715e"># Native feature 4: ExtrudeFeature</span>
+</span></span><span style="display:flex;"><span>        body <span style="color:#f92672">=</span> s3<span style="color:#f92672">.</span>extrude(self<span style="color:#f92672">.</span>f4_distance, sym<span style="color:#f92672">=</span><span style="color:#66d9ef">True</span>)
+</span></span><span style="display:flex;"><span>        <span style="color:#75715e"># Native feature 5: FilletFeature</span>
+</span></span><span style="display:flex;"><span>        body <span style="color:#f92672">=</span> body<span style="color:#f92672">.</span>fillet(self<span style="color:#f92672">.</span>f5_radius, edges<span style="color:#f92672">=</span>[(<span style="color:#ae81ff">0.0</span>, <span style="color:#ae81ff">0.0</span>, <span style="color:#ae81ff">0.0</span>), (<span style="color:#ae81ff">6.0</span>, <span style="color:#ae81ff">0.0</span>, <span style="color:#ae81ff">0.0</span>), (<span style="color:#ae81ff">32.0</span>, <span style="color:#ae81ff">0.0</span>, <span style="color:#ae81ff">26.0</span>), (<span style="color:#ae81ff">32.0</span>, <span style="color:#ae81ff">0.0</span>, <span style="color:#ae81ff">42.0</span>), (<span style="color:#ae81ff">26.0</span>, <span style="color:#ae81ff">0.0</span>, <span style="color:#ae81ff">42.0</span>), (<span style="color:#ae81ff">26.0</span>, <span style="color:#ae81ff">0.0</span>, <span style="color:#ae81ff">32.0</span>), (<span style="color:#ae81ff">6.0</span>, <span style="color:#ae81ff">0.0</span>, <span style="color:#ae81ff">32.0</span>), (<span style="color:#ae81ff">6.0</span>, <span style="color:#ae81ff">0.0</span>, <span style="color:#ae81ff">57.0</span>), (<span style="color:#ae81ff">0.0</span>, <span style="color:#ae81ff">0.0</span>, <span style="color:#ae81ff">57.0</span>)])
+</span></span><span style="display:flex;"><span>        <span style="color:#75715e"># Native feature 6: Sketch</span>
+</span></span><span style="display:flex;"><span>        <span style="color:#66d9ef">with</span> Sketch(name<span style="color:#f92672">=</span><span style="color:#e6db74">&#39;d1_WallHook__Sharp triangular gusset window&#39;</span>, plane<span style="color:#f92672">=</span><span style="color:#e6db74">&#39;XZ&#39;</span>) <span style="color:#66d9ef">as</span> s6:
+</span></span><span style="display:flex;"><span>            s6<span style="color:#f92672">.</span>add(Polygon2D([(<span style="color:#ae81ff">6.0</span>, <span style="color:#f92672">-</span><span style="color:#ae81ff">8.485281374238571</span>), (<span style="color:#ae81ff">23.51471862576143</span>, <span style="color:#f92672">-</span><span style="color:#ae81ff">26.0</span>), (<span style="color:#ae81ff">6.0</span>, <span style="color:#f92672">-</span><span style="color:#ae81ff">26.0</span>)], plane<span style="color:#f92672">=</span><span style="color:#e6db74">&#39;XZ&#39;</span>))
+</span></span><span style="display:flex;"><span>        <span style="color:#75715e"># Native feature 7: ExtrudeFeature</span>
+</span></span><span style="display:flex;"><span>        body <span style="color:#f92672">=</span> body <span style="color:#f92672">-</span> s6<span style="color:#f92672">.</span>extrude(self<span style="color:#f92672">.</span>f7_distance, sym<span style="color:#f92672">=</span><span style="color:#66d9ef">True</span>)
+</span></span><span style="display:flex;"><span>        <span style="color:#75715e"># Native feature 8: FilletFeature</span>
+</span></span><span style="display:flex;"><span>        body <span style="color:#f92672">=</span> body<span style="color:#f92672">.</span>fillet(self<span style="color:#f92672">.</span>f8_radius, edges<span style="color:#f92672">=</span>[(<span style="color:#ae81ff">6.0</span>, <span style="color:#ae81ff">0.0</span>, <span style="color:#ae81ff">8.485281374238571</span>), (<span style="color:#ae81ff">23.51471862576143</span>, <span style="color:#ae81ff">0.0</span>, <span style="color:#ae81ff">26.0</span>), (<span style="color:#ae81ff">6.0</span>, <span style="color:#ae81ff">0.0</span>, <span style="color:#ae81ff">26.0</span>)])
+</span></span><span style="display:flex;"><span>        <span style="color:#75715e"># Native feature 9: CylinderFeature</span>
+</span></span><span style="display:flex;"><span>        f9 <span style="color:#f92672">=</span> Cylinder(d<span style="color:#f92672">=</span>self<span style="color:#f92672">.</span>f9_radius, h<span style="color:#f92672">=</span>self<span style="color:#f92672">.</span>f9_height, axis<span style="color:#f92672">=</span>Axis<span style="color:#f92672">.</span>X)<span style="color:#f92672">.</span>at(<span style="color:#ae81ff">6.0</span>, <span style="color:#ae81ff">0.0</span>, <span style="color:#ae81ff">17.0</span>, anchor<span style="color:#f92672">=</span>Anchor<span style="color:#f92672">.</span>LEFT)
+</span></span><span style="display:flex;"><span>        body <span style="color:#f92672">=</span> body <span style="color:#f92672">-</span> f9
+</span></span><span style="display:flex;"><span>        <span style="color:#75715e"># Native feature 10: ChamferFeature</span>
+</span></span><span style="display:flex;"><span>        body <span style="color:#f92672">=</span> body<span style="color:#f92672">.</span>chamfer(self<span style="color:#f92672">.</span>f10_distance, edges<span style="color:#f92672">=</span>[(<span style="color:#ae81ff">20.53405056603781</span>, <span style="color:#f92672">-</span><span style="color:#ae81ff">7.5</span>, <span style="color:#ae81ff">24.76536686473018</span>), (<span style="color:#ae81ff">6.585786437626903</span>, <span style="color:#f92672">-</span><span style="color:#ae81ff">7.5</span>, <span style="color:#ae81ff">25.414213562373096</span>), (<span style="color:#ae81ff">7.23463313526982</span>, <span style="color:#f92672">-</span><span style="color:#ae81ff">7.5</span>, <span style="color:#ae81ff">11.465949433962187</span>), (<span style="color:#ae81ff">25.414213562373096</span>, <span style="color:#f92672">-</span><span style="color:#ae81ff">7.5</span>, <span style="color:#ae81ff">32.58578643762691</span>), (<span style="color:#ae81ff">6.585786437626907</span>, <span style="color:#f92672">-</span><span style="color:#ae81ff">7.5</span>, <span style="color:#ae81ff">32.58578643762691</span>), (<span style="color:#ae81ff">6.0</span>, <span style="color:#f92672">-</span><span style="color:#ae81ff">7.5</span>, <span style="color:#ae81ff">44.5</span>), (<span style="color:#ae81ff">5.4142135623731</span>, <span style="color:#f92672">-</span><span style="color:#ae81ff">7.5</span>, <span style="color:#ae81ff">56.4142135623731</span>), (<span style="color:#ae81ff">3.0</span>, <span style="color:#f92672">-</span><span style="color:#ae81ff">7.5</span>, <span style="color:#ae81ff">57.0</span>), (<span style="color:#ae81ff">0.5857864376269004</span>, <span style="color:#f92672">-</span><span style="color:#ae81ff">7.5</span>, <span style="color:#ae81ff">56.4142135623731</span>), (<span style="color:#ae81ff">0.0</span>, <span style="color:#f92672">-</span><span style="color:#ae81ff">7.5</span>, <span style="color:#ae81ff">28.5</span>), (<span style="color:#ae81ff">0.585786437626905</span>, <span style="color:#f92672">-</span><span style="color:#ae81ff">7.5</span>, <span style="color:#ae81ff">0.5857864376269051</span>), (<span style="color:#ae81ff">3.585786437626905</span>, <span style="color:#f92672">-</span><span style="color:#ae81ff">7.5</span>, <span style="color:#ae81ff">0.0</span>), (<span style="color:#ae81ff">5.936939739983989</span>, <span style="color:#f92672">-</span><span style="color:#ae81ff">7.500000000000001</span>, <span style="color:#ae81ff">0.15224093497742663</span>), (<span style="color:#ae81ff">19.0</span>, <span style="color:#f92672">-</span><span style="color:#ae81ff">7.5</span>, <span style="color:#ae81ff">13.0</span>), (<span style="color:#ae81ff">31.847759065022572</span>, <span style="color:#f92672">-</span><span style="color:#ae81ff">7.500000000000001</span>, <span style="color:#ae81ff">26.063060260016012</span>), (<span style="color:#ae81ff">32.0</span>, <span style="color:#f92672">-</span><span style="color:#ae81ff">7.5</span>, <span style="color:#ae81ff">33.41421356237309</span>), (<span style="color:#ae81ff">31.414213562373092</span>, <span style="color:#f92672">-</span><span style="color:#ae81ff">7.5</span>, <span style="color:#ae81ff">41.41421356237309</span>), (<span style="color:#ae81ff">29.0</span>, <span style="color:#f92672">-</span><span style="color:#ae81ff">7.5</span>, <span style="color:#ae81ff">42.0</span>), (<span style="color:#ae81ff">26.58578643762691</span>, <span style="color:#f92672">-</span><span style="color:#ae81ff">7.5</span>, <span style="color:#ae81ff">41.41421356237309</span>), (<span style="color:#ae81ff">26.0</span>, <span style="color:#f92672">-</span><span style="color:#ae81ff">7.5</span>, <span style="color:#ae81ff">37.0</span>), (<span style="color:#ae81ff">16.0</span>, <span style="color:#f92672">-</span><span style="color:#ae81ff">7.5</span>, <span style="color:#ae81ff">32.0</span>), (<span style="color:#ae81ff">13.343145750507619</span>, <span style="color:#f92672">-</span><span style="color:#ae81ff">7.5</span>, <span style="color:#ae81ff">26.0</span>), (<span style="color:#ae81ff">14.757359312880716</span>, <span style="color:#f92672">-</span><span style="color:#ae81ff">7.5</span>, <span style="color:#ae81ff">17.242640687119287</span>), (<span style="color:#ae81ff">6.0</span>, <span style="color:#f92672">-</span><span style="color:#ae81ff">7.5</span>, <span style="color:#ae81ff">18.656854249492383</span>), (<span style="color:#ae81ff">20.53405056603781</span>, <span style="color:#ae81ff">7.5</span>, <span style="color:#ae81ff">24.76536686473018</span>), (<span style="color:#ae81ff">6.585786437626903</span>, <span style="color:#ae81ff">7.5</span>, <span style="color:#ae81ff">25.414213562373096</span>), (<span style="color:#ae81ff">7.23463313526982</span>, <span style="color:#ae81ff">7.499999999999998</span>, <span style="color:#ae81ff">11.465949433962187</span>), (<span style="color:#ae81ff">25.414213562373096</span>, <span style="color:#ae81ff">7.5</span>, <span style="color:#ae81ff">32.58578643762691</span>), (<span style="color:#ae81ff">6.585786437626907</span>, <span style="color:#ae81ff">7.5</span>, <span style="color:#ae81ff">32.58578643762691</span>), (<span style="color:#ae81ff">16.0</span>, <span style="color:#ae81ff">7.5</span>, <span style="color:#ae81ff">32.0</span>), (<span style="color:#ae81ff">26.0</span>, <span style="color:#ae81ff">7.5</span>, <span style="color:#ae81ff">37.0</span>), (<span style="color:#ae81ff">26.58578643762691</span>, <span style="color:#ae81ff">7.5</span>, <span style="color:#ae81ff">41.41421356237309</span>), (<span style="color:#ae81ff">29.0</span>, <span style="color:#ae81ff">7.5</span>, <span style="color:#ae81ff">42.0</span>), (<span style="color:#ae81ff">31.414213562373092</span>, <span style="color:#ae81ff">7.5</span>, <span style="color:#ae81ff">41.41421356237309</span>), (<span style="color:#ae81ff">32.0</span>, <span style="color:#ae81ff">7.5</span>, <span style="color:#ae81ff">33.41421356237309</span>), (<span style="color:#ae81ff">31.847759065022572</span>, <span style="color:#ae81ff">7.499999999999999</span>, <span style="color:#ae81ff">26.063060260016012</span>), (<span style="color:#ae81ff">19.0</span>, <span style="color:#ae81ff">7.5</span>, <span style="color:#ae81ff">13.0</span>), (<span style="color:#ae81ff">5.936939739983989</span>, <span style="color:#ae81ff">7.500000000000001</span>, <span style="color:#ae81ff">0.15224093497742708</span>), (<span style="color:#ae81ff">3.585786437626905</span>, <span style="color:#ae81ff">7.5</span>, <span style="color:#ae81ff">0.0</span>), (<span style="color:#ae81ff">0.585786437626905</span>, <span style="color:#ae81ff">7.5</span>, <span style="color:#ae81ff">0.585786437626905</span>), (<span style="color:#ae81ff">0.0</span>, <span style="color:#ae81ff">7.5</span>, <span style="color:#ae81ff">28.5</span>), (<span style="color:#ae81ff">0.5857864376269004</span>, <span style="color:#ae81ff">7.5</span>, <span style="color:#ae81ff">56.4142135623731</span>), (<span style="color:#ae81ff">3.0</span>, <span style="color:#ae81ff">7.5</span>, <span style="color:#ae81ff">57.0</span>), (<span style="color:#ae81ff">5.4142135623731</span>, <span style="color:#ae81ff">7.5</span>, <span style="color:#ae81ff">56.4142135623731</span>), (<span style="color:#ae81ff">6.0</span>, <span style="color:#ae81ff">7.5</span>, <span style="color:#ae81ff">44.5</span>), (<span style="color:#ae81ff">6.0</span>, <span style="color:#ae81ff">7.5</span>, <span style="color:#ae81ff">18.656854249492383</span>), (<span style="color:#ae81ff">14.757359312880716</span>, <span style="color:#ae81ff">7.5</span>, <span style="color:#ae81ff">17.242640687119287</span>), (<span style="color:#ae81ff">13.343145750507619</span>, <span style="color:#ae81ff">7.5</span>, <span style="color:#ae81ff">26.0</span>)])
+</span></span><span style="display:flex;"><span>        <span style="color:#75715e"># Native feature 11: HoleFeature</span>
+</span></span><span style="display:flex;"><span>        body <span style="color:#f92672">=</span> body <span style="color:#f92672">-</span> CountersinkHole(d<span style="color:#f92672">=</span>self<span style="color:#f92672">.</span>f11_diameter, depth<span style="color:#f92672">=</span>self<span style="color:#f92672">.</span>f11_depth, direction<span style="color:#f92672">=</span>(<span style="color:#f92672">-</span><span style="color:#ae81ff">1.0</span>, <span style="color:#ae81ff">0.0</span>, <span style="color:#ae81ff">0.0</span>), countersink_d<span style="color:#f92672">=</span>self<span style="color:#f92672">.</span>f11_countersink_diameter, countersink_angle<span style="color:#f92672">=</span>self<span style="color:#f92672">.</span>f11_countersink_angle)<span style="color:#f92672">.</span>at(<span style="color:#ae81ff">6.0</span>, <span style="color:#ae81ff">0.0</span>, <span style="color:#ae81ff">47.0</span>)
+</span></span><span style="display:flex;"><span>        <span style="color:#75715e"># Native feature 12: HoleFeature</span>
+</span></span><span style="display:flex;"><span>        body <span style="color:#f92672">=</span> body <span style="color:#f92672">-</span> CountersinkHole(d<span style="color:#f92672">=</span>self<span style="color:#f92672">.</span>f12_diameter, depth<span style="color:#f92672">=</span>self<span style="color:#f92672">.</span>f12_depth, direction<span style="color:#f92672">=</span>(<span style="color:#ae81ff">1.0</span>, <span style="color:#ae81ff">0.0</span>, <span style="color:#ae81ff">0.0</span>), countersink_d<span style="color:#f92672">=</span>self<span style="color:#f92672">.</span>f12_countersink_diameter, countersink_angle<span style="color:#f92672">=</span>self<span style="color:#f92672">.</span>f12_countersink_angle)<span style="color:#f92672">.</span>at(<span style="color:#ae81ff">0.0</span>, <span style="color:#ae81ff">0.0</span>, <span style="color:#ae81ff">47.0</span>)
+</span></span><span style="display:flex;"><span>        <span style="color:#75715e"># Native feature 13: HoleFeature</span>
+</span></span><span style="display:flex;"><span>        body <span style="color:#f92672">=</span> body <span style="color:#f92672">-</span> CountersinkHole(d<span style="color:#f92672">=</span>self<span style="color:#f92672">.</span>f13_diameter, depth<span style="color:#f92672">=</span>self<span style="color:#f92672">.</span>f13_depth, direction<span style="color:#f92672">=</span>(<span style="color:#f92672">-</span><span style="color:#ae81ff">1.0</span>, <span style="color:#ae81ff">0.0</span>, <span style="color:#ae81ff">0.0</span>), countersink_d<span style="color:#f92672">=</span>self<span style="color:#f92672">.</span>f13_countersink_diameter, countersink_angle<span style="color:#f92672">=</span>self<span style="color:#f92672">.</span>f13_countersink_angle)<span style="color:#f92672">.</span>at(<span style="color:#ae81ff">6.0</span>, <span style="color:#ae81ff">0.0</span>, <span style="color:#ae81ff">17.0</span>)
+</span></span><span style="display:flex;"><span>        <span style="color:#75715e"># Native feature 14: HoleFeature</span>
+</span></span><span style="display:flex;"><span>        body <span style="color:#f92672">=</span> body <span style="color:#f92672">-</span> CountersinkHole(d<span style="color:#f92672">=</span>self<span style="color:#f92672">.</span>f14_diameter, depth<span style="color:#f92672">=</span>self<span style="color:#f92672">.</span>f14_depth, direction<span style="color:#f92672">=</span>(<span style="color:#ae81ff">1.0</span>, <span style="color:#ae81ff">0.0</span>, <span style="color:#ae81ff">0.0</span>), countersink_d<span style="color:#f92672">=</span>self<span style="color:#f92672">.</span>f14_countersink_diameter, countersink_angle<span style="color:#f92672">=</span>self<span style="color:#f92672">.</span>f14_countersink_angle)<span style="color:#f92672">.</span>at(<span style="color:#ae81ff">0.0</span>, <span style="color:#ae81ff">0.0</span>, <span style="color:#ae81ff">17.0</span>)
+</span></span><span style="display:flex;"><span>        <span style="color:#66d9ef">return</span> body
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span>Reconstructed()</span></span></code></pre></div></div><div class="hextra-code-copy-btn-container hx:opacity-0 hx:transition hx:group-hover/code:opacity-100 hx:flex hx:gap-1 hx:absolute hx:m-[11px] hx:right-0 hx:top-0">
+  <button
+    class="hextra-code-copy-btn hx:group/copybtn hx:cursor-pointer hx:transition-all hx:active:opacity-50 hx:bg-primary-700/5 hx:border hx:border-black/5 hx:text-gray-600 hx:hover:text-gray-900 hx:rounded-md hx:p-1.5 hx:dark:bg-primary-300/10 hx:dark:border-white/10 hx:dark:text-gray-400 hx:dark:hover:text-gray-50"
+    title="Copy code"
+    aria-label="Copy code"
+    data-copied-label="Copied!"
+  >
+    <div class="hextra-copy-icon hx:group-[.copied]/copybtn:hidden hx:pointer-events-none hx:h-4 hx:w-4"></div>
+<div class="hextra-success-icon hx:hidden hx:group-[.copied]/copybtn:block hx:pointer-events-none hx:h-4 hx:w-4"></div>
+  </button>
+</div>
+</div>
+<h2 data-hextra-search-id="limits">Limits<span class="hx:absolute hx:-mt-20" id="limits"></span>
+    <a href="#limits" class="subheading-anchor" aria-label="Permalink for this section"></a></h2><p>This is deterministic reproduction of supported native history, not recovery of original design intent.
+The sampled surface comparison from the experiment is not yet part of this integration.</p>
+<ul>
+<li>Original constraints, expression dependencies and semantic parameter sharing are not reconstructed.</li>
+<li>Sketch coordinates and native edge picks are fixed; downstream edits are not qualified.</li>
+<li>Single body only; source component name and occurrence identity are not recovered.</li>
+</ul>
+
+          
+        </div>
+        <div class="hx:mt-16"></div>
+        
+        
+      </main>
+    </article>
+  </div>
+
+      <footer class="hextra-footer hx:bg-gray-100 hx:pb-[env(safe-area-inset-bottom)] hx:dark:bg-neutral-900 hx:print:bg-transparent"><div class="hx:mx-auto hx:flex hx:gap-2 hx:py-2 hx:px-4 hextra-max-footer-width"><div class="hx:flex hx:justify-items-start hx:group" data-theme="light">
+  <button
+    title="Change theme"
+    data-state="closed"
+    data-location="bottom"
+    class="hextra-theme-toggle hx:cursor-pointer hx:rounded-md hx:text-left hx:font-medium hx:h-7 hx:px-2 hx:text-xs hx:hover:bg-gray-100 hx:hover:text-gray-900 hx:dark:hover:bg-primary-100/5 hx:dark:hover:text-gray-50 hx:font-medium hx:text-gray-600 hx:transition-colors hx:dark:text-gray-400 hx:grow"
+    type="button"
+    aria-label="Change theme"
+    aria-expanded="false"
+    aria-haspopup="menu"
+  >
+    <div class="hx:flex hx:items-center hx:gap-2 hx:capitalize"><svg height=12 class="hx:group-data-[theme=dark]:hidden hx:group-data-[theme=system]:hidden" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"/></svg><span class="hx:group-data-[theme=dark]:hidden hx:group-data-[theme=system]:hidden">Light</span><svg height=12 class="hx:group-data-[theme=light]:hidden hx:group-data-[theme=system]:hidden" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"/></svg><span class="hx:group-data-[theme=light]:hidden hx:group-data-[theme=system]:hidden">Dark</span><svg height=12 class="hx:group-data-[theme=dark]:hidden hx:group-data-[theme=light]:hidden" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"  fill="currentColor">
+  <path d="M 11.996094,2 C 6.4986225,2.0192368 2.03125,6.5024993 2.03125,12 c 0,5.497501 4.4673725,9.980763 9.964844,10 H 12 12.0039 c 5.497471,-0.01924 9.964844,-4.502499 9.964844,-10 0,-5.4975007 -4.467373,-9.9807632 -9.964844,-10 H 12 Z M 12,4 c 4.417218,0.017598 7.96875,3.5822356 7.96875,8 0,4.417764 -3.551532,7.982402 -7.96875,8 z" />
+</svg>
+<span class="hx:group-data-[theme=dark]:hidden hx:group-data-[theme=light]:hidden">System</span></div>
+  </button>
+  <ul
+    class="hextra-theme-toggle-options hx:hidden hx:z-20 hx:max-h-64 hx:overflow-auto hx:rounded-lg hx:border hx:border-gray-200 hx:bg-white hx:p-1 hx:text-sm hx:shadow-lg hx:dark:border-neutral-700 hx:dark:bg-neutral-900"
+    style="position: fixed; inset: auto auto 0px 0px; margin: 0px; min-width: 100px;"
+    data-theme="light"
+    role="menu"
+  >
+    <li role="none" class="hx:flex hx:flex-col">
+      <button
+        type="button"
+        role="menuitemradio"
+        aria-checked="true"
+        tabindex="-1"
+        data-item="light"
+        class="hx:text-gray-700 hx:dark:text-gray-300 hx:hover:bg-gray-100 hx:hover:text-gray-900 hx:dark:hover:bg-neutral-800 hx:dark:hover:text-gray-100 hx:relative hx:cursor-pointer hx:whitespace-nowrap hx:rounded-sm hx:py-1.5 hx:transition-colors hx:ltr:pl-3 hx:ltr:pr-9 hx:rtl:pr-3 hx:rtl:pl-9 hx:text-left hx:w-full hx:bg-transparent hx:border-0"
+      >
+        Light
+         <span class="hx:absolute hx:inset-y-0 hx:flex hx:items-center hx:ltr:right-3 hx:rtl:left-3 hx:group-data-[theme=dark]:hidden hx:group-data-[theme=system]:hidden"><svg height=1em width=1em xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg></span>
+      </button>
+    </li>
+    <li role="none" class="hx:flex hx:flex-col">
+      <button
+        type="button"
+        role="menuitemradio"
+        aria-checked="false"
+        tabindex="-1"
+        data-item="dark"
+        class="hx:text-gray-700 hx:dark:text-gray-300 hx:hover:bg-gray-100 hx:hover:text-gray-900 hx:dark:hover:bg-neutral-800 hx:dark:hover:text-gray-100 hx:relative hx:cursor-pointer hx:whitespace-nowrap hx:rounded-sm hx:py-1.5 hx:transition-colors hx:ltr:pl-3 hx:ltr:pr-9 hx:rtl:pr-3 hx:rtl:pl-9 hx:text-left hx:w-full hx:bg-transparent hx:border-0"
+      >
+        Dark
+         <span class="hx:absolute hx:inset-y-0 hx:flex hx:items-center hx:ltr:right-3 hx:rtl:left-3 hx:group-data-[theme=light]:hidden hx:group-data-[theme=system]:hidden"><svg height=1em width=1em xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg></span>
+      </button>
+    </li>
+    <li role="none" class="hx:flex hx:flex-col">
+      <button
+        type="button"
+        role="menuitemradio"
+        aria-checked="false"
+        tabindex="-1"
+        data-item="system"
+        class="hx:text-gray-700 hx:dark:text-gray-300 hx:hover:bg-gray-100 hx:hover:text-gray-900 hx:dark:hover:bg-neutral-800 hx:dark:hover:text-gray-100 hx:relative hx:cursor-pointer hx:whitespace-nowrap hx:rounded-sm hx:py-1.5 hx:transition-colors hx:ltr:pl-3 hx:ltr:pr-9 hx:rtl:pr-3 hx:rtl:pl-9 hx:text-left hx:w-full hx:bg-transparent hx:border-0"
+      >
+        System
+         <span class="hx:absolute hx:inset-y-0 hx:flex hx:items-center hx:ltr:right-3 hx:rtl:left-3 hx:group-data-[theme=dark]:hidden hx:group-data-[theme=light]:hidden"><svg height=1em width=1em xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg></span>
+      </button>
+    </li>
+  </ul>
+</div>
+</div><hr class="hx:border-gray-200 hx:dark:border-neutral-800" /><div class="hextra-custom-footer hextra-max-footer-width hx:mx-auto hx:pl-[max(env(safe-area-inset-left),1.5rem)] hx:pr-[max(env(safe-area-inset-right),1.5rem)] hx:text-gray-600 hx:dark:text-gray-400"></div></footer>
+    
+    
+    <script defer src="/2026-011-03.cad.solidcraft-model-dev/js/main.min.6937df62f5bd630412f177e12b300aecfa8e040cd77ebabf9bb6f5055758cc99.js" integrity="sha256-aTffYvW9YwQS8XfhKzAK7PqOBAzXfrq/m7b1BVdYzJk="></script>
+
+  </body>
+</html>
