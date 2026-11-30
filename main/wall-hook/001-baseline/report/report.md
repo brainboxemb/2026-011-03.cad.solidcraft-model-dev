@@ -473,6 +473,17 @@ Typed references only; shared body names and adjacent operations are not proof o
 
 World transforms are derived by composing the native local placement matrices; see assembly.json.
 
+## Repeated design structures
+
+Observed geometric similarities are candidates for shared parameters or patterns, not recovered design intent.
+
+No repeated families recognized in the captured scope.
+
+
+Skipped eligible operations: 1.
+Measured candidate families only; no inferred intent or geometry equivalence. Axis-aligned runs only; rotations, shape reflection and arbitrary direction patterns are not recognized.
+
+
 ## Native pattern evidence
 
 No recognized native pattern evidence in the captured scope.

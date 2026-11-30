@@ -1445,6 +1445,16 @@ Typed references only; shared body names and adjacent operations are not proof o
 | 73 | 72 | sketch |
 | 78 | 77 | sketch |
 
+## Repeated design structures
+
+Observed geometric similarities are candidates for shared parameters or patterns, not recovered design intent.
+
+No repeated families recognized in the captured scope.
+
+
+Skipped eligible operations: 4.
+Measured candidate families only; no inferred intent or geometry equivalence. Axis-aligned runs only; rotations, shape reflection and arbitrary direction patterns are not recognized.
+
 ## Technical appendix
 
 The following records preserve exact captured definitions and selectors. Read the guide above first.
@@ -7615,6 +7625,55 @@ Modeling hints:
   {"confidence": "observed", "entity": {"id": 43, "kind": "sketch", "name": "d6_CornerBracket__Vertical tip relief +Y"}, "evidence": [1, 50], "message": "Sketch has 6 remaining degrees of freedom; review whether intentional.", "rule": "sketch.remaining_dof", "severity": "suggestion"},
   {"confidence": "observed", "entity": {"id": 45, "kind": "sketch", "name": "d6_CornerBracket__Vertical tip relief -Y"}, "evidence": [1, 51], "message": "Sketch has 6 remaining degrees of freedom; review whether intentional.", "rule": "sketch.remaining_dof", "severity": "suggestion"}
 ]
+~~~
+
+
+Derived repeated design structure evidence (review only):
+
+~~~json
+{
+  "capture_scope": "automatic",
+  "confidence": "candidate",
+  "coordinate_rounding_mm": 1e-06,
+  "groups": [],
+  "note": "Measured candidate families only; no inferred intent or geometry equivalence. Axis-aligned runs only; rotations, shape reflection and arbitrary direction patterns are not recognized.",
+  "schema": "design-recognition/1",
+  "skipped": [
+    {
+      "evidence": [
+        1,
+        5
+      ],
+      "feature_id": 12,
+      "reason": "Not a repeatable body operation"
+    },
+    {
+      "evidence": [
+        1,
+        13
+      ],
+      "feature_id": 35,
+      "reason": "Not a repeatable body operation"
+    },
+    {
+      "evidence": [
+        1,
+        42
+      ],
+      "feature_id": 73,
+      "reason": "Not a repeatable body operation"
+    },
+    {
+      "evidence": [
+        1,
+        44
+      ],
+      "feature_id": 78,
+      "reason": "Not a repeatable body operation"
+    }
+  ],
+  "source_sha256": "67e260c39f2d5fd3bab75a3b02f132dfe589e551d639d082b1b53f133f99934b"
+}
 ~~~
 
 ## Reconstruction limits

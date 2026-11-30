@@ -2926,6 +2926,33 @@ Typed references only; shared body names and adjacent operations are not proof o
 
 World transforms are derived by composing the native local placement matrices; see assembly.json.
 
+## Repeated design structures
+
+Observed geometric similarities are candidates for shared parameters or patterns, not recovered design intent.
+
+- CylinderFeature: 2 similar operations (feature IDs: 13, 14).
+  - Shared-value candidate: Height = 6.1 mm (2 parameter IDs).
+  - Shared-value candidate: Radius = 7.45 mm (2 parameter IDs).
+- CylinderFeature: 2 similar operations (feature IDs: 15, 18).
+  - Shared-value candidate: Height = 3.2 mm (2 parameter IDs).
+  - Shared-value candidate: Radius = 1.7 mm (2 parameter IDs).
+- CylinderFeature: 2 similar operations (feature IDs: 16, 19).
+  - Shared-value candidate: Height = 0.2 mm (2 parameter IDs).
+  - Shared-value candidate: Radius = 2.1 mm (2 parameter IDs).
+- CylinderFeature: 2 similar operations (feature IDs: 17, 20).
+  - Shared-value candidate: Height = 0.9 mm (2 parameter IDs).
+  - Shared-value candidate: Radius = 4.7 mm (2 parameter IDs).
+- CylinderFeature: 2 similar operations (feature IDs: 21, 23).
+  - Shared-value candidate: Height = 2.4 mm (2 parameter IDs).
+  - Shared-value candidate: Radius = 4.7 mm (2 parameter IDs).
+- CylinderFeature: 2 similar operations (feature IDs: 22, 24).
+  - Shared-value candidate: Height = 2 mm (2 parameter IDs).
+  - Shared-value candidate: Radius = 1.05 mm (2 parameter IDs).
+
+Skipped eligible operations: 1.
+Measured candidate families only; no inferred intent or geometry equivalence. Axis-aligned runs only; rotations, shape reflection and arbitrary direction patterns are not recognized.
+
+
 ## Native pattern evidence
 
 No recognized native pattern evidence in the captured scope.

@@ -409,6 +409,16 @@ Typed references only; shared body names and adjacent operations are not proof o
 | 4 | 3 | sketch |
 | 7 | 6 | sketch |
 
+## Repeated design structures
+
+Observed geometric similarities are candidates for shared parameters or patterns, not recovered design intent.
+
+No repeated families recognized in the captured scope.
+
+
+Skipped eligible operations: 1.
+Measured candidate families only; no inferred intent or geometry equivalence. Axis-aligned runs only; rotations, shape reflection and arbitrary direction patterns are not recognized.
+
 ## Technical appendix
 
 The following records preserve exact captured definitions and selectors. Read the guide above first.
@@ -2001,6 +2011,31 @@ Modeling hints:
   {"confidence": "observed", "entity": {"id": 3, "kind": "sketch", "name": "d1_WallHook__Sharp hook side profile"}, "evidence": [1, 16], "message": "Sketch has 16 remaining degrees of freedom; review whether intentional.", "rule": "sketch.remaining_dof", "severity": "suggestion"},
   {"confidence": "observed", "entity": {"id": 6, "kind": "sketch", "name": "d1_WallHook__Sharp triangular gusset window"}, "evidence": [1, 17], "message": "Sketch has 6 remaining degrees of freedom; review whether intentional.", "rule": "sketch.remaining_dof", "severity": "suggestion"}
 ]
+~~~
+
+
+Derived repeated design structure evidence (review only):
+
+~~~json
+{
+  "capture_scope": "automatic",
+  "confidence": "candidate",
+  "coordinate_rounding_mm": 1e-06,
+  "groups": [],
+  "note": "Measured candidate families only; no inferred intent or geometry equivalence. Axis-aligned runs only; rotations, shape reflection and arbitrary direction patterns are not recognized.",
+  "schema": "design-recognition/1",
+  "skipped": [
+    {
+      "evidence": [
+        1,
+        5
+      ],
+      "feature_id": 4,
+      "reason": "Not a repeatable body operation"
+    }
+  ],
+  "source_sha256": "bf6a012eb397cf808d6561be4a27cc2a4a6462f98ab148d40b6d5dc3b7ff673e"
+}
 ~~~
 
 ## Reconstruction limits

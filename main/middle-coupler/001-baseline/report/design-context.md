@@ -2720,6 +2720,32 @@ Typed references only; shared body names and adjacent operations are not proof o
 | 54 | 53 | sketch |
 | 56 | 55 | sketch |
 
+## Repeated design structures
+
+Observed geometric similarities are candidates for shared parameters or patterns, not recovered design intent.
+
+- CylinderFeature: 2 similar operations (feature IDs: 13, 14).
+  - Shared-value candidate: Height = 6.1 mm (2 parameter IDs).
+  - Shared-value candidate: Radius = 7.45 mm (2 parameter IDs).
+- CylinderFeature: 2 similar operations (feature IDs: 15, 18).
+  - Shared-value candidate: Height = 3.2 mm (2 parameter IDs).
+  - Shared-value candidate: Radius = 1.7 mm (2 parameter IDs).
+- CylinderFeature: 2 similar operations (feature IDs: 16, 19).
+  - Shared-value candidate: Height = 0.2 mm (2 parameter IDs).
+  - Shared-value candidate: Radius = 2.1 mm (2 parameter IDs).
+- CylinderFeature: 2 similar operations (feature IDs: 17, 20).
+  - Shared-value candidate: Height = 0.9 mm (2 parameter IDs).
+  - Shared-value candidate: Radius = 4.7 mm (2 parameter IDs).
+- CylinderFeature: 2 similar operations (feature IDs: 21, 23).
+  - Shared-value candidate: Height = 2.4 mm (2 parameter IDs).
+  - Shared-value candidate: Radius = 4.7 mm (2 parameter IDs).
+- CylinderFeature: 2 similar operations (feature IDs: 22, 24).
+  - Shared-value candidate: Height = 2 mm (2 parameter IDs).
+  - Shared-value candidate: Radius = 1.05 mm (2 parameter IDs).
+
+Skipped eligible operations: 1.
+Measured candidate families only; no inferred intent or geometry equivalence. Axis-aligned runs only; rotations, shape reflection and arbitrary direction patterns are not recognized.
+
 ## Technical appendix
 
 The following records preserve exact captured definitions and selectors. Read the guide above first.
@@ -10122,6 +10148,766 @@ Modeling hints:
   {"confidence": "observed", "entity": {"id": 21, "kind": "feature", "name": "Cylinder9"}, "evidence": [1, 22], "message": "the joined piece doesn't touch `Hub75FrameCouplerMiddle`, so `Hub75FrameCouplerMiddle` is now in 2 separate pieces (New Body makes it a body of its own)", "rule": "feature.warning", "severity": "warning"},
   {"confidence": "observed", "entity": {"id": 23, "kind": "feature", "name": "Cylinder11"}, "evidence": [1, 24], "message": "the joined piece doesn't touch `Hub75FrameCouplerMiddle`, so `Hub75FrameCouplerMiddle` is now in 3 separate pieces (New Body makes it a body of its own)", "rule": "feature.warning", "severity": "warning"}
 ]
+~~~
+
+
+Derived repeated design structure evidence (review only):
+
+~~~json
+{
+  "capture_scope": "automatic",
+  "confidence": "candidate",
+  "coordinate_rounding_mm": 1e-06,
+  "groups": [
+    {
+      "kind": "CylinderFeature",
+      "members": [
+        {
+          "component": 1,
+          "evidence": [
+            1,
+            2,
+            14
+          ],
+          "feature_id": 13,
+          "history_index": 10,
+          "inputs": [
+            {
+              "expression": "(((mid_size - (mid_size) + 7 mm) + (mid_size - (mid_size) + 0.45 mm)) * 2) / 2",
+              "id": "d11",
+              "label": "Radius",
+              "referenced_parameter_names": [
+                "mid_size"
+              ],
+              "unit": "mm",
+              "value": 7.45
+            },
+            {
+              "expression": "mid_guide + 0.1 mm",
+              "id": "d12",
+              "label": "Height",
+              "referenced_parameter_names": [
+                "mid_guide"
+              ],
+              "unit": "mm",
+              "value": 6.1
+            }
+          ],
+          "kind": "CylinderFeature",
+          "name": "Cylinder1",
+          "operation": "cut",
+          "placement_expressions": [
+            "-(mid_size - (mid_size) + 8 mm)",
+            "((-(mid_size - (mid_size) + 14.5 mm)) + (mid_guide / 2)) + (-((mid_guide + 0.1 mm) / 2))",
+            "mid_size - (mid_size) + 11 mm"
+          ],
+          "position": [
+            -8.0,
+            -14.55,
+            11.0
+          ],
+          "sketch_id": null,
+          "target": "Hub75FrameCouplerMiddle",
+          "warning": null
+        },
+        {
+          "component": 1,
+          "evidence": [
+            1,
+            2,
+            15
+          ],
+          "feature_id": 14,
+          "history_index": 11,
+          "inputs": [
+            {
+              "expression": "(((mid_size - (mid_size) + 7 mm) + (mid_size - (mid_size) + 0.45 mm)) * 2) / 2",
+              "id": "d13",
+              "label": "Radius",
+              "referenced_parameter_names": [
+                "mid_size"
+              ],
+              "unit": "mm",
+              "value": 7.45
+            },
+            {
+              "expression": "mid_guide + 0.1 mm",
+              "id": "d14",
+              "label": "Height",
+              "referenced_parameter_names": [
+                "mid_guide"
+              ],
+              "unit": "mm",
+              "value": 6.1
+            }
+          ],
+          "kind": "CylinderFeature",
+          "name": "Cylinder2",
+          "operation": "cut",
+          "placement_expressions": [
+            "mid_size - (mid_size) + 8 mm",
+            "((-(mid_size - (mid_size) + 14.5 mm)) + (mid_guide / 2)) + (-((mid_guide + 0.1 mm) / 2))",
+            "-(mid_size - (mid_size) + 11 mm)"
+          ],
+          "position": [
+            8.0,
+            -14.55,
+            -11.0
+          ],
+          "sketch_id": null,
+          "target": "Hub75FrameCouplerMiddle",
+          "warning": null
+        }
+      ],
+      "regular_runs": [],
+      "review_question": "Which dimensions should be shared, and should repetition keep pitch, count or edge clearance fixed when the model changes?",
+      "shared_value_candidates": [
+        {
+          "label": "Height",
+          "parameter_ids": [
+            "d12",
+            "d14"
+          ],
+          "unit": "mm",
+          "value": 6.1
+        },
+        {
+          "label": "Radius",
+          "parameter_ids": [
+            "d11",
+            "d13"
+          ],
+          "unit": "mm",
+          "value": 7.45
+        }
+      ]
+    },
+    {
+      "kind": "CylinderFeature",
+      "members": [
+        {
+          "component": 1,
+          "evidence": [
+            1,
+            2,
+            16
+          ],
+          "feature_id": 15,
+          "history_index": 12,
+          "inputs": [
+            {
+              "expression": "(mid_size - (mid_size) + 3.4 mm) / 2",
+              "id": "d15",
+              "label": "Radius",
+              "referenced_parameter_names": [
+                "mid_size"
+              ],
+              "unit": "mm",
+              "value": 1.7
+            },
+            {
+              "expression": "mid_base + 0.2 mm",
+              "id": "d16",
+              "label": "Height",
+              "referenced_parameter_names": [
+                "mid_base"
+              ],
+              "unit": "mm",
+              "value": 3.2
+            }
+          ],
+          "kind": "CylinderFeature",
+          "name": "Cylinder3",
+          "operation": "cut",
+          "placement_expressions": [
+            "-(mid_size - (mid_size) + 8 mm)",
+            "(((-(mid_size - (mid_size) + 14.5 mm)) - (mid_base / 2)) + ((mid_base - (mid_base)) / 2)) + (-((mid_base + 0.2 mm) / 2))",
+            0.0
+          ],
+          "position": [
+            -8.0,
+            -17.6,
+            0.0
+          ],
+          "sketch_id": null,
+          "target": "Hub75FrameCouplerMiddle",
+          "warning": null
+        },
+        {
+          "component": 1,
+          "evidence": [
+            1,
+            2,
+            19
+          ],
+          "feature_id": 18,
+          "history_index": 15,
+          "inputs": [
+            {
+              "expression": "(mid_size - (mid_size) + 3.4 mm) / 2",
+              "id": "d21",
+              "label": "Radius",
+              "referenced_parameter_names": [
+                "mid_size"
+              ],
+              "unit": "mm",
+              "value": 1.7
+            },
+            {
+              "expression": "mid_base + 0.2 mm",
+              "id": "d22",
+              "label": "Height",
+              "referenced_parameter_names": [
+                "mid_base"
+              ],
+              "unit": "mm",
+              "value": 3.2
+            }
+          ],
+          "kind": "CylinderFeature",
+          "name": "Cylinder6",
+          "operation": "cut",
+          "placement_expressions": [
+            "mid_size - (mid_size) + 8 mm",
+            "(((-(mid_size - (mid_size) + 14.5 mm)) - (mid_base / 2)) + ((mid_base - (mid_base)) / 2)) + (-((mid_base + 0.2 mm) / 2))",
+            0.0
+          ],
+          "position": [
+            8.0,
+            -17.6,
+            0.0
+          ],
+          "sketch_id": null,
+          "target": "Hub75FrameCouplerMiddle",
+          "warning": null
+        }
+      ],
+      "regular_runs": [],
+      "review_question": "Which dimensions should be shared, and should repetition keep pitch, count or edge clearance fixed when the model changes?",
+      "shared_value_candidates": [
+        {
+          "label": "Height",
+          "parameter_ids": [
+            "d16",
+            "d22"
+          ],
+          "unit": "mm",
+          "value": 3.2
+        },
+        {
+          "label": "Radius",
+          "parameter_ids": [
+            "d15",
+            "d21"
+          ],
+          "unit": "mm",
+          "value": 1.7
+        }
+      ]
+    },
+    {
+      "kind": "CylinderFeature",
+      "members": [
+        {
+          "component": 1,
+          "evidence": [
+            1,
+            2,
+            17
+          ],
+          "feature_id": 16,
+          "history_index": 13,
+          "inputs": [
+            {
+              "expression": "(mid_size - (mid_size) + 3.4 mm + 0.8 mm) / 2",
+              "id": "d17",
+              "label": "Radius",
+              "referenced_parameter_names": [
+                "mid_size"
+              ],
+              "unit": "mm",
+              "value": 2.1
+            },
+            {
+              "expression": "0.2",
+              "id": "d18",
+              "label": "Height",
+              "referenced_parameter_names": [],
+              "unit": "mm",
+              "value": 0.2
+            }
+          ],
+          "kind": "CylinderFeature",
+          "name": "Cylinder4",
+          "operation": "cut",
+          "placement_expressions": [
+            "-(mid_size - (mid_size) + 8 mm)",
+            "(-(mid_size - (mid_size) + 14.5 mm)) - (mid_base) + 0.1 mm + -0.1 mm",
+            0.0
+          ],
+          "position": [
+            -8.0,
+            -17.5,
+            0.0
+          ],
+          "sketch_id": null,
+          "target": "Hub75FrameCouplerMiddle",
+          "warning": null
+        },
+        {
+          "component": 1,
+          "evidence": [
+            1,
+            2,
+            20
+          ],
+          "feature_id": 19,
+          "history_index": 16,
+          "inputs": [
+            {
+              "expression": "(mid_size - (mid_size) + 3.4 mm + 0.8 mm) / 2",
+              "id": "d23",
+              "label": "Radius",
+              "referenced_parameter_names": [
+                "mid_size"
+              ],
+              "unit": "mm",
+              "value": 2.1
+            },
+            {
+              "expression": "0.2",
+              "id": "d24",
+              "label": "Height",
+              "referenced_parameter_names": [],
+              "unit": "mm",
+              "value": 0.2
+            }
+          ],
+          "kind": "CylinderFeature",
+          "name": "Cylinder7",
+          "operation": "cut",
+          "placement_expressions": [
+            "mid_size - (mid_size) + 8 mm",
+            "(-(mid_size - (mid_size) + 14.5 mm)) - (mid_base) + 0.1 mm + -0.1 mm",
+            0.0
+          ],
+          "position": [
+            8.0,
+            -17.5,
+            0.0
+          ],
+          "sketch_id": null,
+          "target": "Hub75FrameCouplerMiddle",
+          "warning": null
+        }
+      ],
+      "regular_runs": [],
+      "review_question": "Which dimensions should be shared, and should repetition keep pitch, count or edge clearance fixed when the model changes?",
+      "shared_value_candidates": [
+        {
+          "label": "Height",
+          "parameter_ids": [
+            "d18",
+            "d24"
+          ],
+          "unit": "mm",
+          "value": 0.2
+        },
+        {
+          "label": "Radius",
+          "parameter_ids": [
+            "d17",
+            "d23"
+          ],
+          "unit": "mm",
+          "value": 2.1
+        }
+      ]
+    },
+    {
+      "kind": "CylinderFeature",
+      "members": [
+        {
+          "component": 1,
+          "evidence": [
+            1,
+            2,
+            18
+          ],
+          "feature_id": 17,
+          "history_index": 14,
+          "inputs": [
+            {
+              "expression": "(((mid_size - (mid_size) + 4.25 mm) + (mid_size - (mid_size) + 0.45 mm)) * 2) / 2",
+              "id": "d19",
+              "label": "Radius",
+              "referenced_parameter_names": [
+                "mid_size"
+              ],
+              "unit": "mm",
+              "value": 4.7
+            },
+            {
+              "expression": "mid_size - (mid_size) + 0.9 mm",
+              "id": "d20",
+              "label": "Height",
+              "referenced_parameter_names": [
+                "mid_size"
+              ],
+              "unit": "mm",
+              "value": 0.9
+            }
+          ],
+          "kind": "CylinderFeature",
+          "name": "Cylinder5",
+          "operation": "cut",
+          "placement_expressions": [
+            "-(mid_size - (mid_size) + 8 mm)",
+            "((-(mid_size - (mid_size) + 14.5 mm)) - ((mid_size - (mid_size) + 0.9 mm) / 2)) + (-((mid_size - (mid_size) + 0.9 mm) / 2))",
+            0.0
+          ],
+          "position": [
+            -8.0,
+            -15.4,
+            0.0
+          ],
+          "sketch_id": null,
+          "target": "Hub75FrameCouplerMiddle",
+          "warning": null
+        },
+        {
+          "component": 1,
+          "evidence": [
+            1,
+            2,
+            21
+          ],
+          "feature_id": 20,
+          "history_index": 17,
+          "inputs": [
+            {
+              "expression": "(((mid_size - (mid_size) + 4.25 mm) + (mid_size - (mid_size) + 0.45 mm)) * 2) / 2",
+              "id": "d25",
+              "label": "Radius",
+              "referenced_parameter_names": [
+                "mid_size"
+              ],
+              "unit": "mm",
+              "value": 4.7
+            },
+            {
+              "expression": "mid_size - (mid_size) + 0.9 mm",
+              "id": "d26",
+              "label": "Height",
+              "referenced_parameter_names": [
+                "mid_size"
+              ],
+              "unit": "mm",
+              "value": 0.9
+            }
+          ],
+          "kind": "CylinderFeature",
+          "name": "Cylinder8",
+          "operation": "cut",
+          "placement_expressions": [
+            "mid_size - (mid_size) + 8 mm",
+            "((-(mid_size - (mid_size) + 14.5 mm)) - ((mid_size - (mid_size) + 0.9 mm) / 2)) + (-((mid_size - (mid_size) + 0.9 mm) / 2))",
+            0.0
+          ],
+          "position": [
+            8.0,
+            -15.4,
+            0.0
+          ],
+          "sketch_id": null,
+          "target": "Hub75FrameCouplerMiddle",
+          "warning": null
+        }
+      ],
+      "regular_runs": [],
+      "review_question": "Which dimensions should be shared, and should repetition keep pitch, count or edge clearance fixed when the model changes?",
+      "shared_value_candidates": [
+        {
+          "label": "Height",
+          "parameter_ids": [
+            "d20",
+            "d26"
+          ],
+          "unit": "mm",
+          "value": 0.9
+        },
+        {
+          "label": "Radius",
+          "parameter_ids": [
+            "d19",
+            "d25"
+          ],
+          "unit": "mm",
+          "value": 4.7
+        }
+      ]
+    },
+    {
+      "kind": "CylinderFeature",
+      "members": [
+        {
+          "component": 1,
+          "evidence": [
+            1,
+            2,
+            22
+          ],
+          "feature_id": 21,
+          "history_index": 18,
+          "inputs": [
+            {
+              "expression": "((mid_size - (mid_size) + 4.7 mm) * 2) / 2",
+              "id": "d27",
+              "label": "Radius",
+              "referenced_parameter_names": [
+                "mid_size"
+              ],
+              "unit": "mm",
+              "value": 4.7
+            },
+            {
+              "expression": "mid_size - (mid_size) + 2.4 mm",
+              "id": "d28",
+              "label": "Height",
+              "referenced_parameter_names": [
+                "mid_size"
+              ],
+              "unit": "mm",
+              "value": 2.4
+            }
+          ],
+          "kind": "CylinderFeature",
+          "name": "Cylinder9",
+          "operation": "join",
+          "placement_expressions": [
+            "-(mid_size - (mid_size) + 8 mm)",
+            "((-(mid_size - (mid_size) + 14.5 mm)) + ((mid_size - (mid_size) + 2.4 mm) / 2)) + (-((mid_size - (mid_size) + 2.4 mm) / 2))",
+            "mid_size - (mid_size) + 11 mm"
+          ],
+          "position": [
+            -8.0,
+            -14.5,
+            11.0
+          ],
+          "sketch_id": null,
+          "target": "Hub75FrameCouplerMiddle",
+          "warning": "the joined piece doesn't touch `Hub75FrameCouplerMiddle`, so `Hub75FrameCouplerMiddle` is now in 2 separate pieces (New Body makes it a body of its own)"
+        },
+        {
+          "component": 1,
+          "evidence": [
+            1,
+            2,
+            24
+          ],
+          "feature_id": 23,
+          "history_index": 20,
+          "inputs": [
+            {
+              "expression": "((mid_size - (mid_size) + 4.7 mm) * 2) / 2",
+              "id": "d31",
+              "label": "Radius",
+              "referenced_parameter_names": [
+                "mid_size"
+              ],
+              "unit": "mm",
+              "value": 4.7
+            },
+            {
+              "expression": "mid_size - (mid_size) + 2.4 mm",
+              "id": "d32",
+              "label": "Height",
+              "referenced_parameter_names": [
+                "mid_size"
+              ],
+              "unit": "mm",
+              "value": 2.4
+            }
+          ],
+          "kind": "CylinderFeature",
+          "name": "Cylinder11",
+          "operation": "join",
+          "placement_expressions": [
+            "mid_size - (mid_size) + 8 mm",
+            "((-(mid_size - (mid_size) + 14.5 mm)) + ((mid_size - (mid_size) + 2.4 mm) / 2)) + (-((mid_size - (mid_size) + 2.4 mm) / 2))",
+            "-(mid_size - (mid_size) + 11 mm)"
+          ],
+          "position": [
+            8.0,
+            -14.5,
+            -11.0
+          ],
+          "sketch_id": null,
+          "target": "Hub75FrameCouplerMiddle",
+          "warning": "the joined piece doesn't touch `Hub75FrameCouplerMiddle`, so `Hub75FrameCouplerMiddle` is now in 3 separate pieces (New Body makes it a body of its own)"
+        }
+      ],
+      "regular_runs": [],
+      "review_question": "Which dimensions should be shared, and should repetition keep pitch, count or edge clearance fixed when the model changes?",
+      "shared_value_candidates": [
+        {
+          "label": "Height",
+          "parameter_ids": [
+            "d28",
+            "d32"
+          ],
+          "unit": "mm",
+          "value": 2.4
+        },
+        {
+          "label": "Radius",
+          "parameter_ids": [
+            "d27",
+            "d31"
+          ],
+          "unit": "mm",
+          "value": 4.7
+        }
+      ]
+    },
+    {
+      "kind": "CylinderFeature",
+      "members": [
+        {
+          "component": 1,
+          "evidence": [
+            1,
+            2,
+            23
+          ],
+          "feature_id": 22,
+          "history_index": 19,
+          "inputs": [
+            {
+              "expression": "((mid_size - (mid_size) + 1.05 mm) * 2) / 2",
+              "id": "d29",
+              "label": "Radius",
+              "referenced_parameter_names": [
+                "mid_size"
+              ],
+              "unit": "mm",
+              "value": 1.05
+            },
+            {
+              "expression": "mid_size - (mid_size) + 2 mm",
+              "id": "d30",
+              "label": "Height",
+              "referenced_parameter_names": [
+                "mid_size"
+              ],
+              "unit": "mm",
+              "value": 2.0
+            }
+          ],
+          "kind": "CylinderFeature",
+          "name": "Cylinder10",
+          "operation": "join",
+          "placement_expressions": [
+            "-(mid_size - (mid_size) + 8 mm)",
+            "(((-(mid_size - (mid_size) + 14.5 mm)) + (mid_size - (mid_size) + 2.4 mm)) + ((mid_size - (mid_size) + 2 mm) / 2)) + (-((mid_size - (mid_size) + 2 mm) / 2))",
+            "mid_size - (mid_size) + 11 mm"
+          ],
+          "position": [
+            -8.0,
+            -12.1,
+            11.0
+          ],
+          "sketch_id": null,
+          "target": "Hub75FrameCouplerMiddle",
+          "warning": null
+        },
+        {
+          "component": 1,
+          "evidence": [
+            1,
+            2,
+            25
+          ],
+          "feature_id": 24,
+          "history_index": 21,
+          "inputs": [
+            {
+              "expression": "((mid_size - (mid_size) + 1.05 mm) * 2) / 2",
+              "id": "d33",
+              "label": "Radius",
+              "referenced_parameter_names": [
+                "mid_size"
+              ],
+              "unit": "mm",
+              "value": 1.05
+            },
+            {
+              "expression": "mid_size - (mid_size) + 2 mm",
+              "id": "d34",
+              "label": "Height",
+              "referenced_parameter_names": [
+                "mid_size"
+              ],
+              "unit": "mm",
+              "value": 2.0
+            }
+          ],
+          "kind": "CylinderFeature",
+          "name": "Cylinder12",
+          "operation": "join",
+          "placement_expressions": [
+            "mid_size - (mid_size) + 8 mm",
+            "(((-(mid_size - (mid_size) + 14.5 mm)) + (mid_size - (mid_size) + 2.4 mm)) + ((mid_size - (mid_size) + 2 mm) / 2)) + (-((mid_size - (mid_size) + 2 mm) / 2))",
+            "-(mid_size - (mid_size) + 11 mm)"
+          ],
+          "position": [
+            8.0,
+            -12.1,
+            -11.0
+          ],
+          "sketch_id": null,
+          "target": "Hub75FrameCouplerMiddle",
+          "warning": null
+        }
+      ],
+      "regular_runs": [],
+      "review_question": "Which dimensions should be shared, and should repetition keep pitch, count or edge clearance fixed when the model changes?",
+      "shared_value_candidates": [
+        {
+          "label": "Height",
+          "parameter_ids": [
+            "d30",
+            "d34"
+          ],
+          "unit": "mm",
+          "value": 2.0
+        },
+        {
+          "label": "Radius",
+          "parameter_ids": [
+            "d29",
+            "d33"
+          ],
+          "unit": "mm",
+          "value": 1.05
+        }
+      ]
+    }
+  ],
+  "note": "Measured candidate families only; no inferred intent or geometry equivalence. Axis-aligned runs only; rotations, shape reflection and arbitrary direction patterns are not recognized.",
+  "schema": "design-recognition/1",
+  "skipped": [
+    {
+      "evidence": [
+        1,
+        5
+      ],
+      "feature_id": 4,
+      "reason": "Not a repeatable body operation"
+    }
+  ],
+  "source_sha256": "98d8b9768b8e27d8d4b4670709321a0dfa147a7ad61e5055c25eb2c657de4907"
+}
 ~~~
 
 ## Reconstruction limits

@@ -1,0 +1,43 @@
+{
+  "schema": "design-recognition/1",
+  "source_sha256": "67e260c39f2d5fd3bab75a3b02f132dfe589e551d639d082b1b53f133f99934b",
+  "coordinate_rounding_mm": 1e-06,
+  "capture_scope": "automatic",
+  "confidence": "candidate",
+  "groups": [],
+  "skipped": [
+    {
+      "feature_id": 12,
+      "reason": "Not a repeatable body operation",
+      "evidence": [
+        1,
+        5
+      ]
+    },
+    {
+      "feature_id": 35,
+      "reason": "Not a repeatable body operation",
+      "evidence": [
+        1,
+        13
+      ]
+    },
+    {
+      "feature_id": 73,
+      "reason": "Not a repeatable body operation",
+      "evidence": [
+        1,
+        42
+      ]
+    },
+    {
+      "feature_id": 78,
+      "reason": "Not a repeatable body operation",
+      "evidence": [
+        1,
+        44
+      ]
+    }
+  ],
+  "note": "Measured candidate families only; no inferred intent or geometry equivalence. Axis-aligned runs only; rotations, shape reflection and arbitrary direction patterns are not recognized."
+}
