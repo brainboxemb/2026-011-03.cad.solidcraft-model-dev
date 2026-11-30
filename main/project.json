@@ -1,6 +1,6 @@
 {
   "schema": "project/0.1",
-  "source_ref": "58fe27b4f33f52475daf4a187be32ba19fa73635",
+  "source_ref": "ebce6d13e4fa7a1e795c4f6cf1623736af505ecd",
   "analyses": [
     {
       "analysis": "hub75-wood-frame",
@@ -72,5 +72,12 @@
         }
       }
     }
-  ]
+  ],
+  "runtime": {
+    "solidcraft": {
+      "image": "ghcr.io/brainboxemb/cad-solidcraft:v0.3.8",
+      "version": "0.50.0",
+      "observed": "solidcraft-cli 0.50.0"
+    }
+  }
 }
