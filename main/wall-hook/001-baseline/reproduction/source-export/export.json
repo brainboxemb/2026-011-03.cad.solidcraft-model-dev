@@ -1,0 +1,14 @@
+{
+  "source_sha256": "bf6a012eb397cf808d6561be4a27cc2a4a6462f98ab148d40b6d5dc3b7ff673e",
+  "mesh_sha256": "a1ef24f03d4ad8d15db1290938d9e902f0740aa3423aeeee53bd2d1c87bc3f2f",
+  "mesh_bytes": 1066684,
+  "chord_mm": 0.02,
+  "response": {
+    "bytes": 1066684,
+    "format": "StlBinary",
+    "path": "/tmp/cad-surface-wv9yugux/source.stl",
+    "warnings": [
+      "WallHook: face 2: smallest angle 0.67°, short of the 25° asked (stopped by: Narrow, Corner)"
+    ]
+  }
+}

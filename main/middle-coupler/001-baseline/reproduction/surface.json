@@ -1,0 +1,171 @@
+{
+  "schema": "surface-comparison/1",
+  "method": "bidirectional sampled point-to-triangle distance, fixed world coordinates",
+  "tolerance_mm": 0.05,
+  "area_samples": 4096,
+  "max_centroid_samples": 4096,
+  "seed": 20261129,
+  "batch_size": 16,
+  "source": {
+    "triangles": 476222,
+    "watertight": true,
+    "bounds_mm": [
+      [
+        -40.0,
+        -17.5,
+        -40.0
+      ],
+      [
+        40.0,
+        -8.5,
+        40.0
+      ]
+    ],
+    "mesh_volume_mm3": 17806.457226862018
+  },
+  "candidate": {
+    "triangles": 476372,
+    "watertight": true,
+    "bounds_mm": [
+      [
+        -40.0,
+        -17.5,
+        -40.0
+      ],
+      [
+        40.0,
+        -8.5,
+        40.0
+      ]
+    ],
+    "mesh_volume_mm3": 17806.47502789466
+  },
+  "source_to_candidate": {
+    "samples": 8192,
+    "max_mm": 0.0031559686356968627,
+    "p95_mm": 2.574920654296875e-05,
+    "rms_mm": 6.720405439323235e-05,
+    "worst_point_mm": [
+      -0.8138139446576437,
+      -13.18999989827474,
+      39.63946024576823
+    ],
+    "over_tolerance": 0
+  },
+  "candidate_to_source": {
+    "samples": 8192,
+    "max_mm": 0.005909956067176275,
+    "p95_mm": 2.574920654296875e-05,
+    "rms_mm": 0.00012001259665906688,
+    "worst_point_mm": [
+      -19.492567152769524,
+      -8.924734129366646,
+      17.514355319840213
+    ],
+    "over_tolerance": 0
+  },
+  "status": "pass",
+  "limitations": [
+    "Finite sampling of tessellated surfaces, not exact BREP equivalence.",
+    "Mesh topology is separate evidence, not a sampled-distance acceptance criterion."
+  ],
+  "chord_mm": 0.02,
+  "source_export": {
+    "source_sha256": "98d8b9768b8e27d8d4b4670709321a0dfa147a7ad61e5055c25eb2c657de4907",
+    "mesh_sha256": "12385232d1f0f48a63222e5021f946457e1145ee933447db78b77843545e2f2e",
+    "mesh_bytes": 23811184,
+    "chord_mm": 0.02,
+    "response": {
+      "bytes": 23811184,
+      "format": "StlBinary",
+      "path": "/tmp/cad-surface-h37_nrck/source.stl",
+      "warnings": [
+        "Hub75FrameCouplerMiddle: face 3: smallest angle 17.54°, short of the 25° asked (stopped by: Narrow)",
+        "Hub75FrameCouplerMiddle: face 66: smallest angle 2.58°, short of the 25° asked (stopped by: Narrow, Corner)",
+        "Hub75FrameCouplerMiddle: face 67: smallest angle 2.58°, short of the 25° asked (stopped by: Corner, Narrow)",
+        "Hub75FrameCouplerMiddle: face 68: smallest angle 2.58°, short of the 25° asked (stopped by: Rounds, Corner)",
+        "Hub75FrameCouplerMiddle: face 69: smallest angle 2.58°, short of the 25° asked (stopped by: Corner, Narrow)",
+        "Hub75FrameCouplerMiddle: face 76: smallest angle 0.24°, short of the 25° asked (stopped by: Narrow, Corner)",
+        "Hub75FrameCouplerMiddle: face 77: smallest angle 0.24°, short of the 25° asked (stopped by: Narrow, Corner)",
+        "Hub75FrameCouplerMiddle: face 84: smallest angle 0.25°, short of the 25° asked (stopped by: Narrow, Corner)",
+        "Hub75FrameCouplerMiddle: face 85: smallest angle 0.25°, short of the 25° asked (stopped by: Narrow, Corner)",
+        "Hub75FrameCouplerMiddle: face 92: smallest angle 0.25°, short of the 25° asked (stopped by: Narrow, Corner)",
+        "Hub75FrameCouplerMiddle: face 93: smallest angle 0.25°, short of the 25° asked (stopped by: Narrow, Corner)",
+        "Hub75FrameCouplerMiddle: face 100: smallest angle 0.26°, short of the 25° asked (stopped by: Narrow, Corner)",
+        "Hub75FrameCouplerMiddle: face 101: smallest angle 0.26°, short of the 25° asked (stopped by: Narrow, Corner)",
+        "Hub75FrameCouplerMiddle: face 108: smallest angle 0.26°, short of the 25° asked (stopped by: Narrow, Corner)",
+        "Hub75FrameCouplerMiddle: face 109: smallest angle 0.26°, short of the 25° asked (stopped by: Narrow, Corner)",
+        "Hub75FrameCouplerMiddle: face 116: smallest angle 0.27°, short of the 25° asked (stopped by: Narrow, Corner)",
+        "Hub75FrameCouplerMiddle: face 117: smallest angle 0.27°, short of the 25° asked (stopped by: Narrow, Corner)",
+        "Hub75FrameCouplerMiddle: face 124: smallest angle 0.27°, short of the 25° asked (stopped by: Narrow, Corner)",
+        "Hub75FrameCouplerMiddle: face 125: smallest angle 0.27°, short of the 25° asked (stopped by: Narrow, Corner)",
+        "Hub75FrameCouplerMiddle: face 132: smallest angle 0.28°, short of the 25° asked (stopped by: Narrow, Corner)",
+        "Hub75FrameCouplerMiddle: face 133: smallest angle 0.28°, short of the 25° asked (stopped by: Narrow, Corner)",
+        "Hub75FrameCouplerMiddle: face 140: smallest angle 0.28°, short of the 25° asked (stopped by: Narrow, Corner)",
+        "Hub75FrameCouplerMiddle: face 141: smallest angle 0.28°, short of the 25° asked (stopped by: Narrow, Corner)",
+        "Hub75FrameCouplerMiddle: face 148: smallest angle 0.29°, short of the 25° asked (stopped by: Narrow, Corner)",
+        "Hub75FrameCouplerMiddle: face 149: smallest angle 0.29°, short of the 25° asked (stopped by: Narrow, Corner)",
+        "Hub75FrameCouplerMiddle: face 156: smallest angle 0.29°, short of the 25° asked (stopped by: Narrow, Corner)",
+        "Hub75FrameCouplerMiddle: face 157: smallest angle 0.29°, short of the 25° asked (stopped by: Narrow, Corner)",
+        "Hub75FrameCouplerMiddle: face 164: smallest angle 0.30°, short of the 25° asked (stopped by: Narrow, Corner)",
+        "Hub75FrameCouplerMiddle: face 165: smallest angle 0.30°, short of the 25° asked (stopped by: Narrow, Corner)",
+        "Hub75FrameCouplerMiddle: face 172: smallest angle 0.30°, short of the 25° asked (stopped by: Narrow, Corner)",
+        "Hub75FrameCouplerMiddle: face 173: smallest angle 0.30°, short of the 25° asked (stopped by: Narrow, Corner)",
+        "Hub75FrameCouplerMiddle: face 180: smallest angle 0.31°, short of the 25° asked (stopped by: Narrow, Corner)",
+        "Hub75FrameCouplerMiddle: face 181: smallest angle 0.31°, short of the 25° asked (stopped by: Narrow, Corner)",
+        "Hub75FrameCouplerMiddle: face 188: smallest angle 17.54°, short of the 25° asked (stopped by: Narrow)",
+        "Hub75FrameCouplerMiddle: face 189: smallest angle 0.32°, short of the 25° asked (stopped by: Narrow, Corner)",
+        "Hub75FrameCouplerMiddle: face 190: smallest angle 0.32°, short of the 25° asked (stopped by: Narrow, Corner)"
+      ]
+    }
+  },
+  "candidate_export": {
+    "source_sha256": "7bd1e7b1969e528e7bc72c6350773565cc995c4028581180054367d9bd36e2a4",
+    "mesh_sha256": "2a6d673816261bff2447ac4a938373d8cbd87680c877de51a11fdedf4be7f87c",
+    "mesh_bytes": 23818684,
+    "chord_mm": 0.02,
+    "response": {
+      "bytes": 23818684,
+      "format": "StlBinary",
+      "path": "/tmp/cad-surface-h37_nrck/candidate.stl",
+      "warnings": [
+        "Reconstructed: face 3: smallest angle 17.53°, short of the 25° asked (stopped by: Narrow)",
+        "Reconstructed: face 66: smallest angle 2.58°, short of the 25° asked (stopped by: Narrow, Corner)",
+        "Reconstructed: face 67: smallest angle 2.58°, short of the 25° asked (stopped by: Corner, Narrow)",
+        "Reconstructed: face 68: smallest angle 2.58°, short of the 25° asked (stopped by: Rounds, Corner)",
+        "Reconstructed: face 69: smallest angle 2.58°, short of the 25° asked (stopped by: Corner, Narrow)",
+        "Reconstructed: face 76: smallest angle 0.24°, short of the 25° asked (stopped by: Narrow, Corner)",
+        "Reconstructed: face 77: smallest angle 0.24°, short of the 25° asked (stopped by: Narrow, Corner)",
+        "Reconstructed: face 84: smallest angle 0.25°, short of the 25° asked (stopped by: Narrow, Corner)",
+        "Reconstructed: face 85: smallest angle 0.25°, short of the 25° asked (stopped by: Narrow, Corner)",
+        "Reconstructed: face 92: smallest angle 0.25°, short of the 25° asked (stopped by: Narrow, Corner)",
+        "Reconstructed: face 93: smallest angle 0.25°, short of the 25° asked (stopped by: Narrow, Corner)",
+        "Reconstructed: face 100: smallest angle 0.26°, short of the 25° asked (stopped by: Narrow, Corner)",
+        "Reconstructed: face 101: smallest angle 0.26°, short of the 25° asked (stopped by: Narrow, Corner)",
+        "Reconstructed: face 108: smallest angle 0.26°, short of the 25° asked (stopped by: Narrow, Corner)",
+        "Reconstructed: face 109: smallest angle 0.26°, short of the 25° asked (stopped by: Corner, Narrow)",
+        "Reconstructed: face 116: smallest angle 0.27°, short of the 25° asked (stopped by: Narrow, Corner)",
+        "Reconstructed: face 117: smallest angle 0.27°, short of the 25° asked (stopped by: Narrow, Corner)",
+        "Reconstructed: face 124: smallest angle 0.27°, short of the 25° asked (stopped by: Narrow, Corner)",
+        "Reconstructed: face 125: smallest angle 0.27°, short of the 25° asked (stopped by: Narrow, Corner)",
+        "Reconstructed: face 132: smallest angle 0.28°, short of the 25° asked (stopped by: Narrow, Corner)",
+        "Reconstructed: face 133: smallest angle 0.28°, short of the 25° asked (stopped by: Narrow, Corner)",
+        "Reconstructed: face 140: smallest angle 0.28°, short of the 25° asked (stopped by: Narrow, Corner)",
+        "Reconstructed: face 141: smallest angle 0.28°, short of the 25° asked (stopped by: Narrow, Corner)",
+        "Reconstructed: face 148: smallest angle 0.29°, short of the 25° asked (stopped by: Narrow, Corner)",
+        "Reconstructed: face 149: smallest angle 0.29°, short of the 25° asked (stopped by: Narrow, Corner)",
+        "Reconstructed: face 156: smallest angle 0.29°, short of the 25° asked (stopped by: Narrow, Corner)",
+        "Reconstructed: face 157: smallest angle 0.29°, short of the 25° asked (stopped by: Narrow, Corner)",
+        "Reconstructed: face 164: smallest angle 0.30°, short of the 25° asked (stopped by: Narrow, Corner)",
+        "Reconstructed: face 165: smallest angle 0.30°, short of the 25° asked (stopped by: Corner, Narrow)",
+        "Reconstructed: face 172: smallest angle 0.30°, short of the 25° asked (stopped by: Narrow, Corner)",
+        "Reconstructed: face 173: smallest angle 0.30°, short of the 25° asked (stopped by: Narrow, Corner)",
+        "Reconstructed: face 180: smallest angle 0.31°, short of the 25° asked (stopped by: Narrow, Corner)",
+        "Reconstructed: face 181: smallest angle 0.31°, short of the 25° asked (stopped by: Narrow, Corner)",
+        "Reconstructed: face 188: smallest angle 17.53°, short of the 25° asked (stopped by: Rounds)",
+        "Reconstructed: face 189: smallest angle 0.32°, short of the 25° asked (stopped by: Narrow, Corner)",
+        "Reconstructed: face 190: smallest angle 0.32°, short of the 25° asked (stopped by: Narrow, Corner)"
+      ]
+    }
+  }
+}

@@ -3,12 +3,12 @@
   "source": {
     "engine": "solidcraft",
     "version": "solidcraft-cli 0.50.0",
-    "sha256": "2b01d6175e2bad856964ea3e5df8546f63fc7fdb0594e4ef1712ebae6a00b842",
+    "sha256": "7bd1e7b1969e528e7bc72c6350773565cc995c4028581180054367d9bd36e2a4",
     "name": "model.sc"
   },
   "document": {
-    "identity": "007b51d1bdb0d577a1330a60543b6552-2",
-    "session_revision": 3801805074768698,
+    "identity": "017b266fa9126efcb9a668a04528e08f-2",
+    "session_revision": 2398528556619411,
     "units": "mm",
     "marker": 54,
     "evidence": [
