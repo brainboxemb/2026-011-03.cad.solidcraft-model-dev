@@ -1,3 +1,4 @@
 enabled: true
 title: HUB75 Center Coupler
 description: Native baseline of the catalog Middle Coupler for complex profile reconstruction.
+forge_reproduction: true

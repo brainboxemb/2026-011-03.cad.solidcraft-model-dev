@@ -2,3 +2,4 @@ enabled: true
 title: Wall Hook
 description: Native baseline for independent Forge reconstruction.
 step_previews: true
+forge_reproduction: true
