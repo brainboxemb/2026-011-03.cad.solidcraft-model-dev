@@ -2,6 +2,8 @@
 
 Canonical unfinished-work plan on main.
 
+- #11: qualify and publish Forge reproduction for Wall Hook and current Middle Coupler using the qualified analysis template. Keep native baselines immutable; verify actual source, candidate and Pages links. Independent surface screening follows verification #84.
+
 - #1: initial native analysis and Pages are operational; retain publication checks.
 - #3: models/ layout, externals, revision register and three baselines are qualified. Adopt the cleaned workflow and manuals from template PR #6; qualify a real subsequent revision comparison. Maintain generic workflow changes in the template.
 - Qualify larger model/assembly timeline previews and improve camera consistency when needed. Wall Hook step previews are enabled. Verify prominent download links, portable analysis archives and top-of-page gallery after publication (analyzer #18, template #8).
