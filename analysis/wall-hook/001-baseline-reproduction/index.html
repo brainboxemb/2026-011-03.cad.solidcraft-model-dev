@@ -11,9 +11,9 @@
 <title>Forge reproduction – CAD Analyzer</title>
   <meta name="description" content="Back to full analysis
 Status: pass — complete
-Native measurement and history screening, not exact BREP equivalence
+Native measurement/history and sampled surface screening, not exact BREP equivalence
 Original Reconstructed Native previews are independently framed; the images are not the verification.
-model.py model.sc compiled.json mapping.json replay-log.json results.json snapshot.json comparison.json reproduction.json Native measurement and history checks Check Result body count Pass closed Pass bounds Pass volume_mm3 Pass area_mm2 Pass center_of_mass Pass face types Pass ordered feature types Pass native warning inventory Pass kernel shell count Pass Generated Forge model &#34;&#34;&#34;Generated from native evidence; independent editable feature values, not recovered design intent.&#34;&#34;&#34; from scpf import Sketch, Polygon2D, Cylinder, Cone, Anchor, Axis, Hole, CountersinkHole class Reconstructed: f4_distance = 15.0 f5_radius = 2.0 f7_distance = 15.0 f8_radius = 2.0 f9_radius = 8.0 f9_height = 26.0 f10_distance = 1.5 f11_diameter = 4.2 f11_depth = 6.0 f11_countersink_diameter = 6.2 f11_countersink_angle = 90.0 f12_diameter = 4.2 f12_depth = 6.0 f12_countersink_diameter = 4.8 f12_countersink_angle = 90.0 f13_diameter = 4.2 f13_depth = 6.0 f13_countersink_diameter = 6.2 f13_countersink_angle = 90.0 f14_diameter = 4.2 f14_depth = 6.0 f14_countersink_diameter = 4.8 f14_countersink_angle = 90.0 def build(self): # Native feature 3: Sketch with Sketch(name=&#39;d1_WallHook__Sharp hook side profile&#39;, plane=&#39;XZ&#39;) as s3: s3.add(Polygon2D([(0.0, 0.0), (6.0, -0.0), (32.0, -26.0), (32.0, -42.0), (26.0, -42.0), (26.0, -32.0), (6.0, -32.0), (6.0, -57.0), (0.0, -57.0)], plane=&#39;XZ&#39;)) # Native feature 4: ExtrudeFeature body = s3.extrude(self.f4_distance, sym=True) # Native feature 5: FilletFeature body = body.fillet(self.f5_radius, edges=[(0.0, 0.0, 0.0), (6.0, 0.0, 0.0), (32.0, 0.0, 26.0), (32.0, 0.0, 42.0), (26.0, 0.0, 42.0), (26.0, 0.0, 32.0), (6.0, 0.0, 32.0), (6.0, 0.0, 57.0), (0.0, 0.0, 57.0)]) # Native feature 6: Sketch with Sketch(name=&#39;d1_WallHook__Sharp triangular gusset window&#39;, plane=&#39;XZ&#39;) as s6: s6.add(Polygon2D([(6.0, -8.485281374238571), (23.51471862576143, -26.0), (6.0, -26.0)], plane=&#39;XZ&#39;)) # Native feature 7: ExtrudeFeature body = body - s6.extrude(self.f7_distance, sym=True) # Native feature 8: FilletFeature body = body.fillet(self.f8_radius, edges=[(6.0, 0.0, 8.485281374238571), (23.51471862576143, 0.0, 26.0), (6.0, 0.0, 26.0)]) # Native feature 9: CylinderFeature f9 = Cylinder(d=self.f9_radius, h=self.f9_height, axis=Axis.X).at(6.0, 0.0, 17.0, anchor=Anchor.LEFT) body = body - f9 # Native feature 10: ChamferFeature body = body.chamfer(self.f10_distance, edges=[(20.53405056603781, -7.5, 24.76536686473018), (6.585786437626903, -7.5, 25.414213562373096), (7.23463313526982, -7.5, 11.465949433962187), (25.414213562373096, -7.5, 32.58578643762691), (6.585786437626907, -7.5, 32.58578643762691), (6.0, -7.5, 44.5), (5.4142135623731, -7.5, 56.4142135623731), (3.0, -7.5, 57.0), (0.5857864376269004, -7.5, 56.4142135623731), (0.0, -7.5, 28.5), (0.585786437626905, -7.5, 0.5857864376269051), (3.585786437626905, -7.5, 0.0), (5.936939739983989, -7.500000000000001, 0.15224093497742663), (19.0, -7.5, 13.0), (31.847759065022572, -7.500000000000001, 26.063060260016012), (32.0, -7.5, 33.41421356237309), (31.414213562373092, -7.5, 41.41421356237309), (29.0, -7.5, 42.0), (26.58578643762691, -7.5, 41.41421356237309), (26.0, -7.5, 37.0), (16.0, -7.5, 32.0), (13.343145750507619, -7.5, 26.0), (14.757359312880716, -7.5, 17.242640687119287), (6.0, -7.5, 18.656854249492383), (20.53405056603781, 7.5, 24.76536686473018), (6.585786437626903, 7.5, 25.414213562373096), (7.23463313526982, 7.499999999999998, 11.465949433962187), (25.414213562373096, 7.5, 32.58578643762691), (6.585786437626907, 7.5, 32.58578643762691), (16.0, 7.5, 32.0), (26.0, 7.5, 37.0), (26.58578643762691, 7.5, 41.41421356237309), (29.0, 7.5, 42.0), (31.414213562373092, 7.5, 41.41421356237309), (32.0, 7.5, 33.41421356237309), (31.847759065022572, 7.499999999999999, 26.063060260016012), (19.0, 7.5, 13.0), (5.936939739983989, 7.500000000000001, 0.15224093497742708), (3.585786437626905, 7.5, 0.0), (0.585786437626905, 7.5, 0.585786437626905), (0.0, 7.5, 28.5), (0.5857864376269004, 7.5, 56.4142135623731), (3.0, 7.5, 57.0), (5.4142135623731, 7.5, 56.4142135623731), (6.0, 7.5, 44.5), (6.0, 7.5, 18.656854249492383), (14.757359312880716, 7.5, 17.242640687119287), (13.343145750507619, 7.5, 26.0)]) # Native feature 11: HoleFeature body = body - CountersinkHole(d=self.f11_diameter, depth=self.f11_depth, direction=(-1.0, 0.0, 0.0), countersink_d=self.f11_countersink_diameter, countersink_angle=self.f11_countersink_angle).at(6.0, 0.0, 47.0) # Native feature 12: HoleFeature body = body - CountersinkHole(d=self.f12_diameter, depth=self.f12_depth, direction=(1.0, 0.0, 0.0), countersink_d=self.f12_countersink_diameter, countersink_angle=self.f12_countersink_angle).at(0.0, 0.0, 47.0) # Native feature 13: HoleFeature body = body - CountersinkHole(d=self.f13_diameter, depth=self.f13_depth, direction=(-1.0, 0.0, 0.0), countersink_d=self.f13_countersink_diameter, countersink_angle=self.f13_countersink_angle).at(6.0, 0.0, 17.0) # Native feature 14: HoleFeature body = body - CountersinkHole(d=self.f14_diameter, depth=self.f14_depth, direction=(1.0, 0.0, 0.0), countersink_d=self.f14_countersink_diameter, countersink_angle=self.f14_countersink_angle).at(0.0, 0.0, 17.0) return body Reconstructed() Limits This is deterministic reproduction of supported native history, not recovery of original design intent. The sampled surface comparison from the experiment is not yet part of this integration." /><link rel="canonical" href="https://brainboxemb.github.io/2026-011-03.cad.solidcraft-model-dev/analysis/wall-hook/001-baseline-reproduction/" itemprop="url" />
+model.py model.sc compiled.json mapping.json replay-log.json results.json snapshot.json comparison.json surface.json reproduction.json Native measurement and history checks Check Result body count Pass closed Pass bounds Pass volume_mm3 Pass area_mm2 Pass center_of_mass Pass face types Pass ordered feature types Pass native warning inventory Pass kernel shell count Pass Independent sampled surface verification Status: pass. Tolerance: 0.05 mm; STL chord: 0.02 mm." /><link rel="canonical" href="https://brainboxemb.github.io/2026-011-03.cad.solidcraft-model-dev/analysis/wall-hook/001-baseline-reproduction/" itemprop="url" />
 
 <meta property="og:title" content="Forge reproduction">
 <meta
@@ -22,7 +22,7 @@ model.py model.sc compiled.json mapping.json replay-log.json results.json snapsh
     
       Back to full analysis
 Status: pass — complete
-Native measurement and history screening, not exact BREP equivalence
+Native measurement/history and sampled surface screening, not exact BREP equivalence
 
 	
 			
@@ -47,6 +47,7 @@ replay-log.json
 results.json
 snapshot.json
 comparison.json
+surface.json
 reproduction.json
 
 Native measurement and history checks
@@ -100,77 +101,8 @@ Native measurement and history checks
 			
 	
 
-Generated Forge model
-    
-
-&#34;&#34;&#34;Generated from native evidence; independent editable feature values, not recovered design intent.&#34;&#34;&#34;
-from scpf import Sketch, Polygon2D, Cylinder, Cone, Anchor, Axis, Hole, CountersinkHole
-
-class Reconstructed:
-    f4_distance = 15.0
-    f5_radius = 2.0
-    f7_distance = 15.0
-    f8_radius = 2.0
-    f9_radius = 8.0
-    f9_height = 26.0
-    f10_distance = 1.5
-    f11_diameter = 4.2
-    f11_depth = 6.0
-    f11_countersink_diameter = 6.2
-    f11_countersink_angle = 90.0
-    f12_diameter = 4.2
-    f12_depth = 6.0
-    f12_countersink_diameter = 4.8
-    f12_countersink_angle = 90.0
-    f13_diameter = 4.2
-    f13_depth = 6.0
-    f13_countersink_diameter = 6.2
-    f13_countersink_angle = 90.0
-    f14_diameter = 4.2
-    f14_depth = 6.0
-    f14_countersink_diameter = 4.8
-    f14_countersink_angle = 90.0
-
-    def build(self):
-        # Native feature 3: Sketch
-        with Sketch(name=&#39;d1_WallHook__Sharp hook side profile&#39;, plane=&#39;XZ&#39;) as s3:
-            s3.add(Polygon2D([(0.0, 0.0), (6.0, -0.0), (32.0, -26.0), (32.0, -42.0), (26.0, -42.0), (26.0, -32.0), (6.0, -32.0), (6.0, -57.0), (0.0, -57.0)], plane=&#39;XZ&#39;))
-        # Native feature 4: ExtrudeFeature
-        body = s3.extrude(self.f4_distance, sym=True)
-        # Native feature 5: FilletFeature
-        body = body.fillet(self.f5_radius, edges=[(0.0, 0.0, 0.0), (6.0, 0.0, 0.0), (32.0, 0.0, 26.0), (32.0, 0.0, 42.0), (26.0, 0.0, 42.0), (26.0, 0.0, 32.0), (6.0, 0.0, 32.0), (6.0, 0.0, 57.0), (0.0, 0.0, 57.0)])
-        # Native feature 6: Sketch
-        with Sketch(name=&#39;d1_WallHook__Sharp triangular gusset window&#39;, plane=&#39;XZ&#39;) as s6:
-            s6.add(Polygon2D([(6.0, -8.485281374238571), (23.51471862576143, -26.0), (6.0, -26.0)], plane=&#39;XZ&#39;))
-        # Native feature 7: ExtrudeFeature
-        body = body - s6.extrude(self.f7_distance, sym=True)
-        # Native feature 8: FilletFeature
-        body = body.fillet(self.f8_radius, edges=[(6.0, 0.0, 8.485281374238571), (23.51471862576143, 0.0, 26.0), (6.0, 0.0, 26.0)])
-        # Native feature 9: CylinderFeature
-        f9 = Cylinder(d=self.f9_radius, h=self.f9_height, axis=Axis.X).at(6.0, 0.0, 17.0, anchor=Anchor.LEFT)
-        body = body - f9
-        # Native feature 10: ChamferFeature
-        body = body.chamfer(self.f10_distance, edges=[(20.53405056603781, -7.5, 24.76536686473018), (6.585786437626903, -7.5, 25.414213562373096), (7.23463313526982, -7.5, 11.465949433962187), (25.414213562373096, -7.5, 32.58578643762691), (6.585786437626907, -7.5, 32.58578643762691), (6.0, -7.5, 44.5), (5.4142135623731, -7.5, 56.4142135623731), (3.0, -7.5, 57.0), (0.5857864376269004, -7.5, 56.4142135623731), (0.0, -7.5, 28.5), (0.585786437626905, -7.5, 0.5857864376269051), (3.585786437626905, -7.5, 0.0), (5.936939739983989, -7.500000000000001, 0.15224093497742663), (19.0, -7.5, 13.0), (31.847759065022572, -7.500000000000001, 26.063060260016012), (32.0, -7.5, 33.41421356237309), (31.414213562373092, -7.5, 41.41421356237309), (29.0, -7.5, 42.0), (26.58578643762691, -7.5, 41.41421356237309), (26.0, -7.5, 37.0), (16.0, -7.5, 32.0), (13.343145750507619, -7.5, 26.0), (14.757359312880716, -7.5, 17.242640687119287), (6.0, -7.5, 18.656854249492383), (20.53405056603781, 7.5, 24.76536686473018), (6.585786437626903, 7.5, 25.414213562373096), (7.23463313526982, 7.499999999999998, 11.465949433962187), (25.414213562373096, 7.5, 32.58578643762691), (6.585786437626907, 7.5, 32.58578643762691), (16.0, 7.5, 32.0), (26.0, 7.5, 37.0), (26.58578643762691, 7.5, 41.41421356237309), (29.0, 7.5, 42.0), (31.414213562373092, 7.5, 41.41421356237309), (32.0, 7.5, 33.41421356237309), (31.847759065022572, 7.499999999999999, 26.063060260016012), (19.0, 7.5, 13.0), (5.936939739983989, 7.500000000000001, 0.15224093497742708), (3.585786437626905, 7.5, 0.0), (0.585786437626905, 7.5, 0.585786437626905), (0.0, 7.5, 28.5), (0.5857864376269004, 7.5, 56.4142135623731), (3.0, 7.5, 57.0), (5.4142135623731, 7.5, 56.4142135623731), (6.0, 7.5, 44.5), (6.0, 7.5, 18.656854249492383), (14.757359312880716, 7.5, 17.242640687119287), (13.343145750507619, 7.5, 26.0)])
-        # Native feature 11: HoleFeature
-        body = body - CountersinkHole(d=self.f11_diameter, depth=self.f11_depth, direction=(-1.0, 0.0, 0.0), countersink_d=self.f11_countersink_diameter, countersink_angle=self.f11_countersink_angle).at(6.0, 0.0, 47.0)
-        # Native feature 12: HoleFeature
-        body = body - CountersinkHole(d=self.f12_diameter, depth=self.f12_depth, direction=(1.0, 0.0, 0.0), countersink_d=self.f12_countersink_diameter, countersink_angle=self.f12_countersink_angle).at(0.0, 0.0, 47.0)
-        # Native feature 13: HoleFeature
-        body = body - CountersinkHole(d=self.f13_diameter, depth=self.f13_depth, direction=(-1.0, 0.0, 0.0), countersink_d=self.f13_countersink_diameter, countersink_angle=self.f13_countersink_angle).at(6.0, 0.0, 17.0)
-        # Native feature 14: HoleFeature
-        body = body - CountersinkHole(d=self.f14_diameter, depth=self.f14_depth, direction=(1.0, 0.0, 0.0), countersink_d=self.f14_countersink_diameter, countersink_angle=self.f14_countersink_angle).at(0.0, 0.0, 17.0)
-        return body
-
-Reconstructed()
-  
-    
-
-  
-
-
-Limits
-    This is deterministic reproduction of supported native history, not recovery of original design intent.
-The sampled surface comparison from the experiment is not yet part of this integration.
+Independent sampled surface verification
+    Status: pass. Tolerance: 0.05 mm; STL chord: 0.02 mm.
     
   ">
 <meta
@@ -186,17 +118,17 @@ The sampled surface comparison from the experiment is not yet part of this integ
 	<meta itemprop="name" content="Forge reproduction">
 	<meta itemprop="description" content="Back to full analysis
 Status: pass — complete
-Native measurement and history screening, not exact BREP equivalence
+Native measurement/history and sampled surface screening, not exact BREP equivalence
 Original Reconstructed Native previews are independently framed; the images are not the verification.
-model.py model.sc compiled.json mapping.json replay-log.json results.json snapshot.json comparison.json reproduction.json Native measurement and history checks Check Result body count Pass closed Pass bounds Pass volume_mm3 Pass area_mm2 Pass center_of_mass Pass face types Pass ordered feature types Pass native warning inventory Pass kernel shell count Pass Generated Forge model &#34;&#34;&#34;Generated from native evidence; independent editable feature values, not recovered design intent.&#34;&#34;&#34; from scpf import Sketch, Polygon2D, Cylinder, Cone, Anchor, Axis, Hole, CountersinkHole class Reconstructed: f4_distance = 15.0 f5_radius = 2.0 f7_distance = 15.0 f8_radius = 2.0 f9_radius = 8.0 f9_height = 26.0 f10_distance = 1.5 f11_diameter = 4.2 f11_depth = 6.0 f11_countersink_diameter = 6.2 f11_countersink_angle = 90.0 f12_diameter = 4.2 f12_depth = 6.0 f12_countersink_diameter = 4.8 f12_countersink_angle = 90.0 f13_diameter = 4.2 f13_depth = 6.0 f13_countersink_diameter = 6.2 f13_countersink_angle = 90.0 f14_diameter = 4.2 f14_depth = 6.0 f14_countersink_diameter = 4.8 f14_countersink_angle = 90.0 def build(self): # Native feature 3: Sketch with Sketch(name=&#39;d1_WallHook__Sharp hook side profile&#39;, plane=&#39;XZ&#39;) as s3: s3.add(Polygon2D([(0.0, 0.0), (6.0, -0.0), (32.0, -26.0), (32.0, -42.0), (26.0, -42.0), (26.0, -32.0), (6.0, -32.0), (6.0, -57.0), (0.0, -57.0)], plane=&#39;XZ&#39;)) # Native feature 4: ExtrudeFeature body = s3.extrude(self.f4_distance, sym=True) # Native feature 5: FilletFeature body = body.fillet(self.f5_radius, edges=[(0.0, 0.0, 0.0), (6.0, 0.0, 0.0), (32.0, 0.0, 26.0), (32.0, 0.0, 42.0), (26.0, 0.0, 42.0), (26.0, 0.0, 32.0), (6.0, 0.0, 32.0), (6.0, 0.0, 57.0), (0.0, 0.0, 57.0)]) # Native feature 6: Sketch with Sketch(name=&#39;d1_WallHook__Sharp triangular gusset window&#39;, plane=&#39;XZ&#39;) as s6: s6.add(Polygon2D([(6.0, -8.485281374238571), (23.51471862576143, -26.0), (6.0, -26.0)], plane=&#39;XZ&#39;)) # Native feature 7: ExtrudeFeature body = body - s6.extrude(self.f7_distance, sym=True) # Native feature 8: FilletFeature body = body.fillet(self.f8_radius, edges=[(6.0, 0.0, 8.485281374238571), (23.51471862576143, 0.0, 26.0), (6.0, 0.0, 26.0)]) # Native feature 9: CylinderFeature f9 = Cylinder(d=self.f9_radius, h=self.f9_height, axis=Axis.X).at(6.0, 0.0, 17.0, anchor=Anchor.LEFT) body = body - f9 # Native feature 10: ChamferFeature body = body.chamfer(self.f10_distance, edges=[(20.53405056603781, -7.5, 24.76536686473018), (6.585786437626903, -7.5, 25.414213562373096), (7.23463313526982, -7.5, 11.465949433962187), (25.414213562373096, -7.5, 32.58578643762691), (6.585786437626907, -7.5, 32.58578643762691), (6.0, -7.5, 44.5), (5.4142135623731, -7.5, 56.4142135623731), (3.0, -7.5, 57.0), (0.5857864376269004, -7.5, 56.4142135623731), (0.0, -7.5, 28.5), (0.585786437626905, -7.5, 0.5857864376269051), (3.585786437626905, -7.5, 0.0), (5.936939739983989, -7.500000000000001, 0.15224093497742663), (19.0, -7.5, 13.0), (31.847759065022572, -7.500000000000001, 26.063060260016012), (32.0, -7.5, 33.41421356237309), (31.414213562373092, -7.5, 41.41421356237309), (29.0, -7.5, 42.0), (26.58578643762691, -7.5, 41.41421356237309), (26.0, -7.5, 37.0), (16.0, -7.5, 32.0), (13.343145750507619, -7.5, 26.0), (14.757359312880716, -7.5, 17.242640687119287), (6.0, -7.5, 18.656854249492383), (20.53405056603781, 7.5, 24.76536686473018), (6.585786437626903, 7.5, 25.414213562373096), (7.23463313526982, 7.499999999999998, 11.465949433962187), (25.414213562373096, 7.5, 32.58578643762691), (6.585786437626907, 7.5, 32.58578643762691), (16.0, 7.5, 32.0), (26.0, 7.5, 37.0), (26.58578643762691, 7.5, 41.41421356237309), (29.0, 7.5, 42.0), (31.414213562373092, 7.5, 41.41421356237309), (32.0, 7.5, 33.41421356237309), (31.847759065022572, 7.499999999999999, 26.063060260016012), (19.0, 7.5, 13.0), (5.936939739983989, 7.500000000000001, 0.15224093497742708), (3.585786437626905, 7.5, 0.0), (0.585786437626905, 7.5, 0.585786437626905), (0.0, 7.5, 28.5), (0.5857864376269004, 7.5, 56.4142135623731), (3.0, 7.5, 57.0), (5.4142135623731, 7.5, 56.4142135623731), (6.0, 7.5, 44.5), (6.0, 7.5, 18.656854249492383), (14.757359312880716, 7.5, 17.242640687119287), (13.343145750507619, 7.5, 26.0)]) # Native feature 11: HoleFeature body = body - CountersinkHole(d=self.f11_diameter, depth=self.f11_depth, direction=(-1.0, 0.0, 0.0), countersink_d=self.f11_countersink_diameter, countersink_angle=self.f11_countersink_angle).at(6.0, 0.0, 47.0) # Native feature 12: HoleFeature body = body - CountersinkHole(d=self.f12_diameter, depth=self.f12_depth, direction=(1.0, 0.0, 0.0), countersink_d=self.f12_countersink_diameter, countersink_angle=self.f12_countersink_angle).at(0.0, 0.0, 47.0) # Native feature 13: HoleFeature body = body - CountersinkHole(d=self.f13_diameter, depth=self.f13_depth, direction=(-1.0, 0.0, 0.0), countersink_d=self.f13_countersink_diameter, countersink_angle=self.f13_countersink_angle).at(6.0, 0.0, 17.0) # Native feature 14: HoleFeature body = body - CountersinkHole(d=self.f14_diameter, depth=self.f14_depth, direction=(1.0, 0.0, 0.0), countersink_d=self.f14_countersink_diameter, countersink_angle=self.f14_countersink_angle).at(0.0, 0.0, 17.0) return body Reconstructed() Limits This is deterministic reproduction of supported native history, not recovery of original design intent. The sampled surface comparison from the experiment is not yet part of this integration.">
-	<meta itemprop="wordCount" content="607">
+model.py model.sc compiled.json mapping.json replay-log.json results.json snapshot.json comparison.json surface.json reproduction.json Native measurement and history checks Check Result body count Pass closed Pass bounds Pass volume_mm3 Pass area_mm2 Pass center_of_mass Pass face types Pass ordered feature types Pass native warning inventory Pass kernel shell count Pass Independent sampled surface verification Status: pass. Tolerance: 0.05 mm; STL chord: 0.02 mm.">
+	<meta itemprop="wordCount" content="664">
 	<meta name="twitter:card" content="summary">
 	<meta name="twitter:title" content="Forge reproduction">
 	<meta name="twitter:description" content="Back to full analysis
 Status: pass — complete
-Native measurement and history screening, not exact BREP equivalence
+Native measurement/history and sampled surface screening, not exact BREP equivalence
 Original Reconstructed Native previews are independently framed; the images are not the verification.
-model.py model.sc compiled.json mapping.json replay-log.json results.json snapshot.json comparison.json reproduction.json Native measurement and history checks Check Result body count Pass closed Pass bounds Pass volume_mm3 Pass area_mm2 Pass center_of_mass Pass face types Pass ordered feature types Pass native warning inventory Pass kernel shell count Pass Generated Forge model &#34;&#34;&#34;Generated from native evidence; independent editable feature values, not recovered design intent.&#34;&#34;&#34; from scpf import Sketch, Polygon2D, Cylinder, Cone, Anchor, Axis, Hole, CountersinkHole class Reconstructed: f4_distance = 15.0 f5_radius = 2.0 f7_distance = 15.0 f8_radius = 2.0 f9_radius = 8.0 f9_height = 26.0 f10_distance = 1.5 f11_diameter = 4.2 f11_depth = 6.0 f11_countersink_diameter = 6.2 f11_countersink_angle = 90.0 f12_diameter = 4.2 f12_depth = 6.0 f12_countersink_diameter = 4.8 f12_countersink_angle = 90.0 f13_diameter = 4.2 f13_depth = 6.0 f13_countersink_diameter = 6.2 f13_countersink_angle = 90.0 f14_diameter = 4.2 f14_depth = 6.0 f14_countersink_diameter = 4.8 f14_countersink_angle = 90.0 def build(self): # Native feature 3: Sketch with Sketch(name=&#39;d1_WallHook__Sharp hook side profile&#39;, plane=&#39;XZ&#39;) as s3: s3.add(Polygon2D([(0.0, 0.0), (6.0, -0.0), (32.0, -26.0), (32.0, -42.0), (26.0, -42.0), (26.0, -32.0), (6.0, -32.0), (6.0, -57.0), (0.0, -57.0)], plane=&#39;XZ&#39;)) # Native feature 4: ExtrudeFeature body = s3.extrude(self.f4_distance, sym=True) # Native feature 5: FilletFeature body = body.fillet(self.f5_radius, edges=[(0.0, 0.0, 0.0), (6.0, 0.0, 0.0), (32.0, 0.0, 26.0), (32.0, 0.0, 42.0), (26.0, 0.0, 42.0), (26.0, 0.0, 32.0), (6.0, 0.0, 32.0), (6.0, 0.0, 57.0), (0.0, 0.0, 57.0)]) # Native feature 6: Sketch with Sketch(name=&#39;d1_WallHook__Sharp triangular gusset window&#39;, plane=&#39;XZ&#39;) as s6: s6.add(Polygon2D([(6.0, -8.485281374238571), (23.51471862576143, -26.0), (6.0, -26.0)], plane=&#39;XZ&#39;)) # Native feature 7: ExtrudeFeature body = body - s6.extrude(self.f7_distance, sym=True) # Native feature 8: FilletFeature body = body.fillet(self.f8_radius, edges=[(6.0, 0.0, 8.485281374238571), (23.51471862576143, 0.0, 26.0), (6.0, 0.0, 26.0)]) # Native feature 9: CylinderFeature f9 = Cylinder(d=self.f9_radius, h=self.f9_height, axis=Axis.X).at(6.0, 0.0, 17.0, anchor=Anchor.LEFT) body = body - f9 # Native feature 10: ChamferFeature body = body.chamfer(self.f10_distance, edges=[(20.53405056603781, -7.5, 24.76536686473018), (6.585786437626903, -7.5, 25.414213562373096), (7.23463313526982, -7.5, 11.465949433962187), (25.414213562373096, -7.5, 32.58578643762691), (6.585786437626907, -7.5, 32.58578643762691), (6.0, -7.5, 44.5), (5.4142135623731, -7.5, 56.4142135623731), (3.0, -7.5, 57.0), (0.5857864376269004, -7.5, 56.4142135623731), (0.0, -7.5, 28.5), (0.585786437626905, -7.5, 0.5857864376269051), (3.585786437626905, -7.5, 0.0), (5.936939739983989, -7.500000000000001, 0.15224093497742663), (19.0, -7.5, 13.0), (31.847759065022572, -7.500000000000001, 26.063060260016012), (32.0, -7.5, 33.41421356237309), (31.414213562373092, -7.5, 41.41421356237309), (29.0, -7.5, 42.0), (26.58578643762691, -7.5, 41.41421356237309), (26.0, -7.5, 37.0), (16.0, -7.5, 32.0), (13.343145750507619, -7.5, 26.0), (14.757359312880716, -7.5, 17.242640687119287), (6.0, -7.5, 18.656854249492383), (20.53405056603781, 7.5, 24.76536686473018), (6.585786437626903, 7.5, 25.414213562373096), (7.23463313526982, 7.499999999999998, 11.465949433962187), (25.414213562373096, 7.5, 32.58578643762691), (6.585786437626907, 7.5, 32.58578643762691), (16.0, 7.5, 32.0), (26.0, 7.5, 37.0), (26.58578643762691, 7.5, 41.41421356237309), (29.0, 7.5, 42.0), (31.414213562373092, 7.5, 41.41421356237309), (32.0, 7.5, 33.41421356237309), (31.847759065022572, 7.499999999999999, 26.063060260016012), (19.0, 7.5, 13.0), (5.936939739983989, 7.500000000000001, 0.15224093497742708), (3.585786437626905, 7.5, 0.0), (0.585786437626905, 7.5, 0.585786437626905), (0.0, 7.5, 28.5), (0.5857864376269004, 7.5, 56.4142135623731), (3.0, 7.5, 57.0), (5.4142135623731, 7.5, 56.4142135623731), (6.0, 7.5, 44.5), (6.0, 7.5, 18.656854249492383), (14.757359312880716, 7.5, 17.242640687119287), (13.343145750507619, 7.5, 26.0)]) # Native feature 11: HoleFeature body = body - CountersinkHole(d=self.f11_diameter, depth=self.f11_depth, direction=(-1.0, 0.0, 0.0), countersink_d=self.f11_countersink_diameter, countersink_angle=self.f11_countersink_angle).at(6.0, 0.0, 47.0) # Native feature 12: HoleFeature body = body - CountersinkHole(d=self.f12_diameter, depth=self.f12_depth, direction=(1.0, 0.0, 0.0), countersink_d=self.f12_countersink_diameter, countersink_angle=self.f12_countersink_angle).at(0.0, 0.0, 47.0) # Native feature 13: HoleFeature body = body - CountersinkHole(d=self.f13_diameter, depth=self.f13_depth, direction=(-1.0, 0.0, 0.0), countersink_d=self.f13_countersink_diameter, countersink_angle=self.f13_countersink_angle).at(6.0, 0.0, 17.0) # Native feature 14: HoleFeature body = body - CountersinkHole(d=self.f14_diameter, depth=self.f14_depth, direction=(1.0, 0.0, 0.0), countersink_d=self.f14_countersink_diameter, countersink_angle=self.f14_countersink_angle).at(0.0, 0.0, 17.0) return body Reconstructed() Limits This is deterministic reproduction of supported native history, not recovery of original design intent. The sampled surface comparison from the experiment is not yet part of this integration.">
+model.py model.sc compiled.json mapping.json replay-log.json results.json snapshot.json comparison.json surface.json reproduction.json Native measurement and history checks Check Result body count Pass closed Pass bounds Pass volume_mm3 Pass area_mm2 Pass center_of_mass Pass face types Pass ordered feature types Pass native warning inventory Pass kernel shell count Pass Independent sampled surface verification Status: pass. Tolerance: 0.05 mm; STL chord: 0.02 mm.">
 
     <link rel="preload" href="/2026-011-03.cad.solidcraft-model-dev/css/compiled/main.min.060a50af8a0160156c26d7e96c51003e37cbb4dd80be5324cee22c66502dde9b.css" as="style" integrity="sha256-BgpQr4oBYBVsJtfpbFEAPjfLtN2AvlMkzuIsZlAt3ps=" />
     <link href="/2026-011-03.cad.solidcraft-model-dev/css/compiled/main.min.060a50af8a0160156c26d7e96c51003e37cbb4dd80be5324cee22c66502dde9b.css" rel="stylesheet" integrity="sha256-BgpQr4oBYBVsJtfpbFEAPjfLtN2AvlMkzuIsZlAt3ps=" />
@@ -431,6 +363,12 @@ model.py model.sc compiled.json mapping.json replay-log.json results.json snapsh
             </li>
           <li>
               <a
+                href="#independent-sampled-surface-verification"
+                class="hx:flex hx:rounded-sm hx:px-2 hx:py-1.5 hx:text-sm hx:transition-colors [word-break:break-word] hx:cursor-pointer [-webkit-tap-highlight-color:transparent] [-webkit-touch-callout:none] hx:contrast-more:border hx:gap-2 hx:before:opacity-25 hx:before:content-['#'] hx:text-gray-500 hx:hover:bg-gray-100 hx:hover:text-gray-900 hx:dark:text-neutral-400 hx:dark:hover:bg-primary-100/5 hx:dark:hover:text-gray-50 hx:contrast-more:text-gray-900 hx:contrast-more:dark:text-gray-50 hx:contrast-more:border-transparent hx:contrast-more:hover:border-gray-900 hx:contrast-more:dark:hover:border-gray-50"
+              >Independent sampled surface verification</a>
+            </li>
+          <li>
+              <a
                 href="#generated-forge-model"
                 class="hx:flex hx:rounded-sm hx:px-2 hx:py-1.5 hx:text-sm hx:transition-colors [word-break:break-word] hx:cursor-pointer [-webkit-tap-highlight-color:transparent] [-webkit-touch-callout:none] hx:contrast-more:border hx:gap-2 hx:before:opacity-25 hx:before:content-['#'] hx:text-gray-500 hx:hover:bg-gray-100 hx:hover:text-gray-900 hx:dark:text-neutral-400 hx:dark:hover:bg-primary-100/5 hx:dark:hover:text-gray-50 hx:contrast-more:text-gray-900 hx:contrast-more:dark:text-gray-50 hx:contrast-more:border-transparent hx:contrast-more:hover:border-gray-900 hx:contrast-more:dark:hover:border-gray-50"
               >Generated Forge model</a>
@@ -545,6 +483,10 @@ model.py model.sc compiled.json mapping.json replay-log.json results.json snapsh
         </a>
       </li>
       <li class="hx:my-2 hx:scroll-my-6 hx:scroll-py-6">
+        <a class="hx:font-medium hx:inline-block hx:rounded-sm hx:text-gray-500 hx:hover:text-gray-900 hx:dark:text-gray-400 hx:dark:hover:text-gray-300 hx:contrast-more:text-gray-900 hx:contrast-more:underline hx:contrast-more:dark:text-gray-50 hx:w-full hx:wrap-break-word hx:hextra-focus-visible-inset" href="#independent-sampled-surface-verification">Independent sampled surface verification
+        </a>
+      </li>
+      <li class="hx:my-2 hx:scroll-my-6 hx:scroll-py-6">
         <a class="hx:font-medium hx:inline-block hx:rounded-sm hx:text-gray-500 hx:hover:text-gray-900 hx:dark:text-gray-400 hx:dark:hover:text-gray-300 hx:contrast-more:text-gray-900 hx:contrast-more:underline hx:contrast-more:dark:text-gray-50 hx:w-full hx:wrap-break-word hx:hextra-focus-visible-inset" href="#generated-forge-model">Generated Forge model
         </a>
       </li>
@@ -575,7 +517,7 @@ model.py model.sc compiled.json mapping.json replay-log.json results.json snapsh
           
           <p><a href="../001-baseline/">Back to full analysis</a></p>
 <p><strong>Status: pass</strong> — complete</p>
-<p>Native measurement and history screening, not exact BREP equivalence</p>
+<p>Native measurement/history and sampled surface screening, not exact BREP equivalence</p>
 <table>
 	<thead>
 			<tr>
@@ -585,22 +527,23 @@ model.py model.sc compiled.json mapping.json replay-log.json results.json snapsh
 	</thead>
 	<tbody>
 			<tr>
-					<td><img src="https://raw.githubusercontent.com/brainboxemb/2026-011-03.cad.solidcraft-model-dev/4d84786d41ffefb483a763f77f268473d034730d/main/wall-hook/001-baseline/preview.png" alt="Original"  loading="lazy" /></td>
-					<td><img src="https://raw.githubusercontent.com/brainboxemb/2026-011-03.cad.solidcraft-model-dev/4d84786d41ffefb483a763f77f268473d034730d/main/wall-hook/001-baseline/reproduction/preview.png" alt="Reconstructed"  loading="lazy" /></td>
+					<td><img src="https://raw.githubusercontent.com/brainboxemb/2026-011-03.cad.solidcraft-model-dev/2fb3456253070c4a5626dd9331cd483fa3607b89/main/wall-hook/001-baseline/preview.png" alt="Original"  loading="lazy" /></td>
+					<td><img src="https://raw.githubusercontent.com/brainboxemb/2026-011-03.cad.solidcraft-model-dev/2fb3456253070c4a5626dd9331cd483fa3607b89/main/wall-hook/001-baseline/reproduction/preview.png" alt="Reconstructed"  loading="lazy" /></td>
 			</tr>
 	</tbody>
 </table>
 <p>Native previews are independently framed; the images are not the verification.</p>
 <ul>
-<li><a href="https://raw.githubusercontent.com/brainboxemb/2026-011-03.cad.solidcraft-model-dev/4d84786d41ffefb483a763f77f268473d034730d/main/wall-hook/001-baseline/reproduction/model.py" target="_blank" rel="noopener">model.py</a></li>
-<li><a href="https://raw.githubusercontent.com/brainboxemb/2026-011-03.cad.solidcraft-model-dev/4d84786d41ffefb483a763f77f268473d034730d/main/wall-hook/001-baseline/reproduction/model.sc" target="_blank" rel="noopener">model.sc</a></li>
-<li><a href="https://raw.githubusercontent.com/brainboxemb/2026-011-03.cad.solidcraft-model-dev/4d84786d41ffefb483a763f77f268473d034730d/main/wall-hook/001-baseline/reproduction/compiled.json" target="_blank" rel="noopener">compiled.json</a></li>
-<li><a href="https://raw.githubusercontent.com/brainboxemb/2026-011-03.cad.solidcraft-model-dev/4d84786d41ffefb483a763f77f268473d034730d/main/wall-hook/001-baseline/reproduction/mapping.json" target="_blank" rel="noopener">mapping.json</a></li>
-<li><a href="https://raw.githubusercontent.com/brainboxemb/2026-011-03.cad.solidcraft-model-dev/4d84786d41ffefb483a763f77f268473d034730d/main/wall-hook/001-baseline/reproduction/replay-log.json" target="_blank" rel="noopener">replay-log.json</a></li>
-<li><a href="https://raw.githubusercontent.com/brainboxemb/2026-011-03.cad.solidcraft-model-dev/4d84786d41ffefb483a763f77f268473d034730d/main/wall-hook/001-baseline/reproduction/results.json" target="_blank" rel="noopener">results.json</a></li>
-<li><a href="https://raw.githubusercontent.com/brainboxemb/2026-011-03.cad.solidcraft-model-dev/4d84786d41ffefb483a763f77f268473d034730d/main/wall-hook/001-baseline/reproduction/snapshot.json" target="_blank" rel="noopener">snapshot.json</a></li>
-<li><a href="https://raw.githubusercontent.com/brainboxemb/2026-011-03.cad.solidcraft-model-dev/4d84786d41ffefb483a763f77f268473d034730d/main/wall-hook/001-baseline/reproduction/comparison.json" target="_blank" rel="noopener">comparison.json</a></li>
-<li><a href="https://raw.githubusercontent.com/brainboxemb/2026-011-03.cad.solidcraft-model-dev/4d84786d41ffefb483a763f77f268473d034730d/main/wall-hook/001-baseline/reproduction/reproduction.json" target="_blank" rel="noopener">reproduction.json</a></li>
+<li><a href="https://raw.githubusercontent.com/brainboxemb/2026-011-03.cad.solidcraft-model-dev/2fb3456253070c4a5626dd9331cd483fa3607b89/main/wall-hook/001-baseline/reproduction/model.py" target="_blank" rel="noopener">model.py</a></li>
+<li><a href="https://raw.githubusercontent.com/brainboxemb/2026-011-03.cad.solidcraft-model-dev/2fb3456253070c4a5626dd9331cd483fa3607b89/main/wall-hook/001-baseline/reproduction/model.sc" target="_blank" rel="noopener">model.sc</a></li>
+<li><a href="https://raw.githubusercontent.com/brainboxemb/2026-011-03.cad.solidcraft-model-dev/2fb3456253070c4a5626dd9331cd483fa3607b89/main/wall-hook/001-baseline/reproduction/compiled.json" target="_blank" rel="noopener">compiled.json</a></li>
+<li><a href="https://raw.githubusercontent.com/brainboxemb/2026-011-03.cad.solidcraft-model-dev/2fb3456253070c4a5626dd9331cd483fa3607b89/main/wall-hook/001-baseline/reproduction/mapping.json" target="_blank" rel="noopener">mapping.json</a></li>
+<li><a href="https://raw.githubusercontent.com/brainboxemb/2026-011-03.cad.solidcraft-model-dev/2fb3456253070c4a5626dd9331cd483fa3607b89/main/wall-hook/001-baseline/reproduction/replay-log.json" target="_blank" rel="noopener">replay-log.json</a></li>
+<li><a href="https://raw.githubusercontent.com/brainboxemb/2026-011-03.cad.solidcraft-model-dev/2fb3456253070c4a5626dd9331cd483fa3607b89/main/wall-hook/001-baseline/reproduction/results.json" target="_blank" rel="noopener">results.json</a></li>
+<li><a href="https://raw.githubusercontent.com/brainboxemb/2026-011-03.cad.solidcraft-model-dev/2fb3456253070c4a5626dd9331cd483fa3607b89/main/wall-hook/001-baseline/reproduction/snapshot.json" target="_blank" rel="noopener">snapshot.json</a></li>
+<li><a href="https://raw.githubusercontent.com/brainboxemb/2026-011-03.cad.solidcraft-model-dev/2fb3456253070c4a5626dd9331cd483fa3607b89/main/wall-hook/001-baseline/reproduction/comparison.json" target="_blank" rel="noopener">comparison.json</a></li>
+<li><a href="https://raw.githubusercontent.com/brainboxemb/2026-011-03.cad.solidcraft-model-dev/2fb3456253070c4a5626dd9331cd483fa3607b89/main/wall-hook/001-baseline/reproduction/surface.json" target="_blank" rel="noopener">surface.json</a></li>
+<li><a href="https://raw.githubusercontent.com/brainboxemb/2026-011-03.cad.solidcraft-model-dev/2fb3456253070c4a5626dd9331cd483fa3607b89/main/wall-hook/001-baseline/reproduction/reproduction.json" target="_blank" rel="noopener">reproduction.json</a></li>
 </ul>
 <h2 data-hextra-search-id="native-measurement-and-history-checks">Native measurement and history checks<span class="hx:absolute hx:-mt-20" id="native-measurement-and-history-checks"></span>
     <a href="#native-measurement-and-history-checks" class="subheading-anchor" aria-label="Permalink for this section"></a></h2><table>
@@ -653,6 +596,39 @@ model.py model.sc compiled.json mapping.json replay-log.json results.json snapsh
 			</tr>
 	</tbody>
 </table>
+<h2 data-hextra-search-id="independent-sampled-surface-verification">Independent sampled surface verification<span class="hx:absolute hx:-mt-20" id="independent-sampled-surface-verification"></span>
+    <a href="#independent-sampled-surface-verification" class="subheading-anchor" aria-label="Permalink for this section"></a></h2><p>Status: <strong>pass</strong>. Tolerance: 0.05 mm; STL chord: 0.02 mm.</p>
+<table>
+	<thead>
+			<tr>
+					<th>Direction</th>
+					<th style="text-align: right">Maximum (mm)</th>
+					<th style="text-align: right">P95 (mm)</th>
+					<th style="text-align: right">RMS (mm)</th>
+					<th style="text-align: right">Samples</th>
+					<th style="text-align: right">Over tolerance</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>Original → reconstructed</td>
+					<td style="text-align: right">7.9443e-15</td>
+					<td style="text-align: right">2.51215e-15</td>
+					<td style="text-align: right">1.2244e-15</td>
+					<td style="text-align: right">8192</td>
+					<td style="text-align: right">0</td>
+			</tr>
+			<tr>
+					<td>Reconstructed → original</td>
+					<td style="text-align: right">7.9443e-15</td>
+					<td style="text-align: right">2.51215e-15</td>
+					<td style="text-align: right">1.2244e-15</td>
+					<td style="text-align: right">8192</td>
+					<td style="text-align: right">0</td>
+			</tr>
+	</tbody>
+</table>
+<p>Fixed world coordinates; no alignment, scaling or repair. Mesh topology is separate evidence. Finite sampling is not exact BREP equality.</p>
 <h2 data-hextra-search-id="generated-forge-model">Generated Forge model<span class="hx:absolute hx:-mt-20" id="generated-forge-model"></span>
     <a href="#generated-forge-model" class="subheading-anchor" aria-label="Permalink for this section"></a></h2><div class="hextra-code-block hx:relative hx:mt-6 hx:first:mt-0 hx:group/code">
 
@@ -728,7 +704,7 @@ model.py model.sc compiled.json mapping.json replay-log.json results.json snapsh
 </div>
 <h2 data-hextra-search-id="limits">Limits<span class="hx:absolute hx:-mt-20" id="limits"></span>
     <a href="#limits" class="subheading-anchor" aria-label="Permalink for this section"></a></h2><p>This is deterministic reproduction of supported native history, not recovery of original design intent.
-The sampled surface comparison from the experiment is not yet part of this integration.</p>
+Original constraints and semantic parameter sharing are not automatically recovered.</p>
 <ul>
 <li>Original constraints, expression dependencies and semantic parameter sharing are not reconstructed.</li>
 <li>Sketch coordinates and native edge picks are fixed; downstream edits are not qualified.</li>
