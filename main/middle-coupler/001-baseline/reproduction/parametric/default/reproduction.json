@@ -1,0 +1,42 @@
+{
+  "schema": "forge-reproduction/1",
+  "source_sha256": "98d8b9768b8e27d8d4b4670709321a0dfa147a7ad61e5055c25eb2c657de4907",
+  "status": "pass",
+  "stage": "complete",
+  "scope": "Native measurement/history and sampled surface screening, not exact BREP equivalence; selected parameter sharing requires edit qualification",
+  "shared_diameter": {
+    "parameter": "cut_15_18_diameter",
+    "feature_ids": [
+      15,
+      18
+    ],
+    "fields": [
+      "f15_radius",
+      "f18_radius"
+    ],
+    "native_parameter_ids": [
+      "d15",
+      "d21"
+    ],
+    "native_expression": "(mid_size - (mid_size) + 3.4 mm) / 2",
+    "default_mm": 3.4,
+    "confidence": "review_candidate",
+    "reason": "Matching native diameter expressions and repeated cylinder cut semantics"
+  },
+  "edit_qualification": "not_tested",
+  "limitations": [
+    "Original constraints, expression dependencies and semantic parameter sharing are not reconstructed.",
+    "Sketch coordinates and native edge picks are fixed; downstream edits are not qualified.",
+    "Single body only; source component name and occurrence identity are not recovered."
+  ],
+  "forge_version": "0.29.0",
+  "verification_version": "0.16.0",
+  "measurement_status": "pass",
+  "candidate_sha256": "ba74c54b872116a4722b5ced07dbf80beb03ae72fe41c17a122f7df3c6fa8c5e",
+  "checks_passed": 10,
+  "checks_total": 10,
+  "surface_status": "pass",
+  "surface_max_mm": 0.005909956067176275,
+  "surface_tolerance_mm": 0.05,
+  "source_unchanged": true
+}

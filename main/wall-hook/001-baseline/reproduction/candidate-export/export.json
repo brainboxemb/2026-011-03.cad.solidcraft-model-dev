@@ -1,12 +1,12 @@
 {
-  "source_sha256": "89f7309230246be3c7f83ba87d1317e9e2032f51700c0d1044b839e3796d320b",
+  "source_sha256": "bb4f3538400689430e61cb57144dcc034d5c142f8964720875820601e6c5dc10",
   "mesh_sha256": "db4d71cde04fc9d23849a15ec497cc70d35ea2ddee5713e90c88ed55d48dd901",
   "mesh_bytes": 1066684,
   "chord_mm": 0.02,
   "response": {
     "bytes": 1066684,
     "format": "StlBinary",
-    "path": "/tmp/cad-surface-wv9yugux/candidate.stl",
+    "path": "/tmp/cad-surface-hzy_h73i/candidate.stl",
     "warnings": [
       "Reconstructed: face 2: smallest angle 0.67°, short of the 25° asked (stopped by: Narrow, Corner)"
     ]

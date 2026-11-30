@@ -211,7 +211,7 @@
       "Reconstructed"
     ],
     "feature": 2,
-    "ms": 10.628693,
+    "ms": 17.17214,
     "name": "Extrude1",
     "removed_bodies": [],
     "warning": null
@@ -225,7 +225,7 @@
     ],
     "created_bodies": [],
     "feature": 3,
-    "ms": 60.371201,
+    "ms": 102.490936,
     "name": "Fillet1",
     "removed_bodies": [],
     "warning": null
@@ -282,7 +282,7 @@
     ],
     "created_bodies": [],
     "feature": 5,
-    "ms": 14.186597,
+    "ms": 18.14075,
     "name": "Extrude2",
     "removed_bodies": [],
     "warning": null
@@ -296,7 +296,7 @@
     ],
     "created_bodies": [],
     "feature": 6,
-    "ms": 32.680322999999994,
+    "ms": 53.230236,
     "name": "Fillet2",
     "removed_bodies": [],
     "warning": null
@@ -310,7 +310,7 @@
     ],
     "created_bodies": [],
     "feature": 7,
-    "ms": 39.058811999999996,
+    "ms": 64.96207199999999,
     "name": "Cylinder1",
     "removed_bodies": [],
     "warning": null
@@ -324,7 +324,7 @@
     ],
     "created_bodies": [],
     "feature": 8,
-    "ms": 2366.210743,
+    "ms": 4182.866877,
     "name": "Chamfer1",
     "removed_bodies": [],
     "warning": null
@@ -338,7 +338,7 @@
     ],
     "created_bodies": [],
     "feature": 9,
-    "ms": 175.41092,
+    "ms": 294.93404400000003,
     "name": "Hole1",
     "removed_bodies": [],
     "warning": null
@@ -352,7 +352,7 @@
     ],
     "created_bodies": [],
     "feature": 10,
-    "ms": 400.534124,
+    "ms": 662.023785,
     "name": "Hole2",
     "removed_bodies": [],
     "warning": null
@@ -366,7 +366,7 @@
     ],
     "created_bodies": [],
     "feature": 11,
-    "ms": 199.204638,
+    "ms": 333.26194,
     "name": "Hole3",
     "removed_bodies": [],
     "warning": null
@@ -380,7 +380,7 @@
     ],
     "created_bodies": [],
     "feature": 12,
-    "ms": 392.552479,
+    "ms": 653.762196,
     "name": "Hole4",
     "removed_bodies": [],
     "warning": null

@@ -3,13 +3,13 @@
   "engine": "solidcraft",
   "version": "solidcraft-cli 0.50.0",
   "source_name": "model.sc",
-  "source_sha256": "89f7309230246be3c7f83ba87d1317e9e2032f51700c0d1044b839e3796d320b",
+  "source_sha256": "bb4f3538400689430e61cb57144dcc034d5c142f8964720875820601e6c5dc10",
   "source_unchanged": true,
   "scope": "automatic",
   "request_count": 18,
   "inspection_runtime_starts": 2,
   "version_checks": 1,
-  "elapsed_seconds": 0.221932,
+  "elapsed_seconds": 0.381432,
   "batches": [
     {
       "requests": "requests.json",

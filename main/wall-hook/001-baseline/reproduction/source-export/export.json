@@ -6,7 +6,7 @@
   "response": {
     "bytes": 1066684,
     "format": "StlBinary",
-    "path": "/tmp/cad-surface-wv9yugux/source.stl",
+    "path": "/tmp/cad-surface-hzy_h73i/source.stl",
     "warnings": [
       "WallHook: face 2: smallest angle 0.67°, short of the 25° asked (stopped by: Narrow, Corner)"
     ]

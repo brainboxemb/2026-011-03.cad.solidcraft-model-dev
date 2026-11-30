@@ -1,6 +1,6 @@
 {
   "schema": "project/0.1",
-  "source_ref": "79e78a2df87dcabaa6d776456dd0574978d4c121",
+  "source_ref": "a85d45076a8d45dec7016fb9251eda3d173349e7",
   "analyses": [
     {
       "analysis": "hub75-wood-frame",
@@ -34,6 +34,7 @@
       "hints": 2,
       "inspection_batches": 2,
       "forge_reproduction": "pass",
+      "forge_parameter_review": "pass",
       "revision_metadata": {
         "id": "001-baseline",
         "parent": null,
@@ -61,6 +62,7 @@
         "images": 12
       },
       "forge_reproduction": "pass",
+      "forge_parameter_review": "no_candidate",
       "revision_metadata": {
         "id": "001-baseline",
         "parent": null,

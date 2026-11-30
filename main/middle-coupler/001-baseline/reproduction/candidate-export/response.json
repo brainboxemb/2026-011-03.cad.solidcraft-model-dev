@@ -2,7 +2,7 @@
   {
     "bytes": 23818684,
     "format": "StlBinary",
-    "path": "/tmp/cad-surface-h37_nrck/candidate.stl",
+    "path": "/tmp/cad-surface-tk940dts/candidate.stl",
     "warnings": [
       "Reconstructed: face 3: smallest angle 17.53°, short of the 25° asked (stopped by: Narrow)",
       "Reconstructed: face 66: smallest angle 2.58°, short of the 25° asked (stopped by: Narrow, Corner)",

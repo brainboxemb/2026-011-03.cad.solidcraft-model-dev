@@ -1,0 +1,234 @@
+{
+  "status": "pass",
+  "scope": "measurement and history screening; not full geometric equivalence",
+  "checks": [
+    {
+      "label": "body count",
+      "pass": true,
+      "expected": 1,
+      "actual": 1
+    },
+    {
+      "label": "closed",
+      "pass": true,
+      "expected": true,
+      "actual": true
+    },
+    {
+      "label": "bounds",
+      "pass": true,
+      "expected": {
+        "max": [
+          40.0,
+          -8.499999999999998,
+          40.00000000000029
+        ],
+        "min": [
+          -40.0,
+          -17.5,
+          -40.00000000000029
+        ]
+      },
+      "actual": {
+        "max": [
+          40.0,
+          -8.499999999999998,
+          40.00000000000063
+        ],
+        "min": [
+          -40.0,
+          -17.5,
+          -40.00000000000079
+        ]
+      }
+    },
+    {
+      "label": "volume_mm3",
+      "pass": true,
+      "expected": 17806.96406607942,
+      "actual": 17806.966557197433
+    },
+    {
+      "label": "area_mm2",
+      "pass": true,
+      "expected": 12409.015983095767,
+      "actual": 12409.02001735391
+    },
+    {
+      "label": "center_of_mass",
+      "pass": true,
+      "expected": [
+        5.69542456367848e-16,
+        -14.597169532461702,
+        -1.1815389146993115e-15
+      ],
+      "actual": [
+        4.913334488755322e-16,
+        -14.597168918338758,
+        -6.311658209327439e-15
+      ]
+    },
+    {
+      "label": "face types",
+      "pass": true,
+      "expected": {
+        "cylinder": 102,
+        "plane": 104
+      },
+      "actual": {
+        "cylinder": 102,
+        "plane": 104
+      }
+    },
+    {
+      "label": "ordered feature types",
+      "pass": true,
+      "expected": [
+        "Sketch",
+        "ExtrudeFeature",
+        "Sketch",
+        "ExtrudeFeature",
+        "Sketch",
+        "ExtrudeFeature",
+        "Sketch",
+        "ExtrudeFeature",
+        "Sketch",
+        "ExtrudeFeature",
+        "CylinderFeature",
+        "CylinderFeature",
+        "CylinderFeature",
+        "CylinderFeature",
+        "CylinderFeature",
+        "CylinderFeature",
+        "CylinderFeature",
+        "CylinderFeature",
+        "CylinderFeature",
+        "CylinderFeature",
+        "CylinderFeature",
+        "CylinderFeature",
+        "Sketch",
+        "ExtrudeFeature",
+        "Sketch",
+        "ExtrudeFeature",
+        "Sketch",
+        "ExtrudeFeature",
+        "Sketch",
+        "ExtrudeFeature",
+        "Sketch",
+        "ExtrudeFeature",
+        "Sketch",
+        "ExtrudeFeature",
+        "Sketch",
+        "ExtrudeFeature",
+        "Sketch",
+        "ExtrudeFeature",
+        "Sketch",
+        "ExtrudeFeature",
+        "Sketch",
+        "ExtrudeFeature",
+        "Sketch",
+        "ExtrudeFeature",
+        "Sketch",
+        "ExtrudeFeature",
+        "Sketch",
+        "ExtrudeFeature",
+        "Sketch",
+        "ExtrudeFeature",
+        "Sketch",
+        "ExtrudeFeature",
+        "Sketch",
+        "ExtrudeFeature"
+      ],
+      "actual": [
+        "Sketch",
+        "ExtrudeFeature",
+        "Sketch",
+        "ExtrudeFeature",
+        "Sketch",
+        "ExtrudeFeature",
+        "Sketch",
+        "ExtrudeFeature",
+        "Sketch",
+        "ExtrudeFeature",
+        "CylinderFeature",
+        "CylinderFeature",
+        "CylinderFeature",
+        "CylinderFeature",
+        "CylinderFeature",
+        "CylinderFeature",
+        "CylinderFeature",
+        "CylinderFeature",
+        "CylinderFeature",
+        "CylinderFeature",
+        "CylinderFeature",
+        "CylinderFeature",
+        "Sketch",
+        "ExtrudeFeature",
+        "Sketch",
+        "ExtrudeFeature",
+        "Sketch",
+        "ExtrudeFeature",
+        "Sketch",
+        "ExtrudeFeature",
+        "Sketch",
+        "ExtrudeFeature",
+        "Sketch",
+        "ExtrudeFeature",
+        "Sketch",
+        "ExtrudeFeature",
+        "Sketch",
+        "ExtrudeFeature",
+        "Sketch",
+        "ExtrudeFeature",
+        "Sketch",
+        "ExtrudeFeature",
+        "Sketch",
+        "ExtrudeFeature",
+        "Sketch",
+        "ExtrudeFeature",
+        "Sketch",
+        "ExtrudeFeature",
+        "Sketch",
+        "ExtrudeFeature",
+        "Sketch",
+        "ExtrudeFeature",
+        "Sketch",
+        "ExtrudeFeature"
+      ]
+    },
+    {
+      "label": "native warning inventory",
+      "pass": true,
+      "expected": [
+        {
+          "step": 19,
+          "type": "CylinderFeature",
+          "warning": "disconnected_join"
+        },
+        {
+          "step": 21,
+          "type": "CylinderFeature",
+          "warning": "disconnected_join"
+        }
+      ],
+      "actual": [
+        {
+          "step": 19,
+          "type": "CylinderFeature",
+          "warning": "disconnected_join"
+        },
+        {
+          "step": 21,
+          "type": "CylinderFeature",
+          "warning": "disconnected_join"
+        }
+      ]
+    },
+    {
+      "label": "kernel shell count",
+      "pass": true,
+      "expected": 3,
+      "actual": 3
+    }
+  ]
+}

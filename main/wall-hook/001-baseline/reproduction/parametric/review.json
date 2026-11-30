@@ -1,0 +1,11 @@
+{
+  "schema": "forge-parameter-review/1",
+  "source_sha256": "bf6a012eb397cf808d6561be4a27cc2a4a6462f98ab148d40b6d5dc3b7ff673e",
+  "status": "no_candidate",
+  "stage": "selection",
+  "selection_policy": "largest family, smallest diameter, stable feature order; one trial",
+  "test_delta_mm": 0.1,
+  "proposals": [],
+  "source_unchanged": true,
+  "reason": "No supported shared diameter family"
+}
