@@ -6,7 +6,7 @@
   "response": {
     "bytes": 23811184,
     "format": "StlBinary",
-    "path": "/tmp/cad-surface-tk940dts/source.stl",
+    "path": "/tmp/cad-surface-bbmd0h3u/source.stl",
     "warnings": [
       "Hub75FrameCouplerMiddle: face 3: smallest angle 17.54°, short of the 25° asked (stopped by: Narrow)",
       "Hub75FrameCouplerMiddle: face 66: smallest angle 2.58°, short of the 25° asked (stopped by: Narrow, Corner)",

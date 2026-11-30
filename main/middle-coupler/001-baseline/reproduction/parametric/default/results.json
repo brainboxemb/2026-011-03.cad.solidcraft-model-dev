@@ -67,7 +67,7 @@
   },
   {
     "display_value": 14.9,
-    "name": "f13_radius",
+    "name": "cut_13_14_diameter",
     "unit": "mm",
     "value": 14.9
   },
@@ -76,12 +76,6 @@
     "name": "f14_height",
     "unit": "mm",
     "value": 6.1
-  },
-  {
-    "display_value": 14.9,
-    "name": "f14_radius",
-    "unit": "mm",
-    "value": 14.9
   },
   {
     "display_value": 3.2,
@@ -103,7 +97,7 @@
   },
   {
     "display_value": 4.2,
-    "name": "f16_radius",
+    "name": "cut_16_19_diameter",
     "unit": "mm",
     "value": 4.2
   },
@@ -115,7 +109,7 @@
   },
   {
     "display_value": 9.4,
-    "name": "f17_radius",
+    "name": "cut_17_20_diameter",
     "unit": "mm",
     "value": 9.4
   },
@@ -132,22 +126,10 @@
     "value": 0.2
   },
   {
-    "display_value": 4.2,
-    "name": "f19_radius",
-    "unit": "mm",
-    "value": 4.2
-  },
-  {
     "display_value": 0.9,
     "name": "f20_height",
     "unit": "mm",
     "value": 0.9
-  },
-  {
-    "display_value": 9.4,
-    "name": "f20_radius",
-    "unit": "mm",
-    "value": 9.4
   },
   {
     "display_value": 2.4,
@@ -196,198 +178,6 @@
     "name": "f24_radius",
     "unit": "mm",
     "value": 2.1
-  },
-  {
-    "display_value": -14.55,
-    "name": "f25_offset",
-    "unit": "mm",
-    "value": -14.55
-  },
-  {
-    "display_value": 0.263125,
-    "name": "f26_distance",
-    "unit": "mm",
-    "value": 0.263125
-  },
-  {
-    "display_value": -14.2969,
-    "name": "f27_offset",
-    "unit": "mm",
-    "value": -14.2969
-  },
-  {
-    "display_value": 0.263125,
-    "name": "f28_distance",
-    "unit": "mm",
-    "value": 0.263125
-  },
-  {
-    "display_value": -14.0438,
-    "name": "f29_offset",
-    "unit": "mm",
-    "value": -14.0438
-  },
-  {
-    "display_value": 0.263125,
-    "name": "f30_distance",
-    "unit": "mm",
-    "value": 0.263125
-  },
-  {
-    "display_value": -13.7906,
-    "name": "f31_offset",
-    "unit": "mm",
-    "value": -13.7906
-  },
-  {
-    "display_value": 0.263125,
-    "name": "f32_distance",
-    "unit": "mm",
-    "value": 0.263125
-  },
-  {
-    "display_value": -13.5375,
-    "name": "f33_offset",
-    "unit": "mm",
-    "value": -13.5375
-  },
-  {
-    "display_value": 0.263125,
-    "name": "f34_distance",
-    "unit": "mm",
-    "value": 0.263125
-  },
-  {
-    "display_value": -13.2844,
-    "name": "f35_offset",
-    "unit": "mm",
-    "value": -13.2844
-  },
-  {
-    "display_value": 0.263125,
-    "name": "f36_distance",
-    "unit": "mm",
-    "value": 0.263125
-  },
-  {
-    "display_value": -13.0312,
-    "name": "f37_offset",
-    "unit": "mm",
-    "value": -13.0312
-  },
-  {
-    "display_value": 0.263125,
-    "name": "f38_distance",
-    "unit": "mm",
-    "value": 0.263125
-  },
-  {
-    "display_value": -12.7781,
-    "name": "f39_offset",
-    "unit": "mm",
-    "value": -12.7781
-  },
-  {
-    "display_value": 0.263125,
-    "name": "f40_distance",
-    "unit": "mm",
-    "value": 0.263125
-  },
-  {
-    "display_value": -12.525,
-    "name": "f41_offset",
-    "unit": "mm",
-    "value": -12.525
-  },
-  {
-    "display_value": 0.263125,
-    "name": "f42_distance",
-    "unit": "mm",
-    "value": 0.263125
-  },
-  {
-    "display_value": -12.2719,
-    "name": "f43_offset",
-    "unit": "mm",
-    "value": -12.2719
-  },
-  {
-    "display_value": 0.263125,
-    "name": "f44_distance",
-    "unit": "mm",
-    "value": 0.263125
-  },
-  {
-    "display_value": -12.0188,
-    "name": "f45_offset",
-    "unit": "mm",
-    "value": -12.0188
-  },
-  {
-    "display_value": 0.263125,
-    "name": "f46_distance",
-    "unit": "mm",
-    "value": 0.263125
-  },
-  {
-    "display_value": -11.7656,
-    "name": "f47_offset",
-    "unit": "mm",
-    "value": -11.7656
-  },
-  {
-    "display_value": 0.263125,
-    "name": "f48_distance",
-    "unit": "mm",
-    "value": 0.263125
-  },
-  {
-    "display_value": -11.5125,
-    "name": "f49_offset",
-    "unit": "mm",
-    "value": -11.5125
-  },
-  {
-    "display_value": 0.263125,
-    "name": "f50_distance",
-    "unit": "mm",
-    "value": 0.263125
-  },
-  {
-    "display_value": -11.2594,
-    "name": "f51_offset",
-    "unit": "mm",
-    "value": -11.2594
-  },
-  {
-    "display_value": 0.263125,
-    "name": "f52_distance",
-    "unit": "mm",
-    "value": 0.263125
-  },
-  {
-    "display_value": -11.0063,
-    "name": "f53_offset",
-    "unit": "mm",
-    "value": -11.0063
-  },
-  {
-    "display_value": 0.263125,
-    "name": "f54_distance",
-    "unit": "mm",
-    "value": 0.263125
-  },
-  {
-    "display_value": -10.7531,
-    "name": "f55_offset",
-    "unit": "mm",
-    "value": -10.7531
-  },
-  {
-    "display_value": 0.263125,
-    "name": "f56_distance",
-    "unit": "mm",
-    "value": 0.263125
   },
   {
     "attachment": "fixed",
@@ -1025,7 +815,7 @@
       "Reconstructed"
     ],
     "feature": 2,
-    "ms": 234.49767999999997,
+    "ms": 172.399023,
     "name": "Extrude1",
     "removed_bodies": [],
     "warning": null
@@ -1310,7 +1100,7 @@
     ],
     "created_bodies": [],
     "feature": 4,
-    "ms": 319.746099,
+    "ms": 232.979148,
     "name": "Extrude2",
     "removed_bodies": [],
     "warning": null
@@ -1595,7 +1385,7 @@
     ],
     "created_bodies": [],
     "feature": 6,
-    "ms": 300.888846,
+    "ms": 220.988778,
     "name": "Extrude3",
     "removed_bodies": [],
     "warning": null
@@ -1880,7 +1670,7 @@
     ],
     "created_bodies": [],
     "feature": 8,
-    "ms": 306.53785,
+    "ms": 224.70795299999997,
     "name": "Extrude4",
     "removed_bodies": [],
     "warning": null
@@ -2165,7 +1955,7 @@
     ],
     "created_bodies": [],
     "feature": 10,
-    "ms": 356.132193,
+    "ms": 260.269356,
     "name": "Extrude5",
     "removed_bodies": [],
     "warning": null
@@ -2179,7 +1969,7 @@
     ],
     "created_bodies": [],
     "feature": 11,
-    "ms": 61.494807,
+    "ms": 48.644959,
     "name": "Cylinder1",
     "removed_bodies": [],
     "warning": null
@@ -2193,7 +1983,7 @@
     ],
     "created_bodies": [],
     "feature": 12,
-    "ms": 62.364493,
+    "ms": 49.074683,
     "name": "Cylinder2",
     "removed_bodies": [],
     "warning": null
@@ -2207,7 +1997,7 @@
     ],
     "created_bodies": [],
     "feature": 13,
-    "ms": 56.869507,
+    "ms": 44.416056000000005,
     "name": "Cylinder3",
     "removed_bodies": [],
     "warning": null
@@ -2221,7 +2011,7 @@
     ],
     "created_bodies": [],
     "feature": 14,
-    "ms": 65.041249,
+    "ms": 53.892625,
     "name": "Cylinder4",
     "removed_bodies": [],
     "warning": null
@@ -2235,7 +2025,7 @@
     ],
     "created_bodies": [],
     "feature": 15,
-    "ms": 73.96656899999999,
+    "ms": 59.126022,
     "name": "Cylinder5",
     "removed_bodies": [],
     "warning": null
@@ -2249,7 +2039,7 @@
     ],
     "created_bodies": [],
     "feature": 16,
-    "ms": 59.706602,
+    "ms": 46.466337,
     "name": "Cylinder6",
     "removed_bodies": [],
     "warning": null
@@ -2263,7 +2053,7 @@
     ],
     "created_bodies": [],
     "feature": 17,
-    "ms": 68.166392,
+    "ms": 55.704772999999996,
     "name": "Cylinder7",
     "removed_bodies": [],
     "warning": null
@@ -2277,7 +2067,7 @@
     ],
     "created_bodies": [],
     "feature": 18,
-    "ms": 76.999721,
+    "ms": 61.725224000000004,
     "name": "Cylinder8",
     "removed_bodies": [],
     "warning": null
@@ -2291,7 +2081,7 @@
     ],
     "created_bodies": [],
     "feature": 19,
-    "ms": 106.637293,
+    "ms": 80.41178000000001,
     "name": "Cylinder9",
     "removed_bodies": [],
     "warning": "the joined piece doesn't touch `Reconstructed`, so `Reconstructed` is now in 2 separate pieces (New Body makes it a body of its own)"
@@ -2305,7 +2095,7 @@
     ],
     "created_bodies": [],
     "feature": 20,
-    "ms": 102.99836900000001,
+    "ms": 77.34752,
     "name": "Cylinder10",
     "removed_bodies": [],
     "warning": null
@@ -2319,7 +2109,7 @@
     ],
     "created_bodies": [],
     "feature": 21,
-    "ms": 130.396563,
+    "ms": 95.803892,
     "name": "Cylinder11",
     "removed_bodies": [],
     "warning": "the joined piece doesn't touch `Reconstructed`, so `Reconstructed` is now in 3 separate pieces (New Body makes it a body of its own)"
@@ -2333,7 +2123,7 @@
     ],
     "created_bodies": [],
     "feature": 22,
-    "ms": 127.46968799999999,
+    "ms": 92.04008800000001,
     "name": "Cylinder12",
     "removed_bodies": [],
     "warning": null
@@ -2566,7 +2356,7 @@
     ],
     "created_bodies": [],
     "feature": 24,
-    "ms": 309.757221,
+    "ms": 222.281313,
     "name": "Extrude6",
     "removed_bodies": [],
     "warning": null
@@ -2799,7 +2589,7 @@
     ],
     "created_bodies": [],
     "feature": 26,
-    "ms": 307.321916,
+    "ms": 219.49703300000002,
     "name": "Extrude7",
     "removed_bodies": [],
     "warning": null
@@ -3032,7 +2822,7 @@
     ],
     "created_bodies": [],
     "feature": 28,
-    "ms": 305.380486,
+    "ms": 197.940702,
     "name": "Extrude8",
     "removed_bodies": [],
     "warning": null
@@ -3265,7 +3055,7 @@
     ],
     "created_bodies": [],
     "feature": 30,
-    "ms": 322.682411,
+    "ms": 238.516069,
     "name": "Extrude9",
     "removed_bodies": [],
     "warning": null
@@ -3498,7 +3288,7 @@
     ],
     "created_bodies": [],
     "feature": 32,
-    "ms": 283.145185,
+    "ms": 222.43004299999998,
     "name": "Extrude10",
     "removed_bodies": [],
     "warning": null
@@ -3731,7 +3521,7 @@
     ],
     "created_bodies": [],
     "feature": 34,
-    "ms": 330.088788,
+    "ms": 215.129001,
     "name": "Extrude11",
     "removed_bodies": [],
     "warning": null
@@ -3964,7 +3754,7 @@
     ],
     "created_bodies": [],
     "feature": 36,
-    "ms": 342.275512,
+    "ms": 242.66235,
     "name": "Extrude12",
     "removed_bodies": [],
     "warning": null
@@ -4197,7 +3987,7 @@
     ],
     "created_bodies": [],
     "feature": 38,
-    "ms": 325.10621299999997,
+    "ms": 248.812473,
     "name": "Extrude13",
     "removed_bodies": [],
     "warning": null
@@ -4430,7 +4220,7 @@
     ],
     "created_bodies": [],
     "feature": 40,
-    "ms": 346.90177900000003,
+    "ms": 250.974902,
     "name": "Extrude14",
     "removed_bodies": [],
     "warning": null
@@ -4663,7 +4453,7 @@
     ],
     "created_bodies": [],
     "feature": 42,
-    "ms": 325.79748600000005,
+    "ms": 251.380241,
     "name": "Extrude15",
     "removed_bodies": [],
     "warning": null
@@ -4896,7 +4686,7 @@
     ],
     "created_bodies": [],
     "feature": 44,
-    "ms": 349.827993,
+    "ms": 254.987142,
     "name": "Extrude16",
     "removed_bodies": [],
     "warning": null
@@ -5129,7 +4919,7 @@
     ],
     "created_bodies": [],
     "feature": 46,
-    "ms": 345.83495600000003,
+    "ms": 260.39635100000004,
     "name": "Extrude17",
     "removed_bodies": [],
     "warning": null
@@ -5362,7 +5152,7 @@
     ],
     "created_bodies": [],
     "feature": 48,
-    "ms": 353.87843000000004,
+    "ms": 250.80634600000002,
     "name": "Extrude18",
     "removed_bodies": [],
     "warning": null
@@ -5595,7 +5385,7 @@
     ],
     "created_bodies": [],
     "feature": 50,
-    "ms": 364.59740800000003,
+    "ms": 264.754706,
     "name": "Extrude19",
     "removed_bodies": [],
     "warning": null
@@ -5828,7 +5618,7 @@
     ],
     "created_bodies": [],
     "feature": 52,
-    "ms": 367.903028,
+    "ms": 267.64651200000003,
     "name": "Extrude20",
     "removed_bodies": [],
     "warning": null
@@ -6061,7 +5851,7 @@
     ],
     "created_bodies": [],
     "feature": 54,
-    "ms": 322.993928,
+    "ms": 265.328881,
     "name": "Extrude21",
     "removed_bodies": [],
     "warning": null

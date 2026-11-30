@@ -78,7 +78,7 @@
     "response": {
       "bytes": 23811184,
       "format": "StlBinary",
-      "path": "/tmp/cad-surface-tk940dts/source.stl",
+      "path": "/tmp/cad-surface-bbmd0h3u/source.stl",
       "warnings": [
         "Hub75FrameCouplerMiddle: face 3: smallest angle 17.54°, short of the 25° asked (stopped by: Narrow)",
         "Hub75FrameCouplerMiddle: face 66: smallest angle 2.58°, short of the 25° asked (stopped by: Narrow, Corner)",
@@ -120,14 +120,14 @@
     }
   },
   "candidate_export": {
-    "source_sha256": "866a8f55bdca8b414e927440553eea140c329e1c47280ee53e6c554b8e13065a",
+    "source_sha256": "ab3860b6d48429a0d33669f0bc7b8e019cea9c4225d891adda87579645951ce4",
     "mesh_sha256": "2a6d673816261bff2447ac4a938373d8cbd87680c877de51a11fdedf4be7f87c",
     "mesh_bytes": 23818684,
     "chord_mm": 0.02,
     "response": {
       "bytes": 23818684,
       "format": "StlBinary",
-      "path": "/tmp/cad-surface-tk940dts/candidate.stl",
+      "path": "/tmp/cad-surface-bbmd0h3u/candidate.stl",
       "warnings": [
         "Reconstructed: face 3: smallest angle 17.53°, short of the 25° asked (stopped by: Narrow)",
         "Reconstructed: face 66: smallest angle 2.58°, short of the 25° asked (stopped by: Narrow, Corner)",

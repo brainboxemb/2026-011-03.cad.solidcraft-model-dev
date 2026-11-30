@@ -2,7 +2,7 @@
   {
     "bytes": 1066684,
     "format": "StlBinary",
-    "path": "/tmp/cad-surface-hzy_h73i/candidate.stl",
+    "path": "/tmp/cad-surface-gqtizpzb/candidate.stl",
     "warnings": [
       "Reconstructed: face 2: smallest angle 0.67°, short of the 25° asked (stopped by: Narrow, Corner)"
     ]

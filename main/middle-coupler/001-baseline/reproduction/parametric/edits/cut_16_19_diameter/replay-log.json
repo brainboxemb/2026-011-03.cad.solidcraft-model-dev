@@ -1,0 +1,4538 @@
+{
+  "format": "scpf-replay-log",
+  "version": 1,
+  "replay_sha256": "fd251b3626dc32466db36dc5d1eef5284a42a9c9a3357a1014b7b1e052fce7bc",
+  "variables": {},
+  "commands": [
+    {
+      "index": 0,
+      "command": "parameters.add",
+      "resolved_params": {
+        "name": "f3_offset",
+        "expression": "-14.5",
+        "unit": "mm"
+      }
+    },
+    {
+      "index": 1,
+      "command": "parameters.add",
+      "resolved_params": {
+        "name": "f4_distance",
+        "expression": "3",
+        "unit": "mm"
+      }
+    },
+    {
+      "index": 2,
+      "command": "parameters.add",
+      "resolved_params": {
+        "name": "f5_offset",
+        "expression": "-14.55",
+        "unit": "mm"
+      }
+    },
+    {
+      "index": 3,
+      "command": "parameters.add",
+      "resolved_params": {
+        "name": "f6_distance",
+        "expression": "6.05",
+        "unit": "mm"
+      }
+    },
+    {
+      "index": 4,
+      "command": "parameters.add",
+      "resolved_params": {
+        "name": "f7_offset",
+        "expression": "-14.55",
+        "unit": "mm"
+      }
+    },
+    {
+      "index": 5,
+      "command": "parameters.add",
+      "resolved_params": {
+        "name": "f8_distance",
+        "expression": "6.05",
+        "unit": "mm"
+      }
+    },
+    {
+      "index": 6,
+      "command": "parameters.add",
+      "resolved_params": {
+        "name": "f9_offset",
+        "expression": "-14.55",
+        "unit": "mm"
+      }
+    },
+    {
+      "index": 7,
+      "command": "parameters.add",
+      "resolved_params": {
+        "name": "f10_distance",
+        "expression": "6.05",
+        "unit": "mm"
+      }
+    },
+    {
+      "index": 8,
+      "command": "parameters.add",
+      "resolved_params": {
+        "name": "f11_offset",
+        "expression": "-14.55",
+        "unit": "mm"
+      }
+    },
+    {
+      "index": 9,
+      "command": "parameters.add",
+      "resolved_params": {
+        "name": "f12_distance",
+        "expression": "6.05",
+        "unit": "mm"
+      }
+    },
+    {
+      "index": 10,
+      "command": "parameters.add",
+      "resolved_params": {
+        "name": "f13_height",
+        "expression": "6.1",
+        "unit": "mm"
+      }
+    },
+    {
+      "index": 11,
+      "command": "parameters.add",
+      "resolved_params": {
+        "name": "cut_13_14_diameter",
+        "expression": "14.9",
+        "unit": "mm"
+      }
+    },
+    {
+      "index": 12,
+      "command": "parameters.add",
+      "resolved_params": {
+        "name": "f14_height",
+        "expression": "6.1",
+        "unit": "mm"
+      }
+    },
+    {
+      "index": 13,
+      "command": "parameters.add",
+      "resolved_params": {
+        "name": "f15_height",
+        "expression": "3.2",
+        "unit": "mm"
+      }
+    },
+    {
+      "index": 14,
+      "command": "parameters.add",
+      "resolved_params": {
+        "name": "cut_15_18_diameter",
+        "expression": "3.4",
+        "unit": "mm"
+      }
+    },
+    {
+      "index": 15,
+      "command": "parameters.add",
+      "resolved_params": {
+        "name": "f16_height",
+        "expression": "0.2",
+        "unit": "mm"
+      }
+    },
+    {
+      "index": 16,
+      "command": "parameters.add",
+      "resolved_params": {
+        "name": "cut_16_19_diameter",
+        "expression": "4.3",
+        "unit": "mm"
+      }
+    },
+    {
+      "index": 17,
+      "command": "parameters.add",
+      "resolved_params": {
+        "name": "f17_height",
+        "expression": "0.9",
+        "unit": "mm"
+      }
+    },
+    {
+      "index": 18,
+      "command": "parameters.add",
+      "resolved_params": {
+        "name": "cut_17_20_diameter",
+        "expression": "9.4",
+        "unit": "mm"
+      }
+    },
+    {
+      "index": 19,
+      "command": "parameters.add",
+      "resolved_params": {
+        "name": "f18_height",
+        "expression": "3.2",
+        "unit": "mm"
+      }
+    },
+    {
+      "index": 20,
+      "command": "parameters.add",
+      "resolved_params": {
+        "name": "f19_height",
+        "expression": "0.2",
+        "unit": "mm"
+      }
+    },
+    {
+      "index": 21,
+      "command": "parameters.add",
+      "resolved_params": {
+        "name": "f20_height",
+        "expression": "0.9",
+        "unit": "mm"
+      }
+    },
+    {
+      "index": 22,
+      "command": "parameters.add",
+      "resolved_params": {
+        "name": "f21_height",
+        "expression": "2.4",
+        "unit": "mm"
+      }
+    },
+    {
+      "index": 23,
+      "command": "parameters.add",
+      "resolved_params": {
+        "name": "f21_radius",
+        "expression": "9.4",
+        "unit": "mm"
+      }
+    },
+    {
+      "index": 24,
+      "command": "parameters.add",
+      "resolved_params": {
+        "name": "f22_height",
+        "expression": "2",
+        "unit": "mm"
+      }
+    },
+    {
+      "index": 25,
+      "command": "parameters.add",
+      "resolved_params": {
+        "name": "f22_radius",
+        "expression": "2.1",
+        "unit": "mm"
+      }
+    },
+    {
+      "index": 26,
+      "command": "parameters.add",
+      "resolved_params": {
+        "name": "f23_height",
+        "expression": "2.4",
+        "unit": "mm"
+      }
+    },
+    {
+      "index": 27,
+      "command": "parameters.add",
+      "resolved_params": {
+        "name": "f23_radius",
+        "expression": "9.4",
+        "unit": "mm"
+      }
+    },
+    {
+      "index": 28,
+      "command": "parameters.add",
+      "resolved_params": {
+        "name": "f24_height",
+        "expression": "2",
+        "unit": "mm"
+      }
+    },
+    {
+      "index": 29,
+      "command": "parameters.add",
+      "resolved_params": {
+        "name": "f24_radius",
+        "expression": "2.1",
+        "unit": "mm"
+      }
+    },
+    {
+      "index": 30,
+      "command": "sketch.create",
+      "resolved_params": {
+        "name": "d1_Hub75FrameCouplerMiddle__Middle base profile",
+        "plane": "XZ",
+        "offset": "f3_offset"
+      }
+    },
+    {
+      "index": 31,
+      "command": "sketch.arc.center_point",
+      "resolved_params": {
+        "center": [
+          -10.8766,
+          -34.0
+        ],
+        "start": [
+          -16.8766,
+          -34.0
+        ],
+        "end": [
+          -10.8766,
+          -40.0
+        ],
+        "clockwise": false,
+        "connect": true
+      }
+    },
+    {
+      "index": 32,
+      "command": "sketch.line",
+      "resolved_params": {
+        "points": [
+          [
+            -10.8766,
+            -40.0
+          ],
+          [
+            10.8766,
+            -40.0
+          ]
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 33,
+      "command": "sketch.arc.center_point",
+      "resolved_params": {
+        "center": [
+          10.8766,
+          -34.0
+        ],
+        "start": [
+          10.8766,
+          -40.0
+        ],
+        "end": [
+          16.8766,
+          -34.0
+        ],
+        "clockwise": false,
+        "connect": true
+      }
+    },
+    {
+      "index": 34,
+      "command": "sketch.line",
+      "resolved_params": {
+        "points": [
+          [
+            16.8766,
+            -34.0
+          ],
+          [
+            16.8766,
+            -24.240939999999995
+          ]
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 35,
+      "command": "sketch.arc.center_point",
+      "resolved_params": {
+        "center": [
+          26.8766,
+          -24.240940000000002
+        ],
+        "start": [
+          16.8766,
+          -24.240939999999995
+        ],
+        "end": [
+          26.8766,
+          -14.240939999999995
+        ],
+        "clockwise": true,
+        "connect": true
+      }
+    },
+    {
+      "index": 36,
+      "command": "sketch.line",
+      "resolved_params": {
+        "points": [
+          [
+            26.8766,
+            -14.240939999999995
+          ],
+          [
+            34.0,
+            -14.240939999999995
+          ]
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 37,
+      "command": "sketch.arc.center_point",
+      "resolved_params": {
+        "center": [
+          34.0,
+          -8.24094
+        ],
+        "start": [
+          34.0,
+          -14.240939999999995
+        ],
+        "end": [
+          40.0,
+          -8.240939999999995
+        ],
+        "clockwise": false,
+        "connect": true
+      }
+    },
+    {
+      "index": 38,
+      "command": "sketch.line",
+      "resolved_params": {
+        "points": [
+          [
+            40.0,
+            -8.240939999999995
+          ],
+          [
+            40.0,
+            8.240939999999995
+          ]
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 39,
+      "command": "sketch.arc.center_point",
+      "resolved_params": {
+        "center": [
+          34.0,
+          8.24094
+        ],
+        "start": [
+          40.0,
+          8.240939999999995
+        ],
+        "end": [
+          34.0,
+          14.240939999999995
+        ],
+        "clockwise": false,
+        "connect": true
+      }
+    },
+    {
+      "index": 40,
+      "command": "sketch.line",
+      "resolved_params": {
+        "points": [
+          [
+            34.0,
+            14.240939999999995
+          ],
+          [
+            26.8766,
+            14.240939999999995
+          ]
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 41,
+      "command": "sketch.arc.center_point",
+      "resolved_params": {
+        "center": [
+          26.8766,
+          24.240940000000002
+        ],
+        "start": [
+          26.8766,
+          14.240939999999995
+        ],
+        "end": [
+          16.8766,
+          24.240939999999995
+        ],
+        "clockwise": true,
+        "connect": true
+      }
+    },
+    {
+      "index": 42,
+      "command": "sketch.line",
+      "resolved_params": {
+        "points": [
+          [
+            16.8766,
+            24.240939999999995
+          ],
+          [
+            16.8766,
+            34.0
+          ]
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 43,
+      "command": "sketch.arc.center_point",
+      "resolved_params": {
+        "center": [
+          10.8766,
+          34.0
+        ],
+        "start": [
+          16.8766,
+          34.0
+        ],
+        "end": [
+          10.8766,
+          40.0
+        ],
+        "clockwise": false,
+        "connect": true
+      }
+    },
+    {
+      "index": 44,
+      "command": "sketch.line",
+      "resolved_params": {
+        "points": [
+          [
+            10.8766,
+            40.0
+          ],
+          [
+            -10.8766,
+            40.0
+          ]
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 45,
+      "command": "sketch.arc.center_point",
+      "resolved_params": {
+        "center": [
+          -10.8766,
+          34.0
+        ],
+        "start": [
+          -10.8766,
+          40.0
+        ],
+        "end": [
+          -16.8766,
+          34.0
+        ],
+        "clockwise": false,
+        "connect": true
+      }
+    },
+    {
+      "index": 46,
+      "command": "sketch.line",
+      "resolved_params": {
+        "points": [
+          [
+            -16.8766,
+            34.0
+          ],
+          [
+            -16.8766,
+            24.240939999999995
+          ]
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 47,
+      "command": "sketch.arc.center_point",
+      "resolved_params": {
+        "center": [
+          -26.8766,
+          24.240940000000002
+        ],
+        "start": [
+          -16.8766,
+          24.240939999999995
+        ],
+        "end": [
+          -26.8766,
+          14.240939999999995
+        ],
+        "clockwise": true,
+        "connect": true
+      }
+    },
+    {
+      "index": 48,
+      "command": "sketch.line",
+      "resolved_params": {
+        "points": [
+          [
+            -26.8766,
+            14.240939999999995
+          ],
+          [
+            -34.0,
+            14.240939999999995
+          ]
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 49,
+      "command": "sketch.arc.center_point",
+      "resolved_params": {
+        "center": [
+          -34.0,
+          8.24094
+        ],
+        "start": [
+          -34.0,
+          14.240939999999995
+        ],
+        "end": [
+          -40.0,
+          8.240939999999995
+        ],
+        "clockwise": false,
+        "connect": true
+      }
+    },
+    {
+      "index": 50,
+      "command": "sketch.line",
+      "resolved_params": {
+        "points": [
+          [
+            -40.0,
+            8.240939999999995
+          ],
+          [
+            -40.0,
+            -8.240939999999995
+          ]
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 51,
+      "command": "sketch.arc.center_point",
+      "resolved_params": {
+        "center": [
+          -34.0,
+          -8.24094
+        ],
+        "start": [
+          -40.0,
+          -8.240939999999995
+        ],
+        "end": [
+          -34.0,
+          -14.240939999999995
+        ],
+        "clockwise": false,
+        "connect": true
+      }
+    },
+    {
+      "index": 52,
+      "command": "sketch.line",
+      "resolved_params": {
+        "points": [
+          [
+            -34.0,
+            -14.240939999999995
+          ],
+          [
+            -26.8766,
+            -14.240939999999995
+          ]
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 53,
+      "command": "sketch.arc.center_point",
+      "resolved_params": {
+        "center": [
+          -26.8766,
+          -24.240940000000002
+        ],
+        "start": [
+          -26.8766,
+          -14.240939999999995
+        ],
+        "end": [
+          -16.8766,
+          -24.240939999999995
+        ],
+        "clockwise": true,
+        "connect": true
+      }
+    },
+    {
+      "index": 54,
+      "command": "sketch.line",
+      "resolved_params": {
+        "points": [
+          [
+            -16.8766,
+            -24.240939999999995
+          ],
+          [
+            -16.8766,
+            -34.0
+          ]
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 55,
+      "command": "sketch.finish",
+      "resolved_params": {}
+    },
+    {
+      "index": 56,
+      "command": "solid.extrude",
+      "resolved_params": {
+        "direction": "negative",
+        "body_name": "Reconstructed",
+        "distance": "f4_distance"
+      }
+    },
+    {
+      "index": 57,
+      "command": "sketch.create",
+      "resolved_params": {
+        "name": "d1_Hub75FrameCouplerMiddle__Middle guide profile 1",
+        "plane": "XZ",
+        "offset": "f5_offset"
+      }
+    },
+    {
+      "index": 58,
+      "command": "sketch.arc.center_point",
+      "resolved_params": {
+        "center": [
+          -36.82842712474619,
+          11.74094
+        ],
+        "start": [
+          -37.77123616632825,
+          12.907606666666652
+        ],
+        "end": [
+          -36.82842712474619,
+          10.240939999999995
+        ],
+        "clockwise": false,
+        "connect": true
+      }
+    },
+    {
+      "index": 59,
+      "command": "sketch.line",
+      "resolved_params": {
+        "points": [
+          [
+            -36.82842712474619,
+            10.240939999999995
+          ],
+          [
+            -17.61722,
+            10.240939999999995
+          ]
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 60,
+      "command": "sketch.arc.center_point",
+      "resolved_params": {
+        "center": [
+          -17.61722,
+          14.98156
+        ],
+        "start": [
+          -17.61722,
+          10.240939999999995
+        ],
+        "end": [
+          -12.8766,
+          14.981560000000002
+        ],
+        "clockwise": false,
+        "connect": true
+      }
+    },
+    {
+      "index": 61,
+      "command": "sketch.line",
+      "resolved_params": {
+        "points": [
+          [
+            -12.8766,
+            14.981560000000002
+          ],
+          [
+            -12.8766,
+            36.828427124746185
+          ]
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 62,
+      "command": "sketch.arc.center_point",
+      "resolved_params": {
+        "center": [
+          -14.3766,
+          36.82842712474619
+        ],
+        "start": [
+          -12.8766,
+          36.828427124746185
+        ],
+        "end": [
+          -15.543266666666668,
+          37.77123616632825
+        ],
+        "clockwise": false,
+        "connect": true
+      }
+    },
+    {
+      "index": 63,
+      "command": "sketch.arc.center_point",
+      "resolved_params": {
+        "center": [
+          -10.8766,
+          34.0
+        ],
+        "start": [
+          -15.543266666666668,
+          37.77123616632825
+        ],
+        "end": [
+          -16.8766,
+          34.0
+        ],
+        "clockwise": false,
+        "connect": true
+      }
+    },
+    {
+      "index": 64,
+      "command": "sketch.line",
+      "resolved_params": {
+        "points": [
+          [
+            -16.8766,
+            34.0
+          ],
+          [
+            -16.8766,
+            24.240939999999995
+          ]
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 65,
+      "command": "sketch.arc.center_point",
+      "resolved_params": {
+        "center": [
+          -26.8766,
+          24.240940000000002
+        ],
+        "start": [
+          -16.8766,
+          24.240939999999995
+        ],
+        "end": [
+          -26.8766,
+          14.240939999999995
+        ],
+        "clockwise": true,
+        "connect": true
+      }
+    },
+    {
+      "index": 66,
+      "command": "sketch.line",
+      "resolved_params": {
+        "points": [
+          [
+            -26.8766,
+            14.240939999999995
+          ],
+          [
+            -34.0,
+            14.240939999999995
+          ]
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 67,
+      "command": "sketch.arc.center_point",
+      "resolved_params": {
+        "center": [
+          -34.0,
+          8.24094
+        ],
+        "start": [
+          -34.0,
+          14.240939999999995
+        ],
+        "end": [
+          -37.77123616632825,
+          12.907606666666652
+        ],
+        "clockwise": false,
+        "connect": true
+      }
+    },
+    {
+      "index": 68,
+      "command": "sketch.finish",
+      "resolved_params": {}
+    },
+    {
+      "index": 69,
+      "command": "solid.extrude",
+      "resolved_params": {
+        "direction": "positive",
+        "operation": "join",
+        "targets": [
+          "Reconstructed"
+        ],
+        "distance": "f6_distance"
+      }
+    },
+    {
+      "index": 70,
+      "command": "sketch.create",
+      "resolved_params": {
+        "name": "d1_Hub75FrameCouplerMiddle__Middle guide profile 2",
+        "plane": "XZ",
+        "offset": "f7_offset"
+      }
+    },
+    {
+      "index": 71,
+      "command": "sketch.arc.center_point",
+      "resolved_params": {
+        "center": [
+          -36.82842712474619,
+          -11.74094
+        ],
+        "start": [
+          -36.82842712474619,
+          -10.240939999999995
+        ],
+        "end": [
+          -37.77123616632825,
+          -12.907606666666652
+        ],
+        "clockwise": false,
+        "connect": true
+      }
+    },
+    {
+      "index": 72,
+      "command": "sketch.arc.center_point",
+      "resolved_params": {
+        "center": [
+          -34.0,
+          -8.24094
+        ],
+        "start": [
+          -37.77123616632825,
+          -12.907606666666652
+        ],
+        "end": [
+          -34.0,
+          -14.240939999999995
+        ],
+        "clockwise": false,
+        "connect": true
+      }
+    },
+    {
+      "index": 73,
+      "command": "sketch.line",
+      "resolved_params": {
+        "points": [
+          [
+            -34.0,
+            -14.240939999999995
+          ],
+          [
+            -26.8766,
+            -14.240939999999995
+          ]
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 74,
+      "command": "sketch.arc.center_point",
+      "resolved_params": {
+        "center": [
+          -26.8766,
+          -24.240940000000002
+        ],
+        "start": [
+          -26.8766,
+          -14.240939999999995
+        ],
+        "end": [
+          -16.8766,
+          -24.240939999999995
+        ],
+        "clockwise": true,
+        "connect": true
+      }
+    },
+    {
+      "index": 75,
+      "command": "sketch.line",
+      "resolved_params": {
+        "points": [
+          [
+            -16.8766,
+            -24.240939999999995
+          ],
+          [
+            -16.8766,
+            -34.0
+          ]
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 76,
+      "command": "sketch.arc.center_point",
+      "resolved_params": {
+        "center": [
+          -10.8766,
+          -34.0
+        ],
+        "start": [
+          -16.8766,
+          -34.0
+        ],
+        "end": [
+          -15.543266666666668,
+          -37.771236166328265
+        ],
+        "clockwise": false,
+        "connect": true
+      }
+    },
+    {
+      "index": 77,
+      "command": "sketch.arc.center_point",
+      "resolved_params": {
+        "center": [
+          -14.3766,
+          -36.82842712474619
+        ],
+        "start": [
+          -15.543266666666668,
+          -37.771236166328265
+        ],
+        "end": [
+          -12.8766,
+          -36.828427124746185
+        ],
+        "clockwise": false,
+        "connect": true
+      }
+    },
+    {
+      "index": 78,
+      "command": "sketch.line",
+      "resolved_params": {
+        "points": [
+          [
+            -12.8766,
+            -36.828427124746185
+          ],
+          [
+            -12.8766,
+            -14.981560000000002
+          ]
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 79,
+      "command": "sketch.arc.center_point",
+      "resolved_params": {
+        "center": [
+          -17.61722,
+          -14.98156
+        ],
+        "start": [
+          -12.8766,
+          -14.981560000000002
+        ],
+        "end": [
+          -17.61722,
+          -10.240939999999995
+        ],
+        "clockwise": false,
+        "connect": true
+      }
+    },
+    {
+      "index": 80,
+      "command": "sketch.line",
+      "resolved_params": {
+        "points": [
+          [
+            -17.61722,
+            -10.240939999999995
+          ],
+          [
+            -36.82842712474619,
+            -10.240939999999995
+          ]
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 81,
+      "command": "sketch.finish",
+      "resolved_params": {}
+    },
+    {
+      "index": 82,
+      "command": "solid.extrude",
+      "resolved_params": {
+        "direction": "positive",
+        "operation": "join",
+        "targets": [
+          "Reconstructed"
+        ],
+        "distance": "f8_distance"
+      }
+    },
+    {
+      "index": 83,
+      "command": "sketch.create",
+      "resolved_params": {
+        "name": "d1_Hub75FrameCouplerMiddle__Middle guide profile 3",
+        "plane": "XZ",
+        "offset": "f9_offset"
+      }
+    },
+    {
+      "index": 84,
+      "command": "sketch.arc.center_point",
+      "resolved_params": {
+        "center": [
+          36.82842712474619,
+          11.74094
+        ],
+        "start": [
+          36.82842712474619,
+          10.240939999999995
+        ],
+        "end": [
+          37.77123616632825,
+          12.907606666666652
+        ],
+        "clockwise": false,
+        "connect": true
+      }
+    },
+    {
+      "index": 85,
+      "command": "sketch.arc.center_point",
+      "resolved_params": {
+        "center": [
+          34.0,
+          8.24094
+        ],
+        "start": [
+          37.77123616632825,
+          12.907606666666652
+        ],
+        "end": [
+          34.0,
+          14.240939999999995
+        ],
+        "clockwise": false,
+        "connect": true
+      }
+    },
+    {
+      "index": 86,
+      "command": "sketch.line",
+      "resolved_params": {
+        "points": [
+          [
+            34.0,
+            14.240939999999995
+          ],
+          [
+            26.8766,
+            14.240939999999995
+          ]
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 87,
+      "command": "sketch.arc.center_point",
+      "resolved_params": {
+        "center": [
+          26.8766,
+          24.240940000000002
+        ],
+        "start": [
+          26.8766,
+          14.240939999999995
+        ],
+        "end": [
+          16.8766,
+          24.240939999999995
+        ],
+        "clockwise": true,
+        "connect": true
+      }
+    },
+    {
+      "index": 88,
+      "command": "sketch.line",
+      "resolved_params": {
+        "points": [
+          [
+            16.8766,
+            24.240939999999995
+          ],
+          [
+            16.8766,
+            34.0
+          ]
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 89,
+      "command": "sketch.arc.center_point",
+      "resolved_params": {
+        "center": [
+          10.8766,
+          34.0
+        ],
+        "start": [
+          16.8766,
+          34.0
+        ],
+        "end": [
+          15.543266666666668,
+          37.77123616632825
+        ],
+        "clockwise": false,
+        "connect": true
+      }
+    },
+    {
+      "index": 90,
+      "command": "sketch.arc.center_point",
+      "resolved_params": {
+        "center": [
+          14.3766,
+          36.82842712474619
+        ],
+        "start": [
+          15.543266666666668,
+          37.77123616632825
+        ],
+        "end": [
+          12.8766,
+          36.828427124746185
+        ],
+        "clockwise": false,
+        "connect": true
+      }
+    },
+    {
+      "index": 91,
+      "command": "sketch.line",
+      "resolved_params": {
+        "points": [
+          [
+            12.8766,
+            36.828427124746185
+          ],
+          [
+            12.8766,
+            14.981560000000002
+          ]
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 92,
+      "command": "sketch.arc.center_point",
+      "resolved_params": {
+        "center": [
+          17.61722,
+          14.98156
+        ],
+        "start": [
+          12.8766,
+          14.981560000000002
+        ],
+        "end": [
+          17.61722,
+          10.240939999999995
+        ],
+        "clockwise": false,
+        "connect": true
+      }
+    },
+    {
+      "index": 93,
+      "command": "sketch.line",
+      "resolved_params": {
+        "points": [
+          [
+            17.61722,
+            10.240939999999995
+          ],
+          [
+            36.82842712474619,
+            10.240939999999995
+          ]
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 94,
+      "command": "sketch.finish",
+      "resolved_params": {}
+    },
+    {
+      "index": 95,
+      "command": "solid.extrude",
+      "resolved_params": {
+        "direction": "positive",
+        "operation": "join",
+        "targets": [
+          "Reconstructed"
+        ],
+        "distance": "f10_distance"
+      }
+    },
+    {
+      "index": 96,
+      "command": "sketch.create",
+      "resolved_params": {
+        "name": "d1_Hub75FrameCouplerMiddle__Middle guide profile 4",
+        "plane": "XZ",
+        "offset": "f11_offset"
+      }
+    },
+    {
+      "index": 97,
+      "command": "sketch.arc.center_point",
+      "resolved_params": {
+        "center": [
+          36.82842712474619,
+          -11.74094
+        ],
+        "start": [
+          37.77123616632825,
+          -12.907606666666652
+        ],
+        "end": [
+          36.82842712474619,
+          -10.240939999999995
+        ],
+        "clockwise": false,
+        "connect": true
+      }
+    },
+    {
+      "index": 98,
+      "command": "sketch.line",
+      "resolved_params": {
+        "points": [
+          [
+            36.82842712474619,
+            -10.240939999999995
+          ],
+          [
+            17.61722,
+            -10.240939999999995
+          ]
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 99,
+      "command": "sketch.arc.center_point",
+      "resolved_params": {
+        "center": [
+          17.61722,
+          -14.98156
+        ],
+        "start": [
+          17.61722,
+          -10.240939999999995
+        ],
+        "end": [
+          12.8766,
+          -14.981560000000002
+        ],
+        "clockwise": false,
+        "connect": true
+      }
+    },
+    {
+      "index": 100,
+      "command": "sketch.line",
+      "resolved_params": {
+        "points": [
+          [
+            12.8766,
+            -14.981560000000002
+          ],
+          [
+            12.8766,
+            -36.828427124746185
+          ]
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 101,
+      "command": "sketch.arc.center_point",
+      "resolved_params": {
+        "center": [
+          14.3766,
+          -36.82842712474619
+        ],
+        "start": [
+          12.8766,
+          -36.828427124746185
+        ],
+        "end": [
+          15.543266666666668,
+          -37.771236166328265
+        ],
+        "clockwise": false,
+        "connect": true
+      }
+    },
+    {
+      "index": 102,
+      "command": "sketch.arc.center_point",
+      "resolved_params": {
+        "center": [
+          10.8766,
+          -34.0
+        ],
+        "start": [
+          15.543266666666668,
+          -37.771236166328265
+        ],
+        "end": [
+          16.8766,
+          -34.0
+        ],
+        "clockwise": false,
+        "connect": true
+      }
+    },
+    {
+      "index": 103,
+      "command": "sketch.line",
+      "resolved_params": {
+        "points": [
+          [
+            16.8766,
+            -34.0
+          ],
+          [
+            16.8766,
+            -24.240939999999995
+          ]
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 104,
+      "command": "sketch.arc.center_point",
+      "resolved_params": {
+        "center": [
+          26.8766,
+          -24.240940000000002
+        ],
+        "start": [
+          16.8766,
+          -24.240939999999995
+        ],
+        "end": [
+          26.8766,
+          -14.240939999999995
+        ],
+        "clockwise": true,
+        "connect": true
+      }
+    },
+    {
+      "index": 105,
+      "command": "sketch.line",
+      "resolved_params": {
+        "points": [
+          [
+            26.8766,
+            -14.240939999999995
+          ],
+          [
+            34.0,
+            -14.240939999999995
+          ]
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 106,
+      "command": "sketch.arc.center_point",
+      "resolved_params": {
+        "center": [
+          34.0,
+          -8.24094
+        ],
+        "start": [
+          34.0,
+          -14.240939999999995
+        ],
+        "end": [
+          37.77123616632825,
+          -12.907606666666652
+        ],
+        "clockwise": false,
+        "connect": true
+      }
+    },
+    {
+      "index": 107,
+      "command": "sketch.finish",
+      "resolved_params": {}
+    },
+    {
+      "index": 108,
+      "command": "solid.extrude",
+      "resolved_params": {
+        "direction": "positive",
+        "operation": "join",
+        "targets": [
+          "Reconstructed"
+        ],
+        "distance": "f12_distance"
+      }
+    },
+    {
+      "index": 109,
+      "command": "solid.cylinder",
+      "resolved_params": {
+        "height": "f13_height",
+        "diameter": "cut_13_14_diameter",
+        "base": [
+          -8.0,
+          -14.55,
+          11.0
+        ],
+        "axis": "Y",
+        "operation": "cut",
+        "targets": [
+          "Reconstructed"
+        ]
+      }
+    },
+    {
+      "index": 110,
+      "command": "solid.cylinder",
+      "resolved_params": {
+        "height": "f14_height",
+        "diameter": "cut_13_14_diameter",
+        "base": [
+          8.0,
+          -14.55,
+          -11.0
+        ],
+        "axis": "Y",
+        "operation": "cut",
+        "targets": [
+          "Reconstructed"
+        ]
+      }
+    },
+    {
+      "index": 111,
+      "command": "solid.cylinder",
+      "resolved_params": {
+        "height": "f15_height",
+        "diameter": "cut_15_18_diameter",
+        "base": [
+          -8.0,
+          -17.6,
+          0
+        ],
+        "axis": "Y",
+        "operation": "cut",
+        "targets": [
+          "Reconstructed"
+        ]
+      }
+    },
+    {
+      "index": 112,
+      "command": "solid.cylinder",
+      "resolved_params": {
+        "height": "f16_height",
+        "diameter": "cut_16_19_diameter",
+        "base": [
+          -8.0,
+          -17.5,
+          0
+        ],
+        "axis": "Y",
+        "operation": "cut",
+        "targets": [
+          "Reconstructed"
+        ]
+      }
+    },
+    {
+      "index": 113,
+      "command": "solid.cylinder",
+      "resolved_params": {
+        "height": "f17_height",
+        "diameter": "cut_17_20_diameter",
+        "base": [
+          -8.0,
+          -15.399999999999999,
+          0
+        ],
+        "axis": "Y",
+        "operation": "cut",
+        "targets": [
+          "Reconstructed"
+        ]
+      }
+    },
+    {
+      "index": 114,
+      "command": "solid.cylinder",
+      "resolved_params": {
+        "height": "f18_height",
+        "diameter": "cut_15_18_diameter",
+        "base": [
+          8.0,
+          -17.6,
+          0
+        ],
+        "axis": "Y",
+        "operation": "cut",
+        "targets": [
+          "Reconstructed"
+        ]
+      }
+    },
+    {
+      "index": 115,
+      "command": "solid.cylinder",
+      "resolved_params": {
+        "height": "f19_height",
+        "diameter": "cut_16_19_diameter",
+        "base": [
+          8.0,
+          -17.5,
+          0
+        ],
+        "axis": "Y",
+        "operation": "cut",
+        "targets": [
+          "Reconstructed"
+        ]
+      }
+    },
+    {
+      "index": 116,
+      "command": "solid.cylinder",
+      "resolved_params": {
+        "height": "f20_height",
+        "diameter": "cut_17_20_diameter",
+        "base": [
+          8.0,
+          -15.399999999999999,
+          0
+        ],
+        "axis": "Y",
+        "operation": "cut",
+        "targets": [
+          "Reconstructed"
+        ]
+      }
+    },
+    {
+      "index": 117,
+      "command": "solid.cylinder",
+      "resolved_params": {
+        "height": "f21_height",
+        "diameter": "f21_radius",
+        "base": [
+          -8.0,
+          -14.5,
+          11.0
+        ],
+        "axis": "Y",
+        "operation": "join",
+        "targets": [
+          "Reconstructed"
+        ]
+      }
+    },
+    {
+      "index": 118,
+      "command": "solid.cylinder",
+      "resolved_params": {
+        "height": "f22_height",
+        "diameter": "f22_radius",
+        "base": [
+          -8.0,
+          -12.1,
+          11.0
+        ],
+        "axis": "Y",
+        "operation": "join",
+        "targets": [
+          "Reconstructed"
+        ]
+      }
+    },
+    {
+      "index": 119,
+      "command": "solid.cylinder",
+      "resolved_params": {
+        "height": "f23_height",
+        "diameter": "f23_radius",
+        "base": [
+          8.0,
+          -14.5,
+          -11.0
+        ],
+        "axis": "Y",
+        "operation": "join",
+        "targets": [
+          "Reconstructed"
+        ]
+      }
+    },
+    {
+      "index": 120,
+      "command": "solid.cylinder",
+      "resolved_params": {
+        "height": "f24_height",
+        "diameter": "f24_radius",
+        "base": [
+          8.0,
+          -12.1,
+          -11.0
+        ],
+        "axis": "Y",
+        "operation": "join",
+        "targets": [
+          "Reconstructed"
+        ]
+      }
+    },
+    {
+      "index": 121,
+      "command": "sketch.create",
+      "resolved_params": {
+        "name": "d1_Hub75FrameCouplerMiddle__middle seam guide slice 1",
+        "plane": "XZ",
+        "offset": -14.55
+      }
+    },
+    {
+      "index": 122,
+      "command": "sketch.arc.three_point",
+      "resolved_params": {
+        "start": [
+          -1.125,
+          -39.01625
+        ],
+        "end": [
+          -0.14125,
+          -40.0
+        ],
+        "through": [
+          -0.83686651125,
+          -39.71186651125
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 123,
+      "command": "sketch.line",
+      "resolved_params": {
+        "points": [
+          [
+            -0.14125,
+            -40.0
+          ],
+          [
+            0.14125,
+            -40.0
+          ]
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 124,
+      "command": "sketch.arc.three_point",
+      "resolved_params": {
+        "start": [
+          0.14125,
+          -40.0
+        ],
+        "end": [
+          1.125,
+          -39.01625
+        ],
+        "through": [
+          0.83686651125,
+          -39.71186651125
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 125,
+      "command": "sketch.line",
+      "resolved_params": {
+        "points": [
+          [
+            1.125,
+            -39.01625
+          ],
+          [
+            1.125,
+            39.01625
+          ]
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 126,
+      "command": "sketch.arc.three_point",
+      "resolved_params": {
+        "start": [
+          1.125,
+          39.01625
+        ],
+        "end": [
+          0.14125,
+          40.0
+        ],
+        "through": [
+          0.83686651125,
+          39.71186651125
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 127,
+      "command": "sketch.line",
+      "resolved_params": {
+        "points": [
+          [
+            0.14125,
+            40.0
+          ],
+          [
+            -0.14125,
+            40.0
+          ]
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 128,
+      "command": "sketch.arc.three_point",
+      "resolved_params": {
+        "start": [
+          -0.14125,
+          40.0
+        ],
+        "end": [
+          -1.125,
+          39.01625
+        ],
+        "through": [
+          -0.83686651125,
+          39.71186651125
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 129,
+      "command": "sketch.line",
+      "resolved_params": {
+        "points": [
+          [
+            -1.125,
+            39.01625
+          ],
+          [
+            -1.125,
+            -39.01625
+          ]
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 130,
+      "command": "sketch.finish",
+      "resolved_params": {}
+    },
+    {
+      "index": 131,
+      "command": "solid.extrude",
+      "resolved_params": {
+        "direction": "positive",
+        "operation": "join",
+        "targets": [
+          "Reconstructed"
+        ],
+        "distance": 0.263125
+      }
+    },
+    {
+      "index": 132,
+      "command": "sketch.create",
+      "resolved_params": {
+        "name": "d1_Hub75FrameCouplerMiddle__middle seam guide slice 2",
+        "plane": "XZ",
+        "offset": -14.296875
+      }
+    },
+    {
+      "index": 133,
+      "command": "sketch.arc.three_point",
+      "resolved_params": {
+        "start": [
+          -1.1,
+          -39.0325
+        ],
+        "end": [
+          -0.13249999999999998,
+          -40.0
+        ],
+        "through": [
+          -0.8166260225,
+          -39.7166260225
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 134,
+      "command": "sketch.line",
+      "resolved_params": {
+        "points": [
+          [
+            -0.13249999999999998,
+            -40.0
+          ],
+          [
+            0.13249999999999998,
+            -40.0
+          ]
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 135,
+      "command": "sketch.arc.three_point",
+      "resolved_params": {
+        "start": [
+          0.13249999999999998,
+          -40.0
+        ],
+        "end": [
+          1.1,
+          -39.0325
+        ],
+        "through": [
+          0.8166260225,
+          -39.7166260225
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 136,
+      "command": "sketch.line",
+      "resolved_params": {
+        "points": [
+          [
+            1.1,
+            -39.0325
+          ],
+          [
+            1.1,
+            39.0325
+          ]
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 137,
+      "command": "sketch.arc.three_point",
+      "resolved_params": {
+        "start": [
+          1.1,
+          39.0325
+        ],
+        "end": [
+          0.13249999999999998,
+          40.0
+        ],
+        "through": [
+          0.8166260225,
+          39.7166260225
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 138,
+      "command": "sketch.line",
+      "resolved_params": {
+        "points": [
+          [
+            0.13249999999999998,
+            40.0
+          ],
+          [
+            -0.13249999999999998,
+            40.0
+          ]
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 139,
+      "command": "sketch.arc.three_point",
+      "resolved_params": {
+        "start": [
+          -0.13249999999999998,
+          40.0
+        ],
+        "end": [
+          -1.1,
+          39.0325
+        ],
+        "through": [
+          -0.8166260225,
+          39.7166260225
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 140,
+      "command": "sketch.line",
+      "resolved_params": {
+        "points": [
+          [
+            -1.1,
+            39.0325
+          ],
+          [
+            -1.1,
+            -39.0325
+          ]
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 141,
+      "command": "sketch.finish",
+      "resolved_params": {}
+    },
+    {
+      "index": 142,
+      "command": "solid.extrude",
+      "resolved_params": {
+        "direction": "positive",
+        "operation": "join",
+        "targets": [
+          "Reconstructed"
+        ],
+        "distance": 0.263125
+      }
+    },
+    {
+      "index": 143,
+      "command": "sketch.create",
+      "resolved_params": {
+        "name": "d1_Hub75FrameCouplerMiddle__middle seam guide slice 3",
+        "plane": "XZ",
+        "offset": -14.043750000000001
+      }
+    },
+    {
+      "index": 144,
+      "command": "sketch.arc.three_point",
+      "resolved_params": {
+        "start": [
+          -1.075,
+          -39.04875
+        ],
+        "end": [
+          -0.12374999999999999,
+          -40.0
+        ],
+        "through": [
+          -0.79638553375,
+          -39.72138553375
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 145,
+      "command": "sketch.line",
+      "resolved_params": {
+        "points": [
+          [
+            -0.12374999999999999,
+            -40.0
+          ],
+          [
+            0.12374999999999999,
+            -40.0
+          ]
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 146,
+      "command": "sketch.arc.three_point",
+      "resolved_params": {
+        "start": [
+          0.12374999999999999,
+          -40.0
+        ],
+        "end": [
+          1.075,
+          -39.04875
+        ],
+        "through": [
+          0.79638553375,
+          -39.72138553375
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 147,
+      "command": "sketch.line",
+      "resolved_params": {
+        "points": [
+          [
+            1.075,
+            -39.04875
+          ],
+          [
+            1.075,
+            39.04875
+          ]
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 148,
+      "command": "sketch.arc.three_point",
+      "resolved_params": {
+        "start": [
+          1.075,
+          39.04875
+        ],
+        "end": [
+          0.12374999999999999,
+          40.0
+        ],
+        "through": [
+          0.79638553375,
+          39.72138553375
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 149,
+      "command": "sketch.line",
+      "resolved_params": {
+        "points": [
+          [
+            0.12374999999999999,
+            40.0
+          ],
+          [
+            -0.12374999999999999,
+            40.0
+          ]
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 150,
+      "command": "sketch.arc.three_point",
+      "resolved_params": {
+        "start": [
+          -0.12374999999999999,
+          40.0
+        ],
+        "end": [
+          -1.075,
+          39.04875
+        ],
+        "through": [
+          -0.79638553375,
+          39.72138553375
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 151,
+      "command": "sketch.line",
+      "resolved_params": {
+        "points": [
+          [
+            -1.075,
+            39.04875
+          ],
+          [
+            -1.075,
+            -39.04875
+          ]
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 152,
+      "command": "sketch.finish",
+      "resolved_params": {}
+    },
+    {
+      "index": 153,
+      "command": "solid.extrude",
+      "resolved_params": {
+        "direction": "positive",
+        "operation": "join",
+        "targets": [
+          "Reconstructed"
+        ],
+        "distance": 0.263125
+      }
+    },
+    {
+      "index": 154,
+      "command": "sketch.create",
+      "resolved_params": {
+        "name": "d1_Hub75FrameCouplerMiddle__middle seam guide slice 4",
+        "plane": "XZ",
+        "offset": -13.790625
+      }
+    },
+    {
+      "index": 155,
+      "command": "sketch.arc.three_point",
+      "resolved_params": {
+        "start": [
+          -1.05,
+          -39.065
+        ],
+        "end": [
+          -0.11499999999999999,
+          -40.0
+        ],
+        "through": [
+          -0.776145045,
+          -39.726145045
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 156,
+      "command": "sketch.line",
+      "resolved_params": {
+        "points": [
+          [
+            -0.11499999999999999,
+            -40.0
+          ],
+          [
+            0.11499999999999999,
+            -40.0
+          ]
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 157,
+      "command": "sketch.arc.three_point",
+      "resolved_params": {
+        "start": [
+          0.11499999999999999,
+          -40.0
+        ],
+        "end": [
+          1.05,
+          -39.065
+        ],
+        "through": [
+          0.776145045,
+          -39.726145045
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 158,
+      "command": "sketch.line",
+      "resolved_params": {
+        "points": [
+          [
+            1.05,
+            -39.065
+          ],
+          [
+            1.05,
+            39.065
+          ]
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 159,
+      "command": "sketch.arc.three_point",
+      "resolved_params": {
+        "start": [
+          1.05,
+          39.065
+        ],
+        "end": [
+          0.11499999999999999,
+          40.0
+        ],
+        "through": [
+          0.776145045,
+          39.726145045
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 160,
+      "command": "sketch.line",
+      "resolved_params": {
+        "points": [
+          [
+            0.11499999999999999,
+            40.0
+          ],
+          [
+            -0.11499999999999999,
+            40.0
+          ]
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 161,
+      "command": "sketch.arc.three_point",
+      "resolved_params": {
+        "start": [
+          -0.11499999999999999,
+          40.0
+        ],
+        "end": [
+          -1.05,
+          39.065
+        ],
+        "through": [
+          -0.776145045,
+          39.726145045
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 162,
+      "command": "sketch.line",
+      "resolved_params": {
+        "points": [
+          [
+            -1.05,
+            39.065
+          ],
+          [
+            -1.05,
+            -39.065
+          ]
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 163,
+      "command": "sketch.finish",
+      "resolved_params": {}
+    },
+    {
+      "index": 164,
+      "command": "solid.extrude",
+      "resolved_params": {
+        "direction": "positive",
+        "operation": "join",
+        "targets": [
+          "Reconstructed"
+        ],
+        "distance": 0.263125
+      }
+    },
+    {
+      "index": 165,
+      "command": "sketch.create",
+      "resolved_params": {
+        "name": "d1_Hub75FrameCouplerMiddle__middle seam guide slice 5",
+        "plane": "XZ",
+        "offset": -13.537500000000001
+      }
+    },
+    {
+      "index": 166,
+      "command": "sketch.arc.three_point",
+      "resolved_params": {
+        "start": [
+          -1.025,
+          -39.08125
+        ],
+        "end": [
+          -0.10624999999999998,
+          -40.0
+        ],
+        "through": [
+          -0.75590455625,
+          -39.73090455625
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 167,
+      "command": "sketch.line",
+      "resolved_params": {
+        "points": [
+          [
+            -0.10624999999999998,
+            -40.0
+          ],
+          [
+            0.10624999999999998,
+            -40.0
+          ]
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 168,
+      "command": "sketch.arc.three_point",
+      "resolved_params": {
+        "start": [
+          0.10624999999999998,
+          -40.0
+        ],
+        "end": [
+          1.025,
+          -39.08125
+        ],
+        "through": [
+          0.75590455625,
+          -39.73090455625
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 169,
+      "command": "sketch.line",
+      "resolved_params": {
+        "points": [
+          [
+            1.025,
+            -39.08125
+          ],
+          [
+            1.025,
+            39.08125
+          ]
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 170,
+      "command": "sketch.arc.three_point",
+      "resolved_params": {
+        "start": [
+          1.025,
+          39.08125
+        ],
+        "end": [
+          0.10624999999999998,
+          40.0
+        ],
+        "through": [
+          0.75590455625,
+          39.73090455625
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 171,
+      "command": "sketch.line",
+      "resolved_params": {
+        "points": [
+          [
+            0.10624999999999998,
+            40.0
+          ],
+          [
+            -0.10624999999999998,
+            40.0
+          ]
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 172,
+      "command": "sketch.arc.three_point",
+      "resolved_params": {
+        "start": [
+          -0.10624999999999998,
+          40.0
+        ],
+        "end": [
+          -1.025,
+          39.08125
+        ],
+        "through": [
+          -0.75590455625,
+          39.73090455625
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 173,
+      "command": "sketch.line",
+      "resolved_params": {
+        "points": [
+          [
+            -1.025,
+            39.08125
+          ],
+          [
+            -1.025,
+            -39.08125
+          ]
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 174,
+      "command": "sketch.finish",
+      "resolved_params": {}
+    },
+    {
+      "index": 175,
+      "command": "solid.extrude",
+      "resolved_params": {
+        "direction": "positive",
+        "operation": "join",
+        "targets": [
+          "Reconstructed"
+        ],
+        "distance": 0.263125
+      }
+    },
+    {
+      "index": 176,
+      "command": "sketch.create",
+      "resolved_params": {
+        "name": "d1_Hub75FrameCouplerMiddle__middle seam guide slice 6",
+        "plane": "XZ",
+        "offset": -13.284375
+      }
+    },
+    {
+      "index": 177,
+      "command": "sketch.arc.three_point",
+      "resolved_params": {
+        "start": [
+          -1.0,
+          -39.0975
+        ],
+        "end": [
+          -0.09749999999999998,
+          -40.0
+        ],
+        "through": [
+          -0.7356640675,
+          -39.735664067500004
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 178,
+      "command": "sketch.line",
+      "resolved_params": {
+        "points": [
+          [
+            -0.09749999999999998,
+            -40.0
+          ],
+          [
+            0.09749999999999998,
+            -40.0
+          ]
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 179,
+      "command": "sketch.arc.three_point",
+      "resolved_params": {
+        "start": [
+          0.09749999999999998,
+          -40.0
+        ],
+        "end": [
+          1.0,
+          -39.0975
+        ],
+        "through": [
+          0.7356640675,
+          -39.735664067500004
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 180,
+      "command": "sketch.line",
+      "resolved_params": {
+        "points": [
+          [
+            1.0,
+            -39.0975
+          ],
+          [
+            1.0,
+            39.0975
+          ]
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 181,
+      "command": "sketch.arc.three_point",
+      "resolved_params": {
+        "start": [
+          1.0,
+          39.0975
+        ],
+        "end": [
+          0.09749999999999998,
+          40.0
+        ],
+        "through": [
+          0.7356640675,
+          39.735664067500004
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 182,
+      "command": "sketch.line",
+      "resolved_params": {
+        "points": [
+          [
+            0.09749999999999998,
+            40.0
+          ],
+          [
+            -0.09749999999999998,
+            40.0
+          ]
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 183,
+      "command": "sketch.arc.three_point",
+      "resolved_params": {
+        "start": [
+          -0.09749999999999998,
+          40.0
+        ],
+        "end": [
+          -1.0,
+          39.0975
+        ],
+        "through": [
+          -0.7356640675,
+          39.735664067500004
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 184,
+      "command": "sketch.line",
+      "resolved_params": {
+        "points": [
+          [
+            -1.0,
+            39.0975
+          ],
+          [
+            -1.0,
+            -39.0975
+          ]
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 185,
+      "command": "sketch.finish",
+      "resolved_params": {}
+    },
+    {
+      "index": 186,
+      "command": "solid.extrude",
+      "resolved_params": {
+        "direction": "positive",
+        "operation": "join",
+        "targets": [
+          "Reconstructed"
+        ],
+        "distance": 0.263125
+      }
+    },
+    {
+      "index": 187,
+      "command": "sketch.create",
+      "resolved_params": {
+        "name": "d1_Hub75FrameCouplerMiddle__middle seam guide slice 7",
+        "plane": "XZ",
+        "offset": -13.03125
+      }
+    },
+    {
+      "index": 188,
+      "command": "sketch.arc.three_point",
+      "resolved_params": {
+        "start": [
+          -0.975,
+          -39.113749999999996
+        ],
+        "end": [
+          -0.08874999999999998,
+          -40.0
+        ],
+        "through": [
+          -0.71542357875,
+          -39.740423578750004
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 189,
+      "command": "sketch.line",
+      "resolved_params": {
+        "points": [
+          [
+            -0.08874999999999998,
+            -40.0
+          ],
+          [
+            0.08874999999999998,
+            -40.0
+          ]
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 190,
+      "command": "sketch.arc.three_point",
+      "resolved_params": {
+        "start": [
+          0.08874999999999998,
+          -40.0
+        ],
+        "end": [
+          0.975,
+          -39.113749999999996
+        ],
+        "through": [
+          0.71542357875,
+          -39.740423578750004
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 191,
+      "command": "sketch.line",
+      "resolved_params": {
+        "points": [
+          [
+            0.975,
+            -39.113749999999996
+          ],
+          [
+            0.975,
+            39.113749999999996
+          ]
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 192,
+      "command": "sketch.arc.three_point",
+      "resolved_params": {
+        "start": [
+          0.975,
+          39.113749999999996
+        ],
+        "end": [
+          0.08874999999999998,
+          40.0
+        ],
+        "through": [
+          0.71542357875,
+          39.740423578750004
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 193,
+      "command": "sketch.line",
+      "resolved_params": {
+        "points": [
+          [
+            0.08874999999999998,
+            40.0
+          ],
+          [
+            -0.08874999999999998,
+            40.0
+          ]
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 194,
+      "command": "sketch.arc.three_point",
+      "resolved_params": {
+        "start": [
+          -0.08874999999999998,
+          40.0
+        ],
+        "end": [
+          -0.975,
+          39.113749999999996
+        ],
+        "through": [
+          -0.71542357875,
+          39.740423578750004
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 195,
+      "command": "sketch.line",
+      "resolved_params": {
+        "points": [
+          [
+            -0.975,
+            39.113749999999996
+          ],
+          [
+            -0.975,
+            -39.113749999999996
+          ]
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 196,
+      "command": "sketch.finish",
+      "resolved_params": {}
+    },
+    {
+      "index": 197,
+      "command": "solid.extrude",
+      "resolved_params": {
+        "direction": "positive",
+        "operation": "join",
+        "targets": [
+          "Reconstructed"
+        ],
+        "distance": 0.263125
+      }
+    },
+    {
+      "index": 198,
+      "command": "sketch.create",
+      "resolved_params": {
+        "name": "d1_Hub75FrameCouplerMiddle__middle seam guide slice 8",
+        "plane": "XZ",
+        "offset": -12.778125000000001
+      }
+    },
+    {
+      "index": 199,
+      "command": "sketch.arc.three_point",
+      "resolved_params": {
+        "start": [
+          -0.95,
+          -39.13
+        ],
+        "end": [
+          -0.07999999999999999,
+          -40.0
+        ],
+        "through": [
+          -0.69518309,
+          -39.74518309
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 200,
+      "command": "sketch.line",
+      "resolved_params": {
+        "points": [
+          [
+            -0.07999999999999999,
+            -40.0
+          ],
+          [
+            0.07999999999999999,
+            -40.0
+          ]
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 201,
+      "command": "sketch.arc.three_point",
+      "resolved_params": {
+        "start": [
+          0.07999999999999999,
+          -40.0
+        ],
+        "end": [
+          0.95,
+          -39.13
+        ],
+        "through": [
+          0.69518309,
+          -39.74518309
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 202,
+      "command": "sketch.line",
+      "resolved_params": {
+        "points": [
+          [
+            0.95,
+            -39.13
+          ],
+          [
+            0.95,
+            39.13
+          ]
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 203,
+      "command": "sketch.arc.three_point",
+      "resolved_params": {
+        "start": [
+          0.95,
+          39.13
+        ],
+        "end": [
+          0.07999999999999999,
+          40.0
+        ],
+        "through": [
+          0.69518309,
+          39.74518309
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 204,
+      "command": "sketch.line",
+      "resolved_params": {
+        "points": [
+          [
+            0.07999999999999999,
+            40.0
+          ],
+          [
+            -0.07999999999999999,
+            40.0
+          ]
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 205,
+      "command": "sketch.arc.three_point",
+      "resolved_params": {
+        "start": [
+          -0.07999999999999999,
+          40.0
+        ],
+        "end": [
+          -0.95,
+          39.13
+        ],
+        "through": [
+          -0.69518309,
+          39.74518309
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 206,
+      "command": "sketch.line",
+      "resolved_params": {
+        "points": [
+          [
+            -0.95,
+            39.13
+          ],
+          [
+            -0.95,
+            -39.13
+          ]
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 207,
+      "command": "sketch.finish",
+      "resolved_params": {}
+    },
+    {
+      "index": 208,
+      "command": "solid.extrude",
+      "resolved_params": {
+        "direction": "positive",
+        "operation": "join",
+        "targets": [
+          "Reconstructed"
+        ],
+        "distance": 0.263125
+      }
+    },
+    {
+      "index": 209,
+      "command": "sketch.create",
+      "resolved_params": {
+        "name": "d1_Hub75FrameCouplerMiddle__middle seam guide slice 9",
+        "plane": "XZ",
+        "offset": -12.525
+      }
+    },
+    {
+      "index": 210,
+      "command": "sketch.arc.three_point",
+      "resolved_params": {
+        "start": [
+          -0.925,
+          -39.14625
+        ],
+        "end": [
+          -0.07124999999999998,
+          -40.0
+        ],
+        "through": [
+          -0.6749426012499999,
+          -39.74994260125
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 211,
+      "command": "sketch.line",
+      "resolved_params": {
+        "points": [
+          [
+            -0.07124999999999998,
+            -40.0
+          ],
+          [
+            0.07124999999999998,
+            -40.0
+          ]
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 212,
+      "command": "sketch.arc.three_point",
+      "resolved_params": {
+        "start": [
+          0.07124999999999998,
+          -40.0
+        ],
+        "end": [
+          0.925,
+          -39.14625
+        ],
+        "through": [
+          0.6749426012499999,
+          -39.74994260125
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 213,
+      "command": "sketch.line",
+      "resolved_params": {
+        "points": [
+          [
+            0.925,
+            -39.14625
+          ],
+          [
+            0.925,
+            39.14625
+          ]
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 214,
+      "command": "sketch.arc.three_point",
+      "resolved_params": {
+        "start": [
+          0.925,
+          39.14625
+        ],
+        "end": [
+          0.07124999999999998,
+          40.0
+        ],
+        "through": [
+          0.6749426012499999,
+          39.74994260125
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 215,
+      "command": "sketch.line",
+      "resolved_params": {
+        "points": [
+          [
+            0.07124999999999998,
+            40.0
+          ],
+          [
+            -0.07124999999999998,
+            40.0
+          ]
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 216,
+      "command": "sketch.arc.three_point",
+      "resolved_params": {
+        "start": [
+          -0.07124999999999998,
+          40.0
+        ],
+        "end": [
+          -0.925,
+          39.14625
+        ],
+        "through": [
+          -0.6749426012499999,
+          39.74994260125
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 217,
+      "command": "sketch.line",
+      "resolved_params": {
+        "points": [
+          [
+            -0.925,
+            39.14625
+          ],
+          [
+            -0.925,
+            -39.14625
+          ]
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 218,
+      "command": "sketch.finish",
+      "resolved_params": {}
+    },
+    {
+      "index": 219,
+      "command": "solid.extrude",
+      "resolved_params": {
+        "direction": "positive",
+        "operation": "join",
+        "targets": [
+          "Reconstructed"
+        ],
+        "distance": 0.263125
+      }
+    },
+    {
+      "index": 220,
+      "command": "sketch.create",
+      "resolved_params": {
+        "name": "d1_Hub75FrameCouplerMiddle__middle seam guide slice 10",
+        "plane": "XZ",
+        "offset": -12.271875000000001
+      }
+    },
+    {
+      "index": 221,
+      "command": "sketch.arc.three_point",
+      "resolved_params": {
+        "start": [
+          -0.9,
+          -39.1625
+        ],
+        "end": [
+          -0.06249999999999997,
+          -40.0
+        ],
+        "through": [
+          -0.6547021125,
+          -39.7547021125
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 222,
+      "command": "sketch.line",
+      "resolved_params": {
+        "points": [
+          [
+            -0.06249999999999997,
+            -40.0
+          ],
+          [
+            0.06249999999999997,
+            -40.0
+          ]
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 223,
+      "command": "sketch.arc.three_point",
+      "resolved_params": {
+        "start": [
+          0.06249999999999997,
+          -40.0
+        ],
+        "end": [
+          0.9,
+          -39.1625
+        ],
+        "through": [
+          0.6547021125,
+          -39.7547021125
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 224,
+      "command": "sketch.line",
+      "resolved_params": {
+        "points": [
+          [
+            0.9,
+            -39.1625
+          ],
+          [
+            0.9,
+            39.1625
+          ]
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 225,
+      "command": "sketch.arc.three_point",
+      "resolved_params": {
+        "start": [
+          0.9,
+          39.1625
+        ],
+        "end": [
+          0.06249999999999997,
+          40.0
+        ],
+        "through": [
+          0.6547021125,
+          39.7547021125
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 226,
+      "command": "sketch.line",
+      "resolved_params": {
+        "points": [
+          [
+            0.06249999999999997,
+            40.0
+          ],
+          [
+            -0.06249999999999997,
+            40.0
+          ]
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 227,
+      "command": "sketch.arc.three_point",
+      "resolved_params": {
+        "start": [
+          -0.06249999999999997,
+          40.0
+        ],
+        "end": [
+          -0.9,
+          39.1625
+        ],
+        "through": [
+          -0.6547021125,
+          39.7547021125
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 228,
+      "command": "sketch.line",
+      "resolved_params": {
+        "points": [
+          [
+            -0.9,
+            39.1625
+          ],
+          [
+            -0.9,
+            -39.1625
+          ]
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 229,
+      "command": "sketch.finish",
+      "resolved_params": {}
+    },
+    {
+      "index": 230,
+      "command": "solid.extrude",
+      "resolved_params": {
+        "direction": "positive",
+        "operation": "join",
+        "targets": [
+          "Reconstructed"
+        ],
+        "distance": 0.263125
+      }
+    },
+    {
+      "index": 231,
+      "command": "sketch.create",
+      "resolved_params": {
+        "name": "d1_Hub75FrameCouplerMiddle__middle seam guide slice 11",
+        "plane": "XZ",
+        "offset": -12.01875
+      }
+    },
+    {
+      "index": 232,
+      "command": "sketch.arc.three_point",
+      "resolved_params": {
+        "start": [
+          -0.875,
+          -39.17875
+        ],
+        "end": [
+          -0.05374999999999998,
+          -40.0
+        ],
+        "through": [
+          -0.63446162375,
+          -39.75946162375
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 233,
+      "command": "sketch.line",
+      "resolved_params": {
+        "points": [
+          [
+            -0.05374999999999998,
+            -40.0
+          ],
+          [
+            0.05374999999999998,
+            -40.0
+          ]
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 234,
+      "command": "sketch.arc.three_point",
+      "resolved_params": {
+        "start": [
+          0.05374999999999998,
+          -40.0
+        ],
+        "end": [
+          0.875,
+          -39.17875
+        ],
+        "through": [
+          0.63446162375,
+          -39.75946162375
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 235,
+      "command": "sketch.line",
+      "resolved_params": {
+        "points": [
+          [
+            0.875,
+            -39.17875
+          ],
+          [
+            0.875,
+            39.17875
+          ]
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 236,
+      "command": "sketch.arc.three_point",
+      "resolved_params": {
+        "start": [
+          0.875,
+          39.17875
+        ],
+        "end": [
+          0.05374999999999998,
+          40.0
+        ],
+        "through": [
+          0.63446162375,
+          39.75946162375
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 237,
+      "command": "sketch.line",
+      "resolved_params": {
+        "points": [
+          [
+            0.05374999999999998,
+            40.0
+          ],
+          [
+            -0.05374999999999998,
+            40.0
+          ]
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 238,
+      "command": "sketch.arc.three_point",
+      "resolved_params": {
+        "start": [
+          -0.05374999999999998,
+          40.0
+        ],
+        "end": [
+          -0.875,
+          39.17875
+        ],
+        "through": [
+          -0.63446162375,
+          39.75946162375
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 239,
+      "command": "sketch.line",
+      "resolved_params": {
+        "points": [
+          [
+            -0.875,
+            39.17875
+          ],
+          [
+            -0.875,
+            -39.17875
+          ]
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 240,
+      "command": "sketch.finish",
+      "resolved_params": {}
+    },
+    {
+      "index": 241,
+      "command": "solid.extrude",
+      "resolved_params": {
+        "direction": "positive",
+        "operation": "join",
+        "targets": [
+          "Reconstructed"
+        ],
+        "distance": 0.263125
+      }
+    },
+    {
+      "index": 242,
+      "command": "sketch.create",
+      "resolved_params": {
+        "name": "d1_Hub75FrameCouplerMiddle__middle seam guide slice 12",
+        "plane": "XZ",
+        "offset": -11.765625
+      }
+    },
+    {
+      "index": 243,
+      "command": "sketch.arc.three_point",
+      "resolved_params": {
+        "start": [
+          -0.85,
+          -39.195
+        ],
+        "end": [
+          -0.044999999999999984,
+          -40.0
+        ],
+        "through": [
+          -0.614221135,
+          -39.764221135
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 244,
+      "command": "sketch.line",
+      "resolved_params": {
+        "points": [
+          [
+            -0.044999999999999984,
+            -40.0
+          ],
+          [
+            0.044999999999999984,
+            -40.0
+          ]
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 245,
+      "command": "sketch.arc.three_point",
+      "resolved_params": {
+        "start": [
+          0.044999999999999984,
+          -40.0
+        ],
+        "end": [
+          0.85,
+          -39.195
+        ],
+        "through": [
+          0.614221135,
+          -39.764221135
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 246,
+      "command": "sketch.line",
+      "resolved_params": {
+        "points": [
+          [
+            0.85,
+            -39.195
+          ],
+          [
+            0.85,
+            39.195
+          ]
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 247,
+      "command": "sketch.arc.three_point",
+      "resolved_params": {
+        "start": [
+          0.85,
+          39.195
+        ],
+        "end": [
+          0.044999999999999984,
+          40.0
+        ],
+        "through": [
+          0.614221135,
+          39.764221135
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 248,
+      "command": "sketch.line",
+      "resolved_params": {
+        "points": [
+          [
+            0.044999999999999984,
+            40.0
+          ],
+          [
+            -0.044999999999999984,
+            40.0
+          ]
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 249,
+      "command": "sketch.arc.three_point",
+      "resolved_params": {
+        "start": [
+          -0.044999999999999984,
+          40.0
+        ],
+        "end": [
+          -0.85,
+          39.195
+        ],
+        "through": [
+          -0.614221135,
+          39.764221135
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 250,
+      "command": "sketch.line",
+      "resolved_params": {
+        "points": [
+          [
+            -0.85,
+            39.195
+          ],
+          [
+            -0.85,
+            -39.195
+          ]
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 251,
+      "command": "sketch.finish",
+      "resolved_params": {}
+    },
+    {
+      "index": 252,
+      "command": "solid.extrude",
+      "resolved_params": {
+        "direction": "positive",
+        "operation": "join",
+        "targets": [
+          "Reconstructed"
+        ],
+        "distance": 0.263125
+      }
+    },
+    {
+      "index": 253,
+      "command": "sketch.create",
+      "resolved_params": {
+        "name": "d1_Hub75FrameCouplerMiddle__middle seam guide slice 13",
+        "plane": "XZ",
+        "offset": -11.512500000000001
+      }
+    },
+    {
+      "index": 254,
+      "command": "sketch.arc.three_point",
+      "resolved_params": {
+        "start": [
+          -0.825,
+          -39.21125
+        ],
+        "end": [
+          -0.03624999999999998,
+          -40.0
+        ],
+        "through": [
+          -0.59398064625,
+          -39.76898064625
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 255,
+      "command": "sketch.line",
+      "resolved_params": {
+        "points": [
+          [
+            -0.03624999999999998,
+            -40.0
+          ],
+          [
+            0.03624999999999998,
+            -40.0
+          ]
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 256,
+      "command": "sketch.arc.three_point",
+      "resolved_params": {
+        "start": [
+          0.03624999999999998,
+          -40.0
+        ],
+        "end": [
+          0.825,
+          -39.21125
+        ],
+        "through": [
+          0.59398064625,
+          -39.76898064625
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 257,
+      "command": "sketch.line",
+      "resolved_params": {
+        "points": [
+          [
+            0.825,
+            -39.21125
+          ],
+          [
+            0.825,
+            39.21125
+          ]
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 258,
+      "command": "sketch.arc.three_point",
+      "resolved_params": {
+        "start": [
+          0.825,
+          39.21125
+        ],
+        "end": [
+          0.03624999999999998,
+          40.0
+        ],
+        "through": [
+          0.59398064625,
+          39.76898064625
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 259,
+      "command": "sketch.line",
+      "resolved_params": {
+        "points": [
+          [
+            0.03624999999999998,
+            40.0
+          ],
+          [
+            -0.03624999999999998,
+            40.0
+          ]
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 260,
+      "command": "sketch.arc.three_point",
+      "resolved_params": {
+        "start": [
+          -0.03624999999999998,
+          40.0
+        ],
+        "end": [
+          -0.825,
+          39.21125
+        ],
+        "through": [
+          -0.59398064625,
+          39.76898064625
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 261,
+      "command": "sketch.line",
+      "resolved_params": {
+        "points": [
+          [
+            -0.825,
+            39.21125
+          ],
+          [
+            -0.825,
+            -39.21125
+          ]
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 262,
+      "command": "sketch.finish",
+      "resolved_params": {}
+    },
+    {
+      "index": 263,
+      "command": "solid.extrude",
+      "resolved_params": {
+        "direction": "positive",
+        "operation": "join",
+        "targets": [
+          "Reconstructed"
+        ],
+        "distance": 0.263125
+      }
+    },
+    {
+      "index": 264,
+      "command": "sketch.create",
+      "resolved_params": {
+        "name": "d1_Hub75FrameCouplerMiddle__middle seam guide slice 14",
+        "plane": "XZ",
+        "offset": -11.259375
+      }
+    },
+    {
+      "index": 265,
+      "command": "sketch.arc.three_point",
+      "resolved_params": {
+        "start": [
+          -0.8,
+          -39.2275
+        ],
+        "end": [
+          -0.02749999999999997,
+          -40.0
+        ],
+        "through": [
+          -0.5737401575000001,
+          -39.7737401575
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 266,
+      "command": "sketch.line",
+      "resolved_params": {
+        "points": [
+          [
+            -0.02749999999999997,
+            -40.0
+          ],
+          [
+            0.02749999999999997,
+            -40.0
+          ]
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 267,
+      "command": "sketch.arc.three_point",
+      "resolved_params": {
+        "start": [
+          0.02749999999999997,
+          -40.0
+        ],
+        "end": [
+          0.8,
+          -39.2275
+        ],
+        "through": [
+          0.5737401575000001,
+          -39.7737401575
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 268,
+      "command": "sketch.line",
+      "resolved_params": {
+        "points": [
+          [
+            0.8,
+            -39.2275
+          ],
+          [
+            0.8,
+            39.2275
+          ]
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 269,
+      "command": "sketch.arc.three_point",
+      "resolved_params": {
+        "start": [
+          0.8,
+          39.2275
+        ],
+        "end": [
+          0.02749999999999997,
+          40.0
+        ],
+        "through": [
+          0.5737401575000001,
+          39.7737401575
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 270,
+      "command": "sketch.line",
+      "resolved_params": {
+        "points": [
+          [
+            0.02749999999999997,
+            40.0
+          ],
+          [
+            -0.02749999999999997,
+            40.0
+          ]
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 271,
+      "command": "sketch.arc.three_point",
+      "resolved_params": {
+        "start": [
+          -0.02749999999999997,
+          40.0
+        ],
+        "end": [
+          -0.8,
+          39.2275
+        ],
+        "through": [
+          -0.5737401575000001,
+          39.7737401575
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 272,
+      "command": "sketch.line",
+      "resolved_params": {
+        "points": [
+          [
+            -0.8,
+            39.2275
+          ],
+          [
+            -0.8,
+            -39.2275
+          ]
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 273,
+      "command": "sketch.finish",
+      "resolved_params": {}
+    },
+    {
+      "index": 274,
+      "command": "solid.extrude",
+      "resolved_params": {
+        "direction": "positive",
+        "operation": "join",
+        "targets": [
+          "Reconstructed"
+        ],
+        "distance": 0.263125
+      }
+    },
+    {
+      "index": 275,
+      "command": "sketch.create",
+      "resolved_params": {
+        "name": "d1_Hub75FrameCouplerMiddle__middle seam guide slice 15",
+        "plane": "XZ",
+        "offset": -11.006250000000001
+      }
+    },
+    {
+      "index": 276,
+      "command": "sketch.arc.three_point",
+      "resolved_params": {
+        "start": [
+          -0.7749999999999999,
+          -39.24375
+        ],
+        "end": [
+          -0.018749999999999975,
+          -40.0
+        ],
+        "through": [
+          -0.55349966875,
+          -39.77849966875
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 277,
+      "command": "sketch.line",
+      "resolved_params": {
+        "points": [
+          [
+            -0.018749999999999975,
+            -40.0
+          ],
+          [
+            0.018749999999999975,
+            -40.0
+          ]
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 278,
+      "command": "sketch.arc.three_point",
+      "resolved_params": {
+        "start": [
+          0.018749999999999975,
+          -40.0
+        ],
+        "end": [
+          0.7749999999999999,
+          -39.24375
+        ],
+        "through": [
+          0.55349966875,
+          -39.77849966875
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 279,
+      "command": "sketch.line",
+      "resolved_params": {
+        "points": [
+          [
+            0.7749999999999999,
+            -39.24375
+          ],
+          [
+            0.7749999999999999,
+            39.24375
+          ]
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 280,
+      "command": "sketch.arc.three_point",
+      "resolved_params": {
+        "start": [
+          0.7749999999999999,
+          39.24375
+        ],
+        "end": [
+          0.018749999999999975,
+          40.0
+        ],
+        "through": [
+          0.55349966875,
+          39.77849966875
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 281,
+      "command": "sketch.line",
+      "resolved_params": {
+        "points": [
+          [
+            0.018749999999999975,
+            40.0
+          ],
+          [
+            -0.018749999999999975,
+            40.0
+          ]
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 282,
+      "command": "sketch.arc.three_point",
+      "resolved_params": {
+        "start": [
+          -0.018749999999999975,
+          40.0
+        ],
+        "end": [
+          -0.7749999999999999,
+          39.24375
+        ],
+        "through": [
+          -0.55349966875,
+          39.77849966875
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 283,
+      "command": "sketch.line",
+      "resolved_params": {
+        "points": [
+          [
+            -0.7749999999999999,
+            39.24375
+          ],
+          [
+            -0.7749999999999999,
+            -39.24375
+          ]
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 284,
+      "command": "sketch.finish",
+      "resolved_params": {}
+    },
+    {
+      "index": 285,
+      "command": "solid.extrude",
+      "resolved_params": {
+        "direction": "positive",
+        "operation": "join",
+        "targets": [
+          "Reconstructed"
+        ],
+        "distance": 0.263125
+      }
+    },
+    {
+      "index": 286,
+      "command": "sketch.create",
+      "resolved_params": {
+        "name": "d1_Hub75FrameCouplerMiddle__middle seam guide slice 16",
+        "plane": "XZ",
+        "offset": -10.753125
+      }
+    },
+    {
+      "index": 287,
+      "command": "sketch.arc.three_point",
+      "resolved_params": {
+        "start": [
+          -0.75,
+          -39.26
+        ],
+        "end": [
+          -0.009999999999999981,
+          -40.0
+        ],
+        "through": [
+          -0.5332591799999999,
+          -39.78325918
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 288,
+      "command": "sketch.line",
+      "resolved_params": {
+        "points": [
+          [
+            -0.009999999999999981,
+            -40.0
+          ],
+          [
+            0.009999999999999981,
+            -40.0
+          ]
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 289,
+      "command": "sketch.arc.three_point",
+      "resolved_params": {
+        "start": [
+          0.009999999999999981,
+          -40.0
+        ],
+        "end": [
+          0.75,
+          -39.26
+        ],
+        "through": [
+          0.5332591799999999,
+          -39.78325918
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 290,
+      "command": "sketch.line",
+      "resolved_params": {
+        "points": [
+          [
+            0.75,
+            -39.26
+          ],
+          [
+            0.75,
+            39.26
+          ]
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 291,
+      "command": "sketch.arc.three_point",
+      "resolved_params": {
+        "start": [
+          0.75,
+          39.26
+        ],
+        "end": [
+          0.009999999999999981,
+          40.0
+        ],
+        "through": [
+          0.5332591799999999,
+          39.78325918
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 292,
+      "command": "sketch.line",
+      "resolved_params": {
+        "points": [
+          [
+            0.009999999999999981,
+            40.0
+          ],
+          [
+            -0.009999999999999981,
+            40.0
+          ]
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 293,
+      "command": "sketch.arc.three_point",
+      "resolved_params": {
+        "start": [
+          -0.009999999999999981,
+          40.0
+        ],
+        "end": [
+          -0.75,
+          39.26
+        ],
+        "through": [
+          -0.5332591799999999,
+          39.78325918
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 294,
+      "command": "sketch.line",
+      "resolved_params": {
+        "points": [
+          [
+            -0.75,
+            39.26
+          ],
+          [
+            -0.75,
+            -39.26
+          ]
+        ],
+        "connect": true
+      }
+    },
+    {
+      "index": 295,
+      "command": "sketch.finish",
+      "resolved_params": {}
+    },
+    {
+      "index": 296,
+      "command": "solid.extrude",
+      "resolved_params": {
+        "direction": "positive",
+        "operation": "join",
+        "targets": [
+          "Reconstructed"
+        ],
+        "distance": 0.263125
+      }
+    }
+  ],
+  "completed": 297
+}

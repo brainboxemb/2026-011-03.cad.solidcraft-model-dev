@@ -1,0 +1,25 @@
+{
+  "schema": "capture/2",
+  "engine": "solidcraft",
+  "version": "solidcraft-cli 0.50.0",
+  "source_name": "model.sc",
+  "source_sha256": "545f259432b0662da3b248e5a89818d82c5d670451227e0ce5658af07a624a53",
+  "source_unchanged": true,
+  "scope": "automatic",
+  "request_count": 79,
+  "inspection_runtime_starts": 2,
+  "version_checks": 1,
+  "elapsed_seconds": 0.660644,
+  "batches": [
+    {
+      "requests": "requests.json",
+      "responses": "responses.json",
+      "request_count": 4
+    },
+    {
+      "requests": "detail-requests.json",
+      "responses": "detail-responses.json",
+      "request_count": 75
+    }
+  ]
+}

@@ -3,7 +3,7 @@
   "source_sha256": "98d8b9768b8e27d8d4b4670709321a0dfa147a7ad61e5055c25eb2c657de4907",
   "status": "pass",
   "stage": "complete",
-  "scope": "Native measurement/history and sampled surface screening, not exact BREP equivalence; selected parameter sharing requires edit qualification",
+  "scope": "Native measurement/history and sampled surface screening, not exact BREP equivalence; selected parameter sharing requires edit qualification; measured profile compaction, default geometry only",
   "shared_diameter": {
     "parameter": "cut_15_18_diameter",
     "feature_ids": [
@@ -23,7 +23,279 @@
     "confidence": "review_candidate",
     "reason": "Matching native diameter expressions and repeated cylinder cut semantics"
   },
+  "selected_families": [
+    {
+      "parameter": "cut_15_18_diameter",
+      "feature_ids": [
+        15,
+        18
+      ],
+      "fields": [
+        "f15_radius",
+        "f18_radius"
+      ],
+      "native_parameter_ids": [
+        "d15",
+        "d21"
+      ],
+      "native_expression": "(mid_size - (mid_size) + 3.4 mm) / 2",
+      "default_mm": 3.4,
+      "confidence": "review_candidate",
+      "reason": "Matching native diameter expressions and repeated cylinder cut semantics"
+    },
+    {
+      "parameter": "cut_16_19_diameter",
+      "feature_ids": [
+        16,
+        19
+      ],
+      "fields": [
+        "f16_radius",
+        "f19_radius"
+      ],
+      "native_parameter_ids": [
+        "d17",
+        "d23"
+      ],
+      "native_expression": "(mid_size - (mid_size) + 3.4 mm + 0.8 mm) / 2",
+      "default_mm": 4.2,
+      "confidence": "review_candidate",
+      "reason": "Matching native diameter expressions and repeated cylinder cut semantics"
+    },
+    {
+      "parameter": "cut_17_20_diameter",
+      "feature_ids": [
+        17,
+        20
+      ],
+      "fields": [
+        "f17_radius",
+        "f20_radius"
+      ],
+      "native_parameter_ids": [
+        "d19",
+        "d25"
+      ],
+      "native_expression": "(((mid_size - (mid_size) + 4.25 mm) + (mid_size - (mid_size) + 0.45 mm)) * 2) / 2",
+      "default_mm": 9.4,
+      "confidence": "review_candidate",
+      "reason": "Matching native diameter expressions and repeated cylinder cut semantics"
+    },
+    {
+      "parameter": "cut_13_14_diameter",
+      "feature_ids": [
+        13,
+        14
+      ],
+      "fields": [
+        "f13_radius",
+        "f14_radius"
+      ],
+      "native_parameter_ids": [
+        "d11",
+        "d13"
+      ],
+      "native_expression": "(((mid_size - (mid_size) + 7 mm) + (mid_size - (mid_size) + 0.45 mm)) * 2) / 2",
+      "default_mm": 14.9,
+      "confidence": "review_candidate",
+      "reason": "Matching native diameter expressions and repeated cylinder cut semantics"
+    }
+  ],
   "edit_qualification": "not_tested",
+  "profile_series": [
+    {
+      "sketch_ids": [
+        25,
+        27,
+        29,
+        31,
+        33,
+        35,
+        37,
+        39,
+        41,
+        43,
+        45,
+        47,
+        49,
+        51,
+        53,
+        55
+      ],
+      "extrude_ids": [
+        26,
+        28,
+        30,
+        32,
+        34,
+        36,
+        38,
+        40,
+        42,
+        44,
+        46,
+        48,
+        50,
+        52,
+        54,
+        56
+      ],
+      "count": 16,
+      "plane": "XZ",
+      "operation": "join",
+      "target": "Hub75FrameCouplerMiddle",
+      "offset_start_mm": -14.55,
+      "offset_step_mm": 0.253125,
+      "distance_mm": 0.263125,
+      "coordinate_slots": 26,
+      "coordinate_laws": [
+        {
+          "base_mm": -1.125,
+          "step_mm": 0.025
+        },
+        {
+          "base_mm": -39.01625,
+          "step_mm": -0.01625
+        },
+        {
+          "base_mm": -0.14125,
+          "step_mm": 0.00875
+        },
+        {
+          "base_mm": -40.0,
+          "step_mm": 0.0
+        },
+        {
+          "base_mm": -0.83686651125,
+          "step_mm": 0.02024048875
+        },
+        {
+          "base_mm": -39.71186651125,
+          "step_mm": -0.00475951125
+        },
+        {
+          "base_mm": 0.14125,
+          "step_mm": -0.00875
+        },
+        {
+          "base_mm": -40.0,
+          "step_mm": 0.0
+        },
+        {
+          "base_mm": 1.125,
+          "step_mm": -0.025
+        },
+        {
+          "base_mm": -39.01625,
+          "step_mm": -0.01625
+        },
+        {
+          "base_mm": 0.83686651125,
+          "step_mm": -0.02024048875
+        },
+        {
+          "base_mm": -39.71186651125,
+          "step_mm": -0.00475951125
+        },
+        {
+          "base_mm": 1.125,
+          "step_mm": -0.025
+        },
+        {
+          "base_mm": 39.01625,
+          "step_mm": 0.01625
+        },
+        {
+          "base_mm": 0.14125,
+          "step_mm": -0.00875
+        },
+        {
+          "base_mm": 40.0,
+          "step_mm": 0.0
+        },
+        {
+          "base_mm": 0.83686651125,
+          "step_mm": -0.02024048875
+        },
+        {
+          "base_mm": 39.71186651125,
+          "step_mm": 0.00475951125
+        },
+        {
+          "base_mm": -0.14125,
+          "step_mm": 0.00875
+        },
+        {
+          "base_mm": 40.0,
+          "step_mm": 0.0
+        },
+        {
+          "base_mm": -1.125,
+          "step_mm": 0.025
+        },
+        {
+          "base_mm": 39.01625,
+          "step_mm": 0.01625
+        },
+        {
+          "base_mm": -0.83686651125,
+          "step_mm": 0.02024048875
+        },
+        {
+          "base_mm": 39.71186651125,
+          "step_mm": 0.00475951125
+        },
+        {
+          "base_mm": -1.125,
+          "step_mm": 0.025
+        },
+        {
+          "base_mm": -39.01625,
+          "step_mm": -0.01625
+        }
+      ],
+      "maximum_fit_residual_mm": 1.4210854715202004e-14,
+      "fit_tolerance_mm": 1e-10,
+      "removed_fields": [
+        "f25_offset",
+        "f26_distance",
+        "f27_offset",
+        "f28_distance",
+        "f29_offset",
+        "f30_distance",
+        "f31_offset",
+        "f32_distance",
+        "f33_offset",
+        "f34_distance",
+        "f35_offset",
+        "f36_distance",
+        "f37_offset",
+        "f38_distance",
+        "f39_offset",
+        "f40_distance",
+        "f41_offset",
+        "f42_distance",
+        "f43_offset",
+        "f44_distance",
+        "f45_offset",
+        "f46_distance",
+        "f47_offset",
+        "f48_distance",
+        "f49_offset",
+        "f50_distance",
+        "f51_offset",
+        "f52_distance",
+        "f53_offset",
+        "f54_distance",
+        "f55_offset",
+        "f56_distance"
+      ],
+      "source_lines_before": 425,
+      "source_lines_after": 183,
+      "status": "unverified_candidate",
+      "scope": "Measured affine profile sequence, not recovered design intent"
+    }
+  ],
   "limitations": [
     "Original constraints, expression dependencies and semantic parameter sharing are not reconstructed.",
     "Sketch coordinates and native edge picks are fixed; downstream edits are not qualified.",
@@ -32,11 +304,11 @@
   "forge_version": "0.29.0",
   "verification_version": "0.16.0",
   "measurement_status": "pass",
-  "candidate_sha256": "ba74c54b872116a4722b5ced07dbf80beb03ae72fe41c17a122f7df3c6fa8c5e",
+  "candidate_sha256": "782886b28c948aece14ae09876edd1b31a509cf834cd69dc2bea34bd66e8277a",
   "checks_passed": 10,
   "checks_total": 10,
   "surface_status": "pass",
-  "surface_max_mm": 0.005909956067176275,
+  "surface_max_mm": 0.004183990345473989,
   "surface_tolerance_mm": 0.05,
   "source_unchanged": true
 }

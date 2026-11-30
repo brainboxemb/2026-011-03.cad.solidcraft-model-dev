@@ -3,7 +3,7 @@
     {
       "command": "file.export",
       "params": {
-        "path": "/tmp/cad-surface-hzy_h73i/source.stl",
+        "path": "/tmp/cad-surface-gqtizpzb/source.stl",
         "format": "stl",
         "chord": 0.02,
         "lay_on_print_faces": false

@@ -1,29 +1,29 @@
 [
   {
-    "document_id": "5b46fdbe08b5b6c06bc67755f0cd2cca-2",
-    "revision": 1253463048765074
+    "document_id": "729aef6a77de440cae2f8c36395605c2-2",
+    "revision": 2965917128009283
   },
   {
     "active_sketch": null,
     "bodies": [
       {
-        "area_mm2": 12409.02001735391,
+        "area_mm2": 12409.015983194577,
         "bbox": {
           "max": [
             40.0,
             -8.499999999999998,
-            40.00000000000063
+            40.00000000000064
           ],
           "min": [
             -40.0,
             -17.5,
-            -40.00000000000079
+            -40.00000000000064
           ]
         },
         "center_of_mass": [
-          4.913334488755322e-16,
-          -14.597168918338758,
-          -6.311658209327439e-15
+          2.382712954894474e-15,
+          -14.597169532461702,
+          9.3808293569097e-16
         ],
         "closed": true,
         "edges": 588,
@@ -43,7 +43,7 @@
         "notes": [],
         "vertices": 392,
         "visible": true,
-        "volume_mm3": 17806.966557197433
+        "volume_mm3": 17806.96406607943
       }
     ],
     "dirty": false,
@@ -156,7 +156,7 @@
         "error": null,
         "expression": "14.9",
         "model": false,
-        "name": "f13_radius",
+        "name": "cut_13_14_diameter",
         "unit": "mm",
         "value": 14.9
       },
@@ -168,15 +168,6 @@
         "name": "f14_height",
         "unit": "mm",
         "value": 6.1
-      },
-      {
-        "comment": "",
-        "error": null,
-        "expression": "14.9",
-        "model": false,
-        "name": "f14_radius",
-        "unit": "mm",
-        "value": 14.9
       },
       {
         "comment": "",
@@ -210,7 +201,7 @@
         "error": null,
         "expression": "4.2",
         "model": false,
-        "name": "f16_radius",
+        "name": "cut_16_19_diameter",
         "unit": "mm",
         "value": 4.2
       },
@@ -228,7 +219,7 @@
         "error": null,
         "expression": "9.4",
         "model": false,
-        "name": "f17_radius",
+        "name": "cut_17_20_diameter",
         "unit": "mm",
         "value": 9.4
       },
@@ -253,29 +244,11 @@
       {
         "comment": "",
         "error": null,
-        "expression": "4.2",
-        "model": false,
-        "name": "f19_radius",
-        "unit": "mm",
-        "value": 4.2
-      },
-      {
-        "comment": "",
-        "error": null,
         "expression": "0.9",
         "model": false,
         "name": "f20_height",
         "unit": "mm",
         "value": 0.9
-      },
-      {
-        "comment": "",
-        "error": null,
-        "expression": "9.4",
-        "model": false,
-        "name": "f20_radius",
-        "unit": "mm",
-        "value": 9.4
       },
       {
         "comment": "",
@@ -348,294 +321,6 @@
         "name": "f24_radius",
         "unit": "mm",
         "value": 2.1
-      },
-      {
-        "comment": "",
-        "error": null,
-        "expression": "-14.55",
-        "model": false,
-        "name": "f25_offset",
-        "unit": "mm",
-        "value": -14.55
-      },
-      {
-        "comment": "",
-        "error": null,
-        "expression": "0.263125",
-        "model": false,
-        "name": "f26_distance",
-        "unit": "mm",
-        "value": 0.263125
-      },
-      {
-        "comment": "",
-        "error": null,
-        "expression": "-14.2969",
-        "model": false,
-        "name": "f27_offset",
-        "unit": "mm",
-        "value": -14.2969
-      },
-      {
-        "comment": "",
-        "error": null,
-        "expression": "0.263125",
-        "model": false,
-        "name": "f28_distance",
-        "unit": "mm",
-        "value": 0.263125
-      },
-      {
-        "comment": "",
-        "error": null,
-        "expression": "-14.0438",
-        "model": false,
-        "name": "f29_offset",
-        "unit": "mm",
-        "value": -14.0438
-      },
-      {
-        "comment": "",
-        "error": null,
-        "expression": "0.263125",
-        "model": false,
-        "name": "f30_distance",
-        "unit": "mm",
-        "value": 0.263125
-      },
-      {
-        "comment": "",
-        "error": null,
-        "expression": "-13.7906",
-        "model": false,
-        "name": "f31_offset",
-        "unit": "mm",
-        "value": -13.7906
-      },
-      {
-        "comment": "",
-        "error": null,
-        "expression": "0.263125",
-        "model": false,
-        "name": "f32_distance",
-        "unit": "mm",
-        "value": 0.263125
-      },
-      {
-        "comment": "",
-        "error": null,
-        "expression": "-13.5375",
-        "model": false,
-        "name": "f33_offset",
-        "unit": "mm",
-        "value": -13.5375
-      },
-      {
-        "comment": "",
-        "error": null,
-        "expression": "0.263125",
-        "model": false,
-        "name": "f34_distance",
-        "unit": "mm",
-        "value": 0.263125
-      },
-      {
-        "comment": "",
-        "error": null,
-        "expression": "-13.2844",
-        "model": false,
-        "name": "f35_offset",
-        "unit": "mm",
-        "value": -13.2844
-      },
-      {
-        "comment": "",
-        "error": null,
-        "expression": "0.263125",
-        "model": false,
-        "name": "f36_distance",
-        "unit": "mm",
-        "value": 0.263125
-      },
-      {
-        "comment": "",
-        "error": null,
-        "expression": "-13.0312",
-        "model": false,
-        "name": "f37_offset",
-        "unit": "mm",
-        "value": -13.0312
-      },
-      {
-        "comment": "",
-        "error": null,
-        "expression": "0.263125",
-        "model": false,
-        "name": "f38_distance",
-        "unit": "mm",
-        "value": 0.263125
-      },
-      {
-        "comment": "",
-        "error": null,
-        "expression": "-12.7781",
-        "model": false,
-        "name": "f39_offset",
-        "unit": "mm",
-        "value": -12.7781
-      },
-      {
-        "comment": "",
-        "error": null,
-        "expression": "0.263125",
-        "model": false,
-        "name": "f40_distance",
-        "unit": "mm",
-        "value": 0.263125
-      },
-      {
-        "comment": "",
-        "error": null,
-        "expression": "-12.525",
-        "model": false,
-        "name": "f41_offset",
-        "unit": "mm",
-        "value": -12.525
-      },
-      {
-        "comment": "",
-        "error": null,
-        "expression": "0.263125",
-        "model": false,
-        "name": "f42_distance",
-        "unit": "mm",
-        "value": 0.263125
-      },
-      {
-        "comment": "",
-        "error": null,
-        "expression": "-12.2719",
-        "model": false,
-        "name": "f43_offset",
-        "unit": "mm",
-        "value": -12.2719
-      },
-      {
-        "comment": "",
-        "error": null,
-        "expression": "0.263125",
-        "model": false,
-        "name": "f44_distance",
-        "unit": "mm",
-        "value": 0.263125
-      },
-      {
-        "comment": "",
-        "error": null,
-        "expression": "-12.0188",
-        "model": false,
-        "name": "f45_offset",
-        "unit": "mm",
-        "value": -12.0188
-      },
-      {
-        "comment": "",
-        "error": null,
-        "expression": "0.263125",
-        "model": false,
-        "name": "f46_distance",
-        "unit": "mm",
-        "value": 0.263125
-      },
-      {
-        "comment": "",
-        "error": null,
-        "expression": "-11.7656",
-        "model": false,
-        "name": "f47_offset",
-        "unit": "mm",
-        "value": -11.7656
-      },
-      {
-        "comment": "",
-        "error": null,
-        "expression": "0.263125",
-        "model": false,
-        "name": "f48_distance",
-        "unit": "mm",
-        "value": 0.263125
-      },
-      {
-        "comment": "",
-        "error": null,
-        "expression": "-11.5125",
-        "model": false,
-        "name": "f49_offset",
-        "unit": "mm",
-        "value": -11.5125
-      },
-      {
-        "comment": "",
-        "error": null,
-        "expression": "0.263125",
-        "model": false,
-        "name": "f50_distance",
-        "unit": "mm",
-        "value": 0.263125
-      },
-      {
-        "comment": "",
-        "error": null,
-        "expression": "-11.2594",
-        "model": false,
-        "name": "f51_offset",
-        "unit": "mm",
-        "value": -11.2594
-      },
-      {
-        "comment": "",
-        "error": null,
-        "expression": "0.263125",
-        "model": false,
-        "name": "f52_distance",
-        "unit": "mm",
-        "value": 0.263125
-      },
-      {
-        "comment": "",
-        "error": null,
-        "expression": "-11.0063",
-        "model": false,
-        "name": "f53_offset",
-        "unit": "mm",
-        "value": -11.0063
-      },
-      {
-        "comment": "",
-        "error": null,
-        "expression": "0.263125",
-        "model": false,
-        "name": "f54_distance",
-        "unit": "mm",
-        "value": 0.263125
-      },
-      {
-        "comment": "",
-        "error": null,
-        "expression": "-10.7531",
-        "model": false,
-        "name": "f55_offset",
-        "unit": "mm",
-        "value": -10.7531
-      },
-      {
-        "comment": "",
-        "error": null,
-        "expression": "0.263125",
-        "model": false,
-        "name": "f56_distance",
-        "unit": "mm",
-        "value": 0.263125
       }
     ],
     "path": "/output/site-source/static/data/middle-coupler/001-baseline/reproduction/parametric/default/model.sc",
@@ -826,7 +511,7 @@
         "plane": {
           "origin": [
             0.0,
-            -14.2969,
+            -14.296875,
             0.0
           ],
           "x_dir": [
@@ -855,7 +540,7 @@
         "plane": {
           "origin": [
             0.0,
-            -14.0438,
+            -14.043750000000001,
             0.0
           ],
           "x_dir": [
@@ -884,7 +569,7 @@
         "plane": {
           "origin": [
             0.0,
-            -13.7906,
+            -13.790625,
             0.0
           ],
           "x_dir": [
@@ -913,7 +598,7 @@
         "plane": {
           "origin": [
             0.0,
-            -13.5375,
+            -13.537500000000001,
             0.0
           ],
           "x_dir": [
@@ -942,7 +627,7 @@
         "plane": {
           "origin": [
             0.0,
-            -13.2844,
+            -13.284375,
             0.0
           ],
           "x_dir": [
@@ -971,7 +656,7 @@
         "plane": {
           "origin": [
             0.0,
-            -13.0312,
+            -13.03125,
             0.0
           ],
           "x_dir": [
@@ -1000,7 +685,7 @@
         "plane": {
           "origin": [
             0.0,
-            -12.7781,
+            -12.778125000000001,
             0.0
           ],
           "x_dir": [
@@ -1058,7 +743,7 @@
         "plane": {
           "origin": [
             0.0,
-            -12.2719,
+            -12.271875000000001,
             0.0
           ],
           "x_dir": [
@@ -1087,7 +772,7 @@
         "plane": {
           "origin": [
             0.0,
-            -12.0188,
+            -12.01875,
             0.0
           ],
           "x_dir": [
@@ -1116,7 +801,7 @@
         "plane": {
           "origin": [
             0.0,
-            -11.7656,
+            -11.765625,
             0.0
           ],
           "x_dir": [
@@ -1145,7 +830,7 @@
         "plane": {
           "origin": [
             0.0,
-            -11.5125,
+            -11.512500000000001,
             0.0
           ],
           "x_dir": [
@@ -1174,7 +859,7 @@
         "plane": {
           "origin": [
             0.0,
-            -11.2594,
+            -11.259375,
             0.0
           ],
           "x_dir": [
@@ -1203,7 +888,7 @@
         "plane": {
           "origin": [
             0.0,
-            -11.0063,
+            -11.006250000000001,
             0.0
           ],
           "x_dir": [
@@ -1232,7 +917,7 @@
         "plane": {
           "origin": [
             0.0,
-            -10.7531,
+            -10.753125,
             0.0
           ],
           "x_dir": [
@@ -1531,7 +1216,7 @@
     "units": "mm"
   },
   {
-    "count": 131,
+    "count": 96,
     "cycles": [],
     "parameters": [
       {
@@ -1705,11 +1390,12 @@
         "error": null,
         "expression": "14.9",
         "favorite": false,
-        "name": "f13_radius",
+        "name": "cut_13_14_diameter",
         "source": "user",
         "unit": "mm",
         "used_by": [
-          "d11"
+          "d11",
+          "d13"
         ],
         "uses": [],
         "value": 14.9
@@ -1728,21 +1414,6 @@
         ],
         "uses": [],
         "value": 6.1
-      },
-      {
-        "comment": "",
-        "display_value": 14.9,
-        "error": null,
-        "expression": "14.9",
-        "favorite": false,
-        "name": "f14_radius",
-        "source": "user",
-        "unit": "mm",
-        "used_by": [
-          "d13"
-        ],
-        "uses": [],
-        "value": 14.9
       },
       {
         "comment": "",
@@ -1796,11 +1467,12 @@
         "error": null,
         "expression": "4.2",
         "favorite": false,
-        "name": "f16_radius",
+        "name": "cut_16_19_diameter",
         "source": "user",
         "unit": "mm",
         "used_by": [
-          "d17"
+          "d17",
+          "d23"
         ],
         "uses": [],
         "value": 4.2
@@ -1826,11 +1498,12 @@
         "error": null,
         "expression": "9.4",
         "favorite": false,
-        "name": "f17_radius",
+        "name": "cut_17_20_diameter",
         "source": "user",
         "unit": "mm",
         "used_by": [
-          "d19"
+          "d19",
+          "d25"
         ],
         "uses": [],
         "value": 9.4
@@ -1867,21 +1540,6 @@
       },
       {
         "comment": "",
-        "display_value": 4.2,
-        "error": null,
-        "expression": "4.2",
-        "favorite": false,
-        "name": "f19_radius",
-        "source": "user",
-        "unit": "mm",
-        "used_by": [
-          "d23"
-        ],
-        "uses": [],
-        "value": 4.2
-      },
-      {
-        "comment": "",
         "display_value": 0.9,
         "error": null,
         "expression": "0.9",
@@ -1894,21 +1552,6 @@
         ],
         "uses": [],
         "value": 0.9
-      },
-      {
-        "comment": "",
-        "display_value": 9.4,
-        "error": null,
-        "expression": "9.4",
-        "favorite": false,
-        "name": "f20_radius",
-        "source": "user",
-        "unit": "mm",
-        "used_by": [
-          "d25"
-        ],
-        "uses": [],
-        "value": 9.4
       },
       {
         "comment": "",
@@ -2029,486 +1672,6 @@
         ],
         "uses": [],
         "value": 2.1
-      },
-      {
-        "comment": "",
-        "display_value": -14.55,
-        "error": null,
-        "expression": "-14.55",
-        "favorite": false,
-        "name": "f25_offset",
-        "source": "user",
-        "unit": "mm",
-        "used_by": [
-          "d35"
-        ],
-        "uses": [],
-        "value": -14.55
-      },
-      {
-        "comment": "",
-        "display_value": 0.263125,
-        "error": null,
-        "expression": "0.263125",
-        "favorite": false,
-        "name": "f26_distance",
-        "source": "user",
-        "unit": "mm",
-        "used_by": [
-          "d36"
-        ],
-        "uses": [],
-        "value": 0.263125
-      },
-      {
-        "comment": "",
-        "display_value": -14.2969,
-        "error": null,
-        "expression": "-14.2969",
-        "favorite": false,
-        "name": "f27_offset",
-        "source": "user",
-        "unit": "mm",
-        "used_by": [
-          "d37"
-        ],
-        "uses": [],
-        "value": -14.2969
-      },
-      {
-        "comment": "",
-        "display_value": 0.263125,
-        "error": null,
-        "expression": "0.263125",
-        "favorite": false,
-        "name": "f28_distance",
-        "source": "user",
-        "unit": "mm",
-        "used_by": [
-          "d38"
-        ],
-        "uses": [],
-        "value": 0.263125
-      },
-      {
-        "comment": "",
-        "display_value": -14.0438,
-        "error": null,
-        "expression": "-14.0438",
-        "favorite": false,
-        "name": "f29_offset",
-        "source": "user",
-        "unit": "mm",
-        "used_by": [
-          "d39"
-        ],
-        "uses": [],
-        "value": -14.0438
-      },
-      {
-        "comment": "",
-        "display_value": 0.263125,
-        "error": null,
-        "expression": "0.263125",
-        "favorite": false,
-        "name": "f30_distance",
-        "source": "user",
-        "unit": "mm",
-        "used_by": [
-          "d40"
-        ],
-        "uses": [],
-        "value": 0.263125
-      },
-      {
-        "comment": "",
-        "display_value": -13.7906,
-        "error": null,
-        "expression": "-13.7906",
-        "favorite": false,
-        "name": "f31_offset",
-        "source": "user",
-        "unit": "mm",
-        "used_by": [
-          "d41"
-        ],
-        "uses": [],
-        "value": -13.7906
-      },
-      {
-        "comment": "",
-        "display_value": 0.263125,
-        "error": null,
-        "expression": "0.263125",
-        "favorite": false,
-        "name": "f32_distance",
-        "source": "user",
-        "unit": "mm",
-        "used_by": [
-          "d42"
-        ],
-        "uses": [],
-        "value": 0.263125
-      },
-      {
-        "comment": "",
-        "display_value": -13.5375,
-        "error": null,
-        "expression": "-13.5375",
-        "favorite": false,
-        "name": "f33_offset",
-        "source": "user",
-        "unit": "mm",
-        "used_by": [
-          "d43"
-        ],
-        "uses": [],
-        "value": -13.5375
-      },
-      {
-        "comment": "",
-        "display_value": 0.263125,
-        "error": null,
-        "expression": "0.263125",
-        "favorite": false,
-        "name": "f34_distance",
-        "source": "user",
-        "unit": "mm",
-        "used_by": [
-          "d44"
-        ],
-        "uses": [],
-        "value": 0.263125
-      },
-      {
-        "comment": "",
-        "display_value": -13.2844,
-        "error": null,
-        "expression": "-13.2844",
-        "favorite": false,
-        "name": "f35_offset",
-        "source": "user",
-        "unit": "mm",
-        "used_by": [
-          "d45"
-        ],
-        "uses": [],
-        "value": -13.2844
-      },
-      {
-        "comment": "",
-        "display_value": 0.263125,
-        "error": null,
-        "expression": "0.263125",
-        "favorite": false,
-        "name": "f36_distance",
-        "source": "user",
-        "unit": "mm",
-        "used_by": [
-          "d46"
-        ],
-        "uses": [],
-        "value": 0.263125
-      },
-      {
-        "comment": "",
-        "display_value": -13.0312,
-        "error": null,
-        "expression": "-13.0312",
-        "favorite": false,
-        "name": "f37_offset",
-        "source": "user",
-        "unit": "mm",
-        "used_by": [
-          "d47"
-        ],
-        "uses": [],
-        "value": -13.0312
-      },
-      {
-        "comment": "",
-        "display_value": 0.263125,
-        "error": null,
-        "expression": "0.263125",
-        "favorite": false,
-        "name": "f38_distance",
-        "source": "user",
-        "unit": "mm",
-        "used_by": [
-          "d48"
-        ],
-        "uses": [],
-        "value": 0.263125
-      },
-      {
-        "comment": "",
-        "display_value": -12.7781,
-        "error": null,
-        "expression": "-12.7781",
-        "favorite": false,
-        "name": "f39_offset",
-        "source": "user",
-        "unit": "mm",
-        "used_by": [
-          "d49"
-        ],
-        "uses": [],
-        "value": -12.7781
-      },
-      {
-        "comment": "",
-        "display_value": 0.263125,
-        "error": null,
-        "expression": "0.263125",
-        "favorite": false,
-        "name": "f40_distance",
-        "source": "user",
-        "unit": "mm",
-        "used_by": [
-          "d50"
-        ],
-        "uses": [],
-        "value": 0.263125
-      },
-      {
-        "comment": "",
-        "display_value": -12.525,
-        "error": null,
-        "expression": "-12.525",
-        "favorite": false,
-        "name": "f41_offset",
-        "source": "user",
-        "unit": "mm",
-        "used_by": [
-          "d51"
-        ],
-        "uses": [],
-        "value": -12.525
-      },
-      {
-        "comment": "",
-        "display_value": 0.263125,
-        "error": null,
-        "expression": "0.263125",
-        "favorite": false,
-        "name": "f42_distance",
-        "source": "user",
-        "unit": "mm",
-        "used_by": [
-          "d52"
-        ],
-        "uses": [],
-        "value": 0.263125
-      },
-      {
-        "comment": "",
-        "display_value": -12.2719,
-        "error": null,
-        "expression": "-12.2719",
-        "favorite": false,
-        "name": "f43_offset",
-        "source": "user",
-        "unit": "mm",
-        "used_by": [
-          "d53"
-        ],
-        "uses": [],
-        "value": -12.2719
-      },
-      {
-        "comment": "",
-        "display_value": 0.263125,
-        "error": null,
-        "expression": "0.263125",
-        "favorite": false,
-        "name": "f44_distance",
-        "source": "user",
-        "unit": "mm",
-        "used_by": [
-          "d54"
-        ],
-        "uses": [],
-        "value": 0.263125
-      },
-      {
-        "comment": "",
-        "display_value": -12.0188,
-        "error": null,
-        "expression": "-12.0188",
-        "favorite": false,
-        "name": "f45_offset",
-        "source": "user",
-        "unit": "mm",
-        "used_by": [
-          "d55"
-        ],
-        "uses": [],
-        "value": -12.0188
-      },
-      {
-        "comment": "",
-        "display_value": 0.263125,
-        "error": null,
-        "expression": "0.263125",
-        "favorite": false,
-        "name": "f46_distance",
-        "source": "user",
-        "unit": "mm",
-        "used_by": [
-          "d56"
-        ],
-        "uses": [],
-        "value": 0.263125
-      },
-      {
-        "comment": "",
-        "display_value": -11.7656,
-        "error": null,
-        "expression": "-11.7656",
-        "favorite": false,
-        "name": "f47_offset",
-        "source": "user",
-        "unit": "mm",
-        "used_by": [
-          "d57"
-        ],
-        "uses": [],
-        "value": -11.7656
-      },
-      {
-        "comment": "",
-        "display_value": 0.263125,
-        "error": null,
-        "expression": "0.263125",
-        "favorite": false,
-        "name": "f48_distance",
-        "source": "user",
-        "unit": "mm",
-        "used_by": [
-          "d58"
-        ],
-        "uses": [],
-        "value": 0.263125
-      },
-      {
-        "comment": "",
-        "display_value": -11.5125,
-        "error": null,
-        "expression": "-11.5125",
-        "favorite": false,
-        "name": "f49_offset",
-        "source": "user",
-        "unit": "mm",
-        "used_by": [
-          "d59"
-        ],
-        "uses": [],
-        "value": -11.5125
-      },
-      {
-        "comment": "",
-        "display_value": 0.263125,
-        "error": null,
-        "expression": "0.263125",
-        "favorite": false,
-        "name": "f50_distance",
-        "source": "user",
-        "unit": "mm",
-        "used_by": [
-          "d60"
-        ],
-        "uses": [],
-        "value": 0.263125
-      },
-      {
-        "comment": "",
-        "display_value": -11.2594,
-        "error": null,
-        "expression": "-11.2594",
-        "favorite": false,
-        "name": "f51_offset",
-        "source": "user",
-        "unit": "mm",
-        "used_by": [
-          "d61"
-        ],
-        "uses": [],
-        "value": -11.2594
-      },
-      {
-        "comment": "",
-        "display_value": 0.263125,
-        "error": null,
-        "expression": "0.263125",
-        "favorite": false,
-        "name": "f52_distance",
-        "source": "user",
-        "unit": "mm",
-        "used_by": [
-          "d62"
-        ],
-        "uses": [],
-        "value": 0.263125
-      },
-      {
-        "comment": "",
-        "display_value": -11.0063,
-        "error": null,
-        "expression": "-11.0063",
-        "favorite": false,
-        "name": "f53_offset",
-        "source": "user",
-        "unit": "mm",
-        "used_by": [
-          "d63"
-        ],
-        "uses": [],
-        "value": -11.0063
-      },
-      {
-        "comment": "",
-        "display_value": 0.263125,
-        "error": null,
-        "expression": "0.263125",
-        "favorite": false,
-        "name": "f54_distance",
-        "source": "user",
-        "unit": "mm",
-        "used_by": [
-          "d64"
-        ],
-        "uses": [],
-        "value": 0.263125
-      },
-      {
-        "comment": "",
-        "display_value": -10.7531,
-        "error": null,
-        "expression": "-10.7531",
-        "favorite": false,
-        "name": "f55_offset",
-        "source": "user",
-        "unit": "mm",
-        "used_by": [
-          "d65"
-        ],
-        "uses": [],
-        "value": -10.7531
-      },
-      {
-        "comment": "",
-        "display_value": 0.263125,
-        "error": null,
-        "expression": "0.263125",
-        "favorite": false,
-        "name": "f56_distance",
-        "source": "user",
-        "unit": "mm",
-        "used_by": [
-          "d66"
-        ],
-        "uses": [],
-        "value": 0.263125
       },
       {
         "comment": "",
@@ -2684,7 +1847,7 @@
         "comment": "",
         "display_value": 7.45,
         "error": null,
-        "expression": "(f13_radius) / 2",
+        "expression": "(cut_13_14_diameter) / 2",
         "favorite": false,
         "feature": "Cylinder1",
         "input": "Radius",
@@ -2693,7 +1856,7 @@
         "unit": "mm",
         "used_by": [],
         "uses": [
-          "f13_radius"
+          "cut_13_14_diameter"
         ],
         "value": 7.45
       },
@@ -2718,7 +1881,7 @@
         "comment": "",
         "display_value": 7.45,
         "error": null,
-        "expression": "(f14_radius) / 2",
+        "expression": "(cut_13_14_diameter) / 2",
         "favorite": false,
         "feature": "Cylinder2",
         "input": "Radius",
@@ -2727,7 +1890,7 @@
         "unit": "mm",
         "used_by": [],
         "uses": [
-          "f14_radius"
+          "cut_13_14_diameter"
         ],
         "value": 7.45
       },
@@ -2786,7 +1949,7 @@
         "comment": "",
         "display_value": 2.1,
         "error": null,
-        "expression": "(f16_radius) / 2",
+        "expression": "(cut_16_19_diameter) / 2",
         "favorite": false,
         "feature": "Cylinder4",
         "input": "Radius",
@@ -2795,7 +1958,7 @@
         "unit": "mm",
         "used_by": [],
         "uses": [
-          "f16_radius"
+          "cut_16_19_diameter"
         ],
         "value": 2.1
       },
@@ -2820,7 +1983,7 @@
         "comment": "",
         "display_value": 4.7,
         "error": null,
-        "expression": "(f17_radius) / 2",
+        "expression": "(cut_17_20_diameter) / 2",
         "favorite": false,
         "feature": "Cylinder5",
         "input": "Radius",
@@ -2829,7 +1992,7 @@
         "unit": "mm",
         "used_by": [],
         "uses": [
-          "f17_radius"
+          "cut_17_20_diameter"
         ],
         "value": 4.7
       },
@@ -2888,7 +2051,7 @@
         "comment": "",
         "display_value": 2.1,
         "error": null,
-        "expression": "(f19_radius) / 2",
+        "expression": "(cut_16_19_diameter) / 2",
         "favorite": false,
         "feature": "Cylinder7",
         "input": "Radius",
@@ -2897,7 +2060,7 @@
         "unit": "mm",
         "used_by": [],
         "uses": [
-          "f19_radius"
+          "cut_16_19_diameter"
         ],
         "value": 2.1
       },
@@ -2922,7 +2085,7 @@
         "comment": "",
         "display_value": 4.7,
         "error": null,
-        "expression": "(f20_radius) / 2",
+        "expression": "(cut_17_20_diameter) / 2",
         "favorite": false,
         "feature": "Cylinder8",
         "input": "Radius",
@@ -2931,7 +2094,7 @@
         "unit": "mm",
         "used_by": [],
         "uses": [
-          "f20_radius"
+          "cut_17_20_diameter"
         ],
         "value": 4.7
       },
@@ -3092,7 +2255,7 @@
         "comment": "",
         "display_value": -14.55,
         "error": null,
-        "expression": "f25_offset",
+        "expression": "-14.55",
         "favorite": false,
         "feature": "d1_Hub75FrameCouplerMiddle__middle seam guide slice 1",
         "input": "Offset",
@@ -3100,16 +2263,14 @@
         "source": "feature",
         "unit": "mm",
         "used_by": [],
-        "uses": [
-          "f25_offset"
-        ],
+        "uses": [],
         "value": -14.55
       },
       {
         "comment": "",
         "display_value": 0.263125,
         "error": null,
-        "expression": "f26_distance",
+        "expression": "0.263125",
         "favorite": false,
         "feature": "Extrude6",
         "input": "Distance",
@@ -3117,16 +2278,14 @@
         "source": "feature",
         "unit": "mm",
         "used_by": [],
-        "uses": [
-          "f26_distance"
-        ],
+        "uses": [],
         "value": 0.263125
       },
       {
         "comment": "",
-        "display_value": -14.2969,
+        "display_value": -14.296875,
         "error": null,
-        "expression": "f27_offset",
+        "expression": "-14.296875",
         "favorite": false,
         "feature": "d1_Hub75FrameCouplerMiddle__middle seam guide slice 2",
         "input": "Offset",
@@ -3134,16 +2293,14 @@
         "source": "feature",
         "unit": "mm",
         "used_by": [],
-        "uses": [
-          "f27_offset"
-        ],
-        "value": -14.2969
+        "uses": [],
+        "value": -14.296875
       },
       {
         "comment": "",
         "display_value": 0.263125,
         "error": null,
-        "expression": "f28_distance",
+        "expression": "0.263125",
         "favorite": false,
         "feature": "Extrude7",
         "input": "Distance",
@@ -3151,16 +2308,14 @@
         "source": "feature",
         "unit": "mm",
         "used_by": [],
-        "uses": [
-          "f28_distance"
-        ],
+        "uses": [],
         "value": 0.263125
       },
       {
         "comment": "",
-        "display_value": -14.0438,
+        "display_value": -14.04375,
         "error": null,
-        "expression": "f29_offset",
+        "expression": "-14.043750000000001",
         "favorite": false,
         "feature": "d1_Hub75FrameCouplerMiddle__middle seam guide slice 3",
         "input": "Offset",
@@ -3168,16 +2323,14 @@
         "source": "feature",
         "unit": "mm",
         "used_by": [],
-        "uses": [
-          "f29_offset"
-        ],
-        "value": -14.0438
+        "uses": [],
+        "value": -14.04375
       },
       {
         "comment": "",
         "display_value": 0.263125,
         "error": null,
-        "expression": "f30_distance",
+        "expression": "0.263125",
         "favorite": false,
         "feature": "Extrude8",
         "input": "Distance",
@@ -3185,16 +2338,14 @@
         "source": "feature",
         "unit": "mm",
         "used_by": [],
-        "uses": [
-          "f30_distance"
-        ],
+        "uses": [],
         "value": 0.263125
       },
       {
         "comment": "",
-        "display_value": -13.7906,
+        "display_value": -13.790625,
         "error": null,
-        "expression": "f31_offset",
+        "expression": "-13.790625",
         "favorite": false,
         "feature": "d1_Hub75FrameCouplerMiddle__middle seam guide slice 4",
         "input": "Offset",
@@ -3202,16 +2353,14 @@
         "source": "feature",
         "unit": "mm",
         "used_by": [],
-        "uses": [
-          "f31_offset"
-        ],
-        "value": -13.7906
+        "uses": [],
+        "value": -13.790625
       },
       {
         "comment": "",
         "display_value": 0.263125,
         "error": null,
-        "expression": "f32_distance",
+        "expression": "0.263125",
         "favorite": false,
         "feature": "Extrude9",
         "input": "Distance",
@@ -3219,16 +2368,14 @@
         "source": "feature",
         "unit": "mm",
         "used_by": [],
-        "uses": [
-          "f32_distance"
-        ],
+        "uses": [],
         "value": 0.263125
       },
       {
         "comment": "",
         "display_value": -13.5375,
         "error": null,
-        "expression": "f33_offset",
+        "expression": "-13.537500000000001",
         "favorite": false,
         "feature": "d1_Hub75FrameCouplerMiddle__middle seam guide slice 5",
         "input": "Offset",
@@ -3236,16 +2383,14 @@
         "source": "feature",
         "unit": "mm",
         "used_by": [],
-        "uses": [
-          "f33_offset"
-        ],
+        "uses": [],
         "value": -13.5375
       },
       {
         "comment": "",
         "display_value": 0.263125,
         "error": null,
-        "expression": "f34_distance",
+        "expression": "0.263125",
         "favorite": false,
         "feature": "Extrude10",
         "input": "Distance",
@@ -3253,16 +2398,14 @@
         "source": "feature",
         "unit": "mm",
         "used_by": [],
-        "uses": [
-          "f34_distance"
-        ],
+        "uses": [],
         "value": 0.263125
       },
       {
         "comment": "",
-        "display_value": -13.2844,
+        "display_value": -13.284375,
         "error": null,
-        "expression": "f35_offset",
+        "expression": "-13.284375",
         "favorite": false,
         "feature": "d1_Hub75FrameCouplerMiddle__middle seam guide slice 6",
         "input": "Offset",
@@ -3270,16 +2413,14 @@
         "source": "feature",
         "unit": "mm",
         "used_by": [],
-        "uses": [
-          "f35_offset"
-        ],
-        "value": -13.2844
+        "uses": [],
+        "value": -13.284375
       },
       {
         "comment": "",
         "display_value": 0.263125,
         "error": null,
-        "expression": "f36_distance",
+        "expression": "0.263125",
         "favorite": false,
         "feature": "Extrude11",
         "input": "Distance",
@@ -3287,16 +2428,14 @@
         "source": "feature",
         "unit": "mm",
         "used_by": [],
-        "uses": [
-          "f36_distance"
-        ],
+        "uses": [],
         "value": 0.263125
       },
       {
         "comment": "",
-        "display_value": -13.0312,
+        "display_value": -13.03125,
         "error": null,
-        "expression": "f37_offset",
+        "expression": "-13.03125",
         "favorite": false,
         "feature": "d1_Hub75FrameCouplerMiddle__middle seam guide slice 7",
         "input": "Offset",
@@ -3304,16 +2443,14 @@
         "source": "feature",
         "unit": "mm",
         "used_by": [],
-        "uses": [
-          "f37_offset"
-        ],
-        "value": -13.0312
+        "uses": [],
+        "value": -13.03125
       },
       {
         "comment": "",
         "display_value": 0.263125,
         "error": null,
-        "expression": "f38_distance",
+        "expression": "0.263125",
         "favorite": false,
         "feature": "Extrude12",
         "input": "Distance",
@@ -3321,16 +2458,14 @@
         "source": "feature",
         "unit": "mm",
         "used_by": [],
-        "uses": [
-          "f38_distance"
-        ],
+        "uses": [],
         "value": 0.263125
       },
       {
         "comment": "",
-        "display_value": -12.7781,
+        "display_value": -12.778125,
         "error": null,
-        "expression": "f39_offset",
+        "expression": "-12.778125000000001",
         "favorite": false,
         "feature": "d1_Hub75FrameCouplerMiddle__middle seam guide slice 8",
         "input": "Offset",
@@ -3338,16 +2473,14 @@
         "source": "feature",
         "unit": "mm",
         "used_by": [],
-        "uses": [
-          "f39_offset"
-        ],
-        "value": -12.7781
+        "uses": [],
+        "value": -12.778125
       },
       {
         "comment": "",
         "display_value": 0.263125,
         "error": null,
-        "expression": "f40_distance",
+        "expression": "0.263125",
         "favorite": false,
         "feature": "Extrude13",
         "input": "Distance",
@@ -3355,16 +2488,14 @@
         "source": "feature",
         "unit": "mm",
         "used_by": [],
-        "uses": [
-          "f40_distance"
-        ],
+        "uses": [],
         "value": 0.263125
       },
       {
         "comment": "",
         "display_value": -12.525,
         "error": null,
-        "expression": "f41_offset",
+        "expression": "-12.525",
         "favorite": false,
         "feature": "d1_Hub75FrameCouplerMiddle__middle seam guide slice 9",
         "input": "Offset",
@@ -3372,16 +2503,14 @@
         "source": "feature",
         "unit": "mm",
         "used_by": [],
-        "uses": [
-          "f41_offset"
-        ],
+        "uses": [],
         "value": -12.525
       },
       {
         "comment": "",
         "display_value": 0.263125,
         "error": null,
-        "expression": "f42_distance",
+        "expression": "0.263125",
         "favorite": false,
         "feature": "Extrude14",
         "input": "Distance",
@@ -3389,16 +2518,14 @@
         "source": "feature",
         "unit": "mm",
         "used_by": [],
-        "uses": [
-          "f42_distance"
-        ],
+        "uses": [],
         "value": 0.263125
       },
       {
         "comment": "",
-        "display_value": -12.2719,
+        "display_value": -12.271875,
         "error": null,
-        "expression": "f43_offset",
+        "expression": "-12.271875000000001",
         "favorite": false,
         "feature": "d1_Hub75FrameCouplerMiddle__middle seam guide slice 10",
         "input": "Offset",
@@ -3406,16 +2533,14 @@
         "source": "feature",
         "unit": "mm",
         "used_by": [],
-        "uses": [
-          "f43_offset"
-        ],
-        "value": -12.2719
+        "uses": [],
+        "value": -12.271875
       },
       {
         "comment": "",
         "display_value": 0.263125,
         "error": null,
-        "expression": "f44_distance",
+        "expression": "0.263125",
         "favorite": false,
         "feature": "Extrude15",
         "input": "Distance",
@@ -3423,16 +2548,14 @@
         "source": "feature",
         "unit": "mm",
         "used_by": [],
-        "uses": [
-          "f44_distance"
-        ],
+        "uses": [],
         "value": 0.263125
       },
       {
         "comment": "",
-        "display_value": -12.0188,
+        "display_value": -12.01875,
         "error": null,
-        "expression": "f45_offset",
+        "expression": "-12.01875",
         "favorite": false,
         "feature": "d1_Hub75FrameCouplerMiddle__middle seam guide slice 11",
         "input": "Offset",
@@ -3440,16 +2563,14 @@
         "source": "feature",
         "unit": "mm",
         "used_by": [],
-        "uses": [
-          "f45_offset"
-        ],
-        "value": -12.0188
+        "uses": [],
+        "value": -12.01875
       },
       {
         "comment": "",
         "display_value": 0.263125,
         "error": null,
-        "expression": "f46_distance",
+        "expression": "0.263125",
         "favorite": false,
         "feature": "Extrude16",
         "input": "Distance",
@@ -3457,16 +2578,14 @@
         "source": "feature",
         "unit": "mm",
         "used_by": [],
-        "uses": [
-          "f46_distance"
-        ],
+        "uses": [],
         "value": 0.263125
       },
       {
         "comment": "",
-        "display_value": -11.7656,
+        "display_value": -11.765625,
         "error": null,
-        "expression": "f47_offset",
+        "expression": "-11.765625",
         "favorite": false,
         "feature": "d1_Hub75FrameCouplerMiddle__middle seam guide slice 12",
         "input": "Offset",
@@ -3474,16 +2593,14 @@
         "source": "feature",
         "unit": "mm",
         "used_by": [],
-        "uses": [
-          "f47_offset"
-        ],
-        "value": -11.7656
+        "uses": [],
+        "value": -11.765625
       },
       {
         "comment": "",
         "display_value": 0.263125,
         "error": null,
-        "expression": "f48_distance",
+        "expression": "0.263125",
         "favorite": false,
         "feature": "Extrude17",
         "input": "Distance",
@@ -3491,16 +2608,14 @@
         "source": "feature",
         "unit": "mm",
         "used_by": [],
-        "uses": [
-          "f48_distance"
-        ],
+        "uses": [],
         "value": 0.263125
       },
       {
         "comment": "",
         "display_value": -11.5125,
         "error": null,
-        "expression": "f49_offset",
+        "expression": "-11.512500000000001",
         "favorite": false,
         "feature": "d1_Hub75FrameCouplerMiddle__middle seam guide slice 13",
         "input": "Offset",
@@ -3508,16 +2623,14 @@
         "source": "feature",
         "unit": "mm",
         "used_by": [],
-        "uses": [
-          "f49_offset"
-        ],
+        "uses": [],
         "value": -11.5125
       },
       {
         "comment": "",
         "display_value": 0.263125,
         "error": null,
-        "expression": "f50_distance",
+        "expression": "0.263125",
         "favorite": false,
         "feature": "Extrude18",
         "input": "Distance",
@@ -3525,16 +2638,14 @@
         "source": "feature",
         "unit": "mm",
         "used_by": [],
-        "uses": [
-          "f50_distance"
-        ],
+        "uses": [],
         "value": 0.263125
       },
       {
         "comment": "",
-        "display_value": -11.2594,
+        "display_value": -11.259375,
         "error": null,
-        "expression": "f51_offset",
+        "expression": "-11.259375",
         "favorite": false,
         "feature": "d1_Hub75FrameCouplerMiddle__middle seam guide slice 14",
         "input": "Offset",
@@ -3542,16 +2653,14 @@
         "source": "feature",
         "unit": "mm",
         "used_by": [],
-        "uses": [
-          "f51_offset"
-        ],
-        "value": -11.2594
+        "uses": [],
+        "value": -11.259375
       },
       {
         "comment": "",
         "display_value": 0.263125,
         "error": null,
-        "expression": "f52_distance",
+        "expression": "0.263125",
         "favorite": false,
         "feature": "Extrude19",
         "input": "Distance",
@@ -3559,16 +2668,14 @@
         "source": "feature",
         "unit": "mm",
         "used_by": [],
-        "uses": [
-          "f52_distance"
-        ],
+        "uses": [],
         "value": 0.263125
       },
       {
         "comment": "",
-        "display_value": -11.0063,
+        "display_value": -11.00625,
         "error": null,
-        "expression": "f53_offset",
+        "expression": "-11.006250000000001",
         "favorite": false,
         "feature": "d1_Hub75FrameCouplerMiddle__middle seam guide slice 15",
         "input": "Offset",
@@ -3576,16 +2683,14 @@
         "source": "feature",
         "unit": "mm",
         "used_by": [],
-        "uses": [
-          "f53_offset"
-        ],
-        "value": -11.0063
+        "uses": [],
+        "value": -11.00625
       },
       {
         "comment": "",
         "display_value": 0.263125,
         "error": null,
-        "expression": "f54_distance",
+        "expression": "0.263125",
         "favorite": false,
         "feature": "Extrude20",
         "input": "Distance",
@@ -3593,16 +2698,14 @@
         "source": "feature",
         "unit": "mm",
         "used_by": [],
-        "uses": [
-          "f54_distance"
-        ],
+        "uses": [],
         "value": 0.263125
       },
       {
         "comment": "",
-        "display_value": -10.7531,
+        "display_value": -10.753125,
         "error": null,
-        "expression": "f55_offset",
+        "expression": "-10.753125",
         "favorite": false,
         "feature": "d1_Hub75FrameCouplerMiddle__middle seam guide slice 16",
         "input": "Offset",
@@ -3610,16 +2713,14 @@
         "source": "feature",
         "unit": "mm",
         "used_by": [],
-        "uses": [
-          "f55_offset"
-        ],
-        "value": -10.7531
+        "uses": [],
+        "value": -10.753125
       },
       {
         "comment": "",
         "display_value": 0.263125,
         "error": null,
-        "expression": "f56_distance",
+        "expression": "0.263125",
         "favorite": false,
         "feature": "Extrude21",
         "input": "Distance",
@@ -3627,9 +2728,7 @@
         "source": "feature",
         "unit": "mm",
         "used_by": [],
-        "uses": [
-          "f56_distance"
-        ],
+        "uses": [],
         "value": 0.263125
       }
     ]

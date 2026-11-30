@@ -3,7 +3,7 @@
     {
       "command": "file.export",
       "params": {
-        "path": "/tmp/cad-surface-tk940dts/source.stl",
+        "path": "/tmp/cad-surface-bbmd0h3u/source.stl",
         "format": "stl",
         "chord": 0.02,
         "lay_on_print_faces": false

@@ -12,7 +12,7 @@
   "forge_version": "0.29.0",
   "verification_version": "0.16.0",
   "measurement_status": "pass",
-  "candidate_sha256": "bb4f3538400689430e61cb57144dcc034d5c142f8964720875820601e6c5dc10",
+  "candidate_sha256": "611ced5b7f31c8dc1315a8c44732759d444cac2a28f9fec5b8889c19648854e6",
   "checks_passed": 10,
   "checks_total": 10,
   "surface_status": "pass",
