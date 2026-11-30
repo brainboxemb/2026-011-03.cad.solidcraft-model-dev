@@ -6,8 +6,10 @@ One physical owner under models/<id>/ contains analysis.yml, mandatory revision.
 
 External analyzer source is imported into ignored ext/analyzer via vcs2l and dependencies.repos. The wheel builder checks the exact checkout and expected package metadata. CI installs the wheel; no source-tree imports or vendoring. Software updates use one commit pin and a qualified PR. Local adapters stage owners into the public analyzer's existing analysis/ project contract; generated site routes remain analyzer-owned.
 
-The simple Analysis workflow builds all enabled owners with native runtime v0.3.8, generates Markdown/JSON, sketch diagrams, previews and diffs. Main publishes immutable evidence under build/main and Hugo/Hextra pages to gh-pages. No SCons or separate CI engine. No generated reports on the source branch.
+The simple Analysis workflow builds all enabled owners with the native runtime selected in root runtime.yml, generates Markdown/JSON, sketch diagrams, previews and diffs. Main publishes immutable evidence under build/main and Hugo/Hextra pages to gh-pages. No SCons or separate CI engine. No generated reports on the source branch.
 
 Main plus temporary branches; no dev/exp lane initially. Transfer qualified work to the catalog deliberately, not by automatic synchronization.
 
 The workflow declares orchestration only. The executable pipeline and publication logic are in named modules/pipeline and modules/pages, propagated from template.cad.analysis-project commit b92ed4e7c2a80568d5a284736d6d253156cbd1ca. See the developer manual for responsibility boundaries. Optional timeline step views are provided by the analyzer (PR #17) and exposed through the qualified template PR #7 at 2dea0c03936684d5dd6264edb749b15599f6e728. The owner-local boolean step_previews defaults false. Wall Hook is enabled initially; publish native PNGs and manifest using existing immutable build commit links, with temporary prefix files discarded.
+
+Root runtime.yml selects the released native Docker image and expected SolidCraft version. The installed analyzer must support this version and the native CLI must confirm it before inspection. The verified runtime is recorded in the published project manifest.
