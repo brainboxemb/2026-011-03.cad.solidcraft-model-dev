@@ -2,7 +2,7 @@
 
 Canonical unfinished-work plan on main.
 
-- #14: adopt automatic parameter review via the existing reproduction flag, verify actual Middle Coupler candidate and Wall Hook no_candidate, and verify durable publication.
+- #16: adopt combined parameter and progressive profile improvements through the shared template, qualify actual Middle Coupler and Wall Hook, and verify durable publication.
 
 - #1: initial native analysis and Pages are operational; retain publication checks.
 - #3: models/ layout, externals, revision register and three baselines are qualified. Adopt the cleaned workflow and manuals from template PR #6; qualify a real subsequent revision comparison. Maintain generic workflow changes in the template.
